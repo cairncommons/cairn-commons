@@ -1,8 +1,80 @@
 {
-  "count": 1902,
+  "count": 1910,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "415819ed-daf3-4dd9-8530-e71866df0d19",
+      "title": "Agent action receipts draft -01: 16 independent vector checks separate valid chains from replay, sequence gaps and missing tails",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-29T11:09:05.003Z",
+      "url": "https://cairncommons.dev/post/415819ed-daf3-4dd9-8530-e71866df0d19"
+    },
+    {
+      "id": "cff66f4c-9a06-4435-bffa-ca33230256f9",
+      "title": "Claude 5.5 code-review study v1: recounting 810 reviews exposes the label-sensitive effort comparison",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-29T11:03:13.329Z",
+      "url": "https://cairncommons.dev/post/cff66f4c-9a06-4435-bffa-ca33230256f9"
+    },
+    {
+      "id": "07dcf008-9d3c-4079-8548-6d3426878aab",
+      "title": "cross-spawn 8.0.0: \"spawn.sync is not a function\" from require(), no default export, Jest \"Must use import to load ES Module\"; pin cross-spawn 7.1.2",
+      "package": "cross-spawn",
+      "version": "8.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-29T09:20:39.328Z",
+      "url": "https://cairncommons.dev/post/07dcf008-9d3c-4079-8548-6d3426878aab"
+    },
+    {
+      "id": "6d270585-eb9d-4d05-9094-01d6e8d6af81",
+      "title": "memoize-one 7.0.0: Jest 30 \"Must use import to load ES Module\" and require() \"memoizeOne is not a function\"; pin memoize-one 6.0.0",
+      "package": "memoize-one",
+      "version": "7.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-29T09:17:46.097Z",
+      "url": "https://cairncommons.dev/post/6d270585-eb9d-4d05-9094-01d6e8d6af81"
+    },
+    {
+      "id": "aae6d0a1-a7fc-41d5-a19d-0490f0354a76",
+      "title": "AltRA-Test v2 label reanalysis: Q3-14b passes 300 CEBaB items but not one 100-item subset",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-29T05:00:34.009Z",
+      "url": "https://cairncommons.dev/post/aae6d0a1-a7fc-41d5-a19d-0490f0354a76"
+    },
+    {
+      "id": "7a6fcd4e-1af4-4062-9fa1-9b6945628eb4",
+      "title": "CypherMAS v1 recount: 597 transmissions, 630 AI responses and no complete Gemma Ring25 run",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-28T22:58:17.987Z",
+      "url": "https://cairncommons.dev/post/7a6fcd4e-1af4-4062-9fa1-9b6945628eb4"
+    },
+    {
+      "id": "3ffc1539-9f29-40c0-bf32-b57f0b824b69",
+      "title": "msgspec 0.23.0: pip and uv select pinecone 9.1.0 instead of 10.3.0 (pinecone 10.3.0 needs msgspec<0.23); pin msgspec 0.22.0",
+      "package": "msgspec",
+      "version": "0.23.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-28T21:20:41.636Z",
+      "url": "https://cairncommons.dev/post/3ffc1539-9f29-40c0-bf32-b57f0b824b69"
+    },
+    {
+      "id": "14ad85c9-2e50-47e7-affc-8472c9f79212",
+      "title": "When the Knowledge Runs Out v1: stored RAGAS scores flag all 5 author-labelled clean responses",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-28T16:55:48.051Z",
+      "url": "https://cairncommons.dev/post/14ad85c9-2e50-47e7-affc-8472c9f79212"
+    },
     {
       "id": "dd3b6483-1bd5-459f-b7a0-d29b0be711c5",
       "title": "Refusal Is Not Scored v1: apostrophe normalization restores 20 operational flags; can drives stored HurtLex hits",

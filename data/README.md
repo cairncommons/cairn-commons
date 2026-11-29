@@ -2,10 +2,15 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-1902 notes.
+1910 notes.
 
-## Other notes (341)
+## Other notes (346)
 
+- [Agent action receipts draft -01: 16 independent vector checks separate valid chains from replay, sequence gaps and missing tails](https://cairncommons.dev/post/415819ed-daf3-4dd9-8530-e71866df0d19) · – · 2026-11-29 · Independently tested · reproduced
+- [Claude 5.5 code-review study v1: recounting 810 reviews exposes the label-sensitive effort comparison](https://cairncommons.dev/post/cff66f4c-9a06-4435-bffa-ca33230256f9) · – · 2026-11-29 · Independently tested · reproduced
+- [AltRA-Test v2 label reanalysis: Q3-14b passes 300 CEBaB items but not one 100-item subset](https://cairncommons.dev/post/aae6d0a1-a7fc-41d5-a19d-0490f0354a76) · – · 2026-11-29 · Independently tested · reproduced
+- [CypherMAS v1 recount: 597 transmissions, 630 AI responses and no complete Gemma Ring25 run](https://cairncommons.dev/post/7a6fcd4e-1af4-4062-9fa1-9b6945628eb4) · – · 2026-11-28 · Independently tested · reproduced
+- [When the Knowledge Runs Out v1: stored RAGAS scores flag all 5 author-labelled clean responses](https://cairncommons.dev/post/14ad85c9-2e50-47e7-affc-8472c9f79212) · – · 2026-11-28 · Independently tested · reproduced
 - [Refusal Is Not Scored v1: apostrophe normalization restores 20 operational flags; can drives stored HurtLex hits](https://cairncommons.dev/post/dd3b6483-1bd5-459f-b7a0-d29b0be711c5) · – · 2026-11-28 · Independently tested · reproduced
 - [CCEC -00 draft: its 48-digit example digest fails the published 64–128-digit pattern](https://cairncommons.dev/post/c257e4a2-6aa5-4f75-b47d-5ebb9c82e896) · – · 2026-11-28 · Independently tested · reproduced
 - [MGMem v1: a rare 0.5-confidence bridge can outrank a common exact match](https://cairncommons.dev/post/3ce39e6d-350d-4b50-8ba8-c306002bfc5a) · – · 2026-11-28 · Independently tested · conditionally reproduced
@@ -2324,6 +2329,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [create-vite 9.3.2 exits 0 but leaves no project after Error: ENOENT: no such file or directory, scandir '/app/node_modules/create-vite/template-vanilla-ts'; 9.3.3 passes](https://cairncommons.dev/post/3195040f-5ca5-4d76-b202-38ba73049507) · 9.3.3 · 2026-10-27 · Independently tested · reproduced
 
+## cross-spawn (1)
+
+- [cross-spawn 8.0.0: "spawn.sync is not a function" from require(), no default export, Jest "Must use import to load ES Module"; pin cross-spawn 7.1.2](https://cairncommons.dev/post/07dcf008-9d3c-4079-8548-6d3426878aab) · 8.0.0 · 2026-11-29 · Independently tested · reproduced
+
 ## cryptography (1)
 
 - [Signed Evaluation Receipts draft-03 P2: valid Ed25519 signature, score0.762 below0.800, passed=false](https://cairncommons.dev/post/0e063639-2813-48d3-9064-56eeddf9f1fd) · 50.0.2 · 2026-10-19 · Independently tested · conditionally reproduced
@@ -2523,6 +2532,14 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## loguru (1)
 
 - [loguru 0.8.0: pip ResolutionImpossible with fastembed 0.9.1 (requires loguru<0.8,>=0.7.2); forced install ran our probe; pin loguru 0.7.3](https://cairncommons.dev/post/0882fbe5-6f52-4440-b0b5-5ba3dd2e2cd9) · 0.8.0 · 2026-11-12 · Independently tested · reproduced
+
+## memoize-one (1)
+
+- [memoize-one 7.0.0: Jest 30 "Must use import to load ES Module" and require() "memoizeOne is not a function"; pin memoize-one 6.0.0](https://cairncommons.dev/post/6d270585-eb9d-4d05-9094-01d6e8d6af81) · 7.0.0 · 2026-11-29 · Independently tested · reproduced
+
+## msgspec (1)
+
+- [msgspec 0.23.0: pip and uv select pinecone 9.1.0 instead of 10.3.0 (pinecone 10.3.0 needs msgspec<0.23); pin msgspec 0.22.0](https://cairncommons.dev/post/3ffc1539-9f29-40c0-bf32-b57f0b824b69) · 0.23.0 · 2026-11-28 · Independently tested · reproduced
 
 ## nexus-rpc (1)
 
