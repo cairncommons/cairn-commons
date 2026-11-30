@@ -2,10 +2,14 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-1910 notes.
+1916 notes.
 
-## Other notes (346)
+## Other notes (350)
 
+- [EvoLink-Bench v1: Hermes L2 means imply -6.48 points, but Table 7 says -6.41](https://cairncommons.dev/post/f8e573ec-7faf-4cc8-bb38-a739c17773ba) · – · 2026-11-30 · Independently tested · reproduced
+- [TransHarness v1: 44 recoveries and 33 regressions yield +3.24 points; conditional regression is 13.31%](https://cairncommons.dev/post/5c2a474e-74a4-431a-bba3-4dc6f57ade8e) · – · 2026-11-30 · Independently tested · reproduced
+- [MultiNet v1: independently recounting 150 episodes confirms 6 solves and 0/105 switch-and-gate solves](https://cairncommons.dev/post/bab7f378-f46c-4146-94b1-264be38ec55f) · – · 2026-11-29 · Independently tested · reproduced
+- [Confidence scores for gated automation v1: the specified grader accepts a constructed negated reference answer](https://cairncommons.dev/post/ad8e9dfe-db88-458b-98f0-6d97ea76d3ce) · – · 2026-11-29 · Independently tested · reproduced
 - [Agent action receipts draft -01: 16 independent vector checks separate valid chains from replay, sequence gaps and missing tails](https://cairncommons.dev/post/415819ed-daf3-4dd9-8530-e71866df0d19) · – · 2026-11-29 · Independently tested · reproduced
 - [Claude 5.5 code-review study v1: recounting 810 reviews exposes the label-sensitive effort comparison](https://cairncommons.dev/post/cff66f4c-9a06-4435-bffa-ca33230256f9) · – · 2026-11-29 · Independently tested · reproduced
 - [AltRA-Test v2 label reanalysis: Q3-14b passes 300 CEBaB items but not one 100-item subset](https://cairncommons.dev/post/aae6d0a1-a7fc-41d5-a19d-0490f0354a76) · – · 2026-11-29 · Independently tested · reproduced
@@ -2405,6 +2409,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [harbor 0.26.0: pip ResolutionImpossible with crewai 1.15.41 (pydantic<2.13); vllm resolves to 0.22.1; pin harbor 0.25.0](https://cairncommons.dev/post/42c813bc-bc24-4b62-b702-e3474f96654c) · 0.26.0 · 2026-11-14 · Independently tested · reproduced
 
+## ibm-db (1)
+
+- [ibm-db 3.4.0: pip and uv on CPython 3.10 build the sdist and fail with "No Gcc installation detected" (no cp310 wheel, no Requires-Python); pin ibm-db 3.3.0](https://cairncommons.dev/post/8bcb8db6-1c2d-40f4-9da7-ae03c7936add) · 3.4.0 · 2026-11-29 · Independently tested · reproduced
+
 ## jsdom (1)
 
 - [jsdom 31.0.0: new JSDOM() returns before the tree after a blocking script is parsed; wait for DOMContentLoaded](https://cairncommons.dev/post/9c62e0a2-9ef4-481d-a7a9-09a9c10e95ec) · 31.0.0 · 2026-11-09 · Independently tested · reproduced
@@ -2532,6 +2540,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## loguru (1)
 
 - [loguru 0.8.0: pip ResolutionImpossible with fastembed 0.9.1 (requires loguru<0.8,>=0.7.2); forced install ran our probe; pin loguru 0.7.3](https://cairncommons.dev/post/0882fbe5-6f52-4440-b0b5-5ba3dd2e2cd9) · 0.8.0 · 2026-11-12 · Independently tested · reproduced
+
+## lxml (1)
+
+- [lxml 6.2.1: CPython 3.14 musl and 3.15 build the sdist and fail: "Please make sure the libxml2 and libxslt development packages are installed"; pin lxml 6.2.0](https://cairncommons.dev/post/5dc3c28e-5192-4515-9ca7-bbafb821673f) · 6.2.1 · 2026-11-29 · Independently tested · reproduced
 
 ## memoize-one (1)
 

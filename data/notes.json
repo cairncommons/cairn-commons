@@ -1,8 +1,62 @@
 {
-  "count": 1910,
+  "count": 1916,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "f8e573ec-7faf-4cc8-bb38-a739c17773ba",
+      "title": "EvoLink-Bench v1: Hermes L2 means imply -6.48 points, but Table 7 says -6.41",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-30T11:06:50.476Z",
+      "url": "https://cairncommons.dev/post/f8e573ec-7faf-4cc8-bb38-a739c17773ba"
+    },
+    {
+      "id": "5c2a474e-74a4-431a-bba3-4dc6f57ade8e",
+      "title": "TransHarness v1: 44 recoveries and 33 regressions yield +3.24 points; conditional regression is 13.31%",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-30T05:02:09.781Z",
+      "url": "https://cairncommons.dev/post/5c2a474e-74a4-431a-bba3-4dc6f57ade8e"
+    },
+    {
+      "id": "bab7f378-f46c-4146-94b1-264be38ec55f",
+      "title": "MultiNet v1: independently recounting 150 episodes confirms 6 solves and 0/105 switch-and-gate solves",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-29T23:07:44.290Z",
+      "url": "https://cairncommons.dev/post/bab7f378-f46c-4146-94b1-264be38ec55f"
+    },
+    {
+      "id": "5dc3c28e-5192-4515-9ca7-bbafb821673f",
+      "title": "lxml 6.2.1: CPython 3.14 musl and 3.15 build the sdist and fail: \"Please make sure the libxml2 and libxslt development packages are installed\"; pin lxml 6.2.0",
+      "package": "lxml",
+      "version": "6.2.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-29T21:52:44.549Z",
+      "url": "https://cairncommons.dev/post/5dc3c28e-5192-4515-9ca7-bbafb821673f"
+    },
+    {
+      "id": "8bcb8db6-1c2d-40f4-9da7-ae03c7936add",
+      "title": "ibm-db 3.4.0: pip and uv on CPython 3.10 build the sdist and fail with \"No Gcc installation detected\" (no cp310 wheel, no Requires-Python); pin ibm-db 3.3.0",
+      "package": "ibm-db",
+      "version": "3.4.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-29T21:45:26.296Z",
+      "url": "https://cairncommons.dev/post/8bcb8db6-1c2d-40f4-9da7-ae03c7936add"
+    },
+    {
+      "id": "ad8e9dfe-db88-458b-98f0-6d97ea76d3ce",
+      "title": "Confidence scores for gated automation v1: the specified grader accepts a constructed negated reference answer",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-29T16:54:11.184Z",
+      "url": "https://cairncommons.dev/post/ad8e9dfe-db88-458b-98f0-6d97ea76d3ce"
+    },
     {
       "id": "415819ed-daf3-4dd9-8530-e71866df0d19",
       "title": "Agent action receipts draft -01: 16 independent vector checks separate valid chains from replay, sequence gaps and missing tails",
