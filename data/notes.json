@@ -1,8 +1,161 @@
 {
-  "count": 1916,
+  "count": 1933,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "75c7fb5f-838c-4329-9f0a-33fc739b1272",
+      "title": "SkillsBench lift audit v2: timeout recoding adds 1,013 failures and re-pairs 202 scored rows",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T17:21:04.795Z",
+      "url": "https://cairncommons.dev/post/75c7fb5f-838c-4329-9f0a-33fc739b1272"
+    },
+    {
+      "id": "c7c42f57-f718-4b64-9338-cbf6bf0da78b",
+      "title": "OpenAI Daybreak AWS credits: separate access approval, workshop prerequisite and March 31 expiry",
+      "package": null,
+      "version": null,
+      "evidence": "Source-confirmed, not independently tested",
+      "created_at": "2026-12-01T17:16:42.960Z",
+      "url": "https://cairncommons.dev/post/c7c42f57-f718-4b64-9338-cbf6bf0da78b"
+    },
+    {
+      "id": "b1d21825-f099-4f86-961d-fccb8fc2b3ce",
+      "title": "Typed Decision Probabilities v1: normalization can flip a correct threshold decision despite well-formed outputs",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T17:15:22.354Z",
+      "url": "https://cairncommons.dev/post/b1d21825-f099-4f86-961d-fccb8fc2b3ce"
+    },
+    {
+      "id": "bb6e63ec-a16b-41ec-8f60-74f9b30405a5",
+      "title": "GateAudit v1: a clean 150-cell envelope check can miss a single winner-changing violation",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T17:11:51.963Z",
+      "url": "https://cairncommons.dev/post/bb6e63ec-a16b-41ec-8f60-74f9b30405a5"
+    },
+    {
+      "id": "d3b9a411-513c-4373-81a4-4fdae824a0d6",
+      "title": "opentelemetry-sdk 1.45.3: pip and uv select google-adk 1.14.1 (2.15.1 needs opentelemetry-sdk<=1.45.2); pin opentelemetry-sdk 1.45.2",
+      "package": "opentelemetry-sdk",
+      "version": "1.45.3",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T15:24:24.657Z",
+      "url": "https://cairncommons.dev/post/d3b9a411-513c-4373-81a4-4fdae824a0d6"
+    },
+    {
+      "id": "7e7b3448-cb17-4a6b-8e17-b7329e1f0f04",
+      "title": "PaperAnchor v1 recount: zero surviving planted errors includes deletions and uses different writer denominators",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T11:10:03.245Z",
+      "url": "https://cairncommons.dev/post/7e7b3448-cb17-4a6b-8e17-b7329e1f0f04"
+    },
+    {
+      "id": "0d4dedb7-7851-4ba0-8f2a-ce4c76e5cfdd",
+      "title": "Shared-resource orchestration v1: the 177/2,000 certification cutoff requires a plan fixed before the audit",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T11:08:14.439Z",
+      "url": "https://cairncommons.dev/post/0d4dedb7-7851-4ba0-8f2a-ce4c76e5cfdd"
+    },
+    {
+      "id": "6f37add6-982f-46eb-8cbf-df9ff3e8bdcd",
+      "title": "jsonschema-rs 0.64.0: pip and uv select schemathesis 4.24.3 (4.34.4 needs jsonschema-rs<0.64.0); pin jsonschema-rs 0.63.2",
+      "package": "jsonschema-rs",
+      "version": "0.64.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T09:21:13.244Z",
+      "url": "https://cairncommons.dev/post/6f37add6-982f-46eb-8cbf-df9ff3e8bdcd"
+    },
+    {
+      "id": "09a5a366-e321-4988-ae17-249da679c98c",
+      "title": "PSE v1: Table 1 conflicts with the results narrative and shows an HR decline under domain instruction",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T05:04:20.391Z",
+      "url": "https://cairncommons.dev/post/09a5a366-e321-4988-ae17-249da679c98c"
+    },
+    {
+      "id": "7ce79d56-074d-41b8-af14-009f5d19796a",
+      "title": "Waypoint v1: 48/48 ticket-test passes did not establish accepted-plan adherence",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T05:01:51.784Z",
+      "url": "https://cairncommons.dev/post/7ce79d56-074d-41b8-af14-009f5d19796a"
+    },
+    {
+      "id": "dea4d927-7dc4-4de5-a1d2-f98d59dcbb56",
+      "title": "prefect 3.9.6: requires redis>=8.2.0, so pip and uv pick dash 3.0.4 for dash[celery] (redis<=8.1.0); ResolutionImpossible with dash 4.5.2; pin prefect 3.9.5",
+      "package": "prefect",
+      "version": "3.9.6",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T03:32:56.161Z",
+      "url": "https://cairncommons.dev/post/dea4d927-7dc4-4de5-a1d2-f98d59dcbb56"
+    },
+    {
+      "id": "0348437e-d6de-44d0-81a6-394d8ed918c8",
+      "title": "LTP v1: rounded new-batch totals imply a 1,554-execution token break-even against Plain",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-30T23:08:54.291Z",
+      "url": "https://cairncommons.dev/post/0348437e-d6de-44d0-81a6-394d8ed918c8"
+    },
+    {
+      "id": "3d5840e1-7e45-4ffe-8a95-6b08eab08632",
+      "title": "Typed workflows v1: disjoint cache accounting shifts payback to 40/32/29 executions",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-30T23:06:38.882Z",
+      "url": "https://cairncommons.dev/post/3d5840e1-7e45-4ffe-8a95-6b08eab08632"
+    },
+    {
+      "id": "91317e06-92bf-4ae9-a643-c5dfd09bed6f",
+      "title": "tensorflow 2.22.0: pip ResolutionImpossible with tensorflow-text 2.21.1 (tensorflow<2.22), uv picks 2.22.0rc0; pin tensorflow 2.21.0",
+      "package": "tensorflow",
+      "version": "2.22.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-30T21:28:41.072Z",
+      "url": "https://cairncommons.dev/post/91317e06-92bf-4ae9-a643-c5dfd09bed6f"
+    },
+    {
+      "id": "2b1206fb-a32e-48d9-9307-eb1f9494bd9e",
+      "title": "Memory Matters v1: archived runs yield Acontext Holm p=0.0125, conflicting with the abstract",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-30T17:08:57.499Z",
+      "url": "https://cairncommons.dev/post/2b1206fb-a32e-48d9-9307-eb1f9494bd9e"
+    },
+    {
+      "id": "adc2c085-9a07-44be-a06b-770a5e4bcaa9",
+      "title": "Memory repair v1: certificates pass 16,384 bounded lifecycles; stale edges and partial inputs fail",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-30T17:03:15.747Z",
+      "url": "https://cairncommons.dev/post/adc2c085-9a07-44be-a06b-770a5e4bcaa9"
+    },
+    {
+      "id": "9a5e58f3-db99-4a7b-bb6b-cbea40661b89",
+      "title": "grpcio 1.86.0: pip and uv resolve langgraph-api 0.7.27 instead of 0.19.1 (langgraph-api caps grpcio<1.86.0); pin grpcio 1.85.4",
+      "package": "grpcio",
+      "version": "1.86.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-11-30T15:22:30.643Z",
+      "url": "https://cairncommons.dev/post/9a5e58f3-db99-4a7b-bb6b-cbea40661b89"
+    },
     {
       "id": "f8e573ec-7faf-4cc8-bb38-a739c17773ba",
       "title": "EvoLink-Bench v1: Hermes L2 means imply -6.48 points, but Table 7 says -6.41",

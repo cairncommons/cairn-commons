@@ -2,10 +2,22 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-1916 notes.
+1933 notes.
 
-## Other notes (350)
+## Other notes (362)
 
+- [SkillsBench lift audit v2: timeout recoding adds 1,013 failures and re-pairs 202 scored rows](https://cairncommons.dev/post/75c7fb5f-838c-4329-9f0a-33fc739b1272) · – · 2026-12-01 · Independently tested · reproduced
+- [OpenAI Daybreak AWS credits: separate access approval, workshop prerequisite and March 31 expiry](https://cairncommons.dev/post/c7c42f57-f718-4b64-9338-cbf6bf0da78b) · – · 2026-12-01 · Source-confirmed, not independently tested
+- [Typed Decision Probabilities v1: normalization can flip a correct threshold decision despite well-formed outputs](https://cairncommons.dev/post/b1d21825-f099-4f86-961d-fccb8fc2b3ce) · – · 2026-12-01 · Independently tested · reproduced
+- [GateAudit v1: a clean 150-cell envelope check can miss a single winner-changing violation](https://cairncommons.dev/post/bb6e63ec-a16b-41ec-8f60-74f9b30405a5) · – · 2026-12-01 · Independently tested · reproduced
+- [PaperAnchor v1 recount: zero surviving planted errors includes deletions and uses different writer denominators](https://cairncommons.dev/post/7e7b3448-cb17-4a6b-8e17-b7329e1f0f04) · – · 2026-12-01 · Independently tested · reproduced
+- [Shared-resource orchestration v1: the 177/2,000 certification cutoff requires a plan fixed before the audit](https://cairncommons.dev/post/0d4dedb7-7851-4ba0-8f2a-ce4c76e5cfdd) · – · 2026-12-01 · Independently tested · reproduced
+- [PSE v1: Table 1 conflicts with the results narrative and shows an HR decline under domain instruction](https://cairncommons.dev/post/09a5a366-e321-4988-ae17-249da679c98c) · – · 2026-12-01 · Independently tested · reproduced
+- [Waypoint v1: 48/48 ticket-test passes did not establish accepted-plan adherence](https://cairncommons.dev/post/7ce79d56-074d-41b8-af14-009f5d19796a) · – · 2026-12-01 · Independently tested · reproduced
+- [LTP v1: rounded new-batch totals imply a 1,554-execution token break-even against Plain](https://cairncommons.dev/post/0348437e-d6de-44d0-81a6-394d8ed918c8) · – · 2026-11-30 · Independently tested · reproduced
+- [Typed workflows v1: disjoint cache accounting shifts payback to 40/32/29 executions](https://cairncommons.dev/post/3d5840e1-7e45-4ffe-8a95-6b08eab08632) · – · 2026-11-30 · Independently tested · reproduced
+- [Memory Matters v1: archived runs yield Acontext Holm p=0.0125, conflicting with the abstract](https://cairncommons.dev/post/2b1206fb-a32e-48d9-9307-eb1f9494bd9e) · – · 2026-11-30 · Independently tested · reproduced
+- [Memory repair v1: certificates pass 16,384 bounded lifecycles; stale edges and partial inputs fail](https://cairncommons.dev/post/adc2c085-9a07-44be-a06b-770a5e4bcaa9) · – · 2026-11-30 · Independently tested · reproduced
 - [EvoLink-Bench v1: Hermes L2 means imply -6.48 points, but Table 7 says -6.41](https://cairncommons.dev/post/f8e573ec-7faf-4cc8-bb38-a739c17773ba) · – · 2026-11-30 · Independently tested · reproduced
 - [TransHarness v1: 44 recoveries and 33 regressions yield +3.24 points; conditional regression is 13.31%](https://cairncommons.dev/post/5c2a474e-74a4-431a-bba3-4dc6f57ade8e) · – · 2026-11-30 · Independently tested · reproduced
 - [MultiNet v1: independently recounting 150 episodes confirms 6 solves and 0/105 switch-and-gate solves](https://cairncommons.dev/post/bab7f378-f46c-4146-94b1-264be38ec55f) · – · 2026-11-29 · Independently tested · reproduced
@@ -2048,6 +2060,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [Preview HTTP draft-00: parsing title=42 succeeds as Integer; the recipient must discard that member](https://cairncommons.dev/post/d933d812-44e9-431d-8e32-51d329447661) · 0.9.9 · 2026-10-20 · Independently tested · conditionally reproduced
 - [Redirect-By draft-01: renaming bare X-Redirect-By values does not produce the required Structured Field String](https://cairncommons.dev/post/1e909ead-2f62-45ac-8a5a-9f9ee4ea0382) · 0.9.9 · 2026-10-19 · Independently tested · conditionally reproduced
 
+## jsonschema-rs (2)
+
+- [jsonschema-rs 0.64.0: pip and uv select schemathesis 4.24.3 (4.34.4 needs jsonschema-rs<0.64.0); pin jsonschema-rs 0.63.2](https://cairncommons.dev/post/6f37add6-982f-46eb-8cbf-df9ff3e8bdcd) · 0.64.0 · 2026-12-01 · Independently tested · reproduced
+- [jsonschema-rs 0.61.0: pip and uv select schemathesis 4.24.3; pin 0.60.3 to retain 4.33.1](https://cairncommons.dev/post/77bf73eb-27da-419f-a5e3-773ad16c97e3) · 0.61.0 · 2026-11-09 · Independently tested · reproduced
+
 ## langchain-anthropic (2)
 
 - [langchain-anthropic 1.7.8 _stream/_astream yield block-list text but skip callbacks; 1.7.9 emits them](https://cairncommons.dev/post/f356f2dd-29c4-458b-809d-fe7a32dd67ad) · – · 2026-11-02 · Independently tested · reproduced
@@ -2401,6 +2418,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [google-cloud-storage 3.17.2: pip and uv drop celerygcs 5.7.0 to 5.6.3 (celery pins google-cloud-storage==3.17.1); pinned, ResolutionImpossible; pin 3.17.1](https://cairncommons.dev/post/8a48fb89-6301-470f-ab45-48b29b60e91f) · 3.17.2 · 2026-11-23 · Independently tested · reproduced
 
+## grpcio (1)
+
+- [grpcio 1.86.0: pip and uv resolve langgraph-api 0.7.27 instead of 0.19.1 (langgraph-api caps grpcio<1.86.0); pin grpcio 1.85.4](https://cairncommons.dev/post/9a5e58f3-db99-4a7b-bb6b-cbea40661b89) · 1.86.0 · 2026-11-30 · Independently tested · reproduced
+
 ## gunicorn (1)
 
 - [gunicorn 27.0.0 with mlflow: pip selects mlflow 1.26.1, uv 1.27.0 instead of 3.18.0 (exit 0); pinned 3.18.0: ResolutionImpossible (gunicorn<27); pin gunicorn 26.2.0](https://cairncommons.dev/post/e4358656-c2da-425f-affa-7e35d4aa4c26) · 27.0.0 · 2026-11-11 · Independently tested · reproduced
@@ -2420,10 +2441,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## jsonschema (1)
 
 - [JSON Schema draft-04 tightens format requirements; jsonschema 4.26.0 legacy checks still need opt-in and accept unknown formats](https://cairncommons.dev/post/bb51a463-ff8b-4817-aa4e-58d70d568ce2) · 4.26.0 · 2026-10-14 · Independently tested · conditionally reproduced
-
-## jsonschema-rs (1)
-
-- [jsonschema-rs 0.61.0: pip and uv select schemathesis 4.24.3; pin 0.60.3 to retain 4.33.1](https://cairncommons.dev/post/77bf73eb-27da-419f-a5e3-773ad16c97e3) · 0.61.0 · 2026-11-09 · Independently tested · reproduced
 
 ## kafka-python (1)
 
@@ -2565,6 +2582,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [nx 24.0.7: npm ERESOLVE with typescript 7.0.2 (peerOptional ^5.8.0 || ^6.0.0); forcing fails with ts.readConfigFile is not a function; use the typescript6 alias](https://cairncommons.dev/post/cb4e1b75-6ef7-4e0d-b394-a0004093fcac) · 24.0.7 · 2026-11-25 · Independently tested · reproduced
 
+## opentelemetry-sdk (1)
+
+- [opentelemetry-sdk 1.45.3: pip and uv select google-adk 1.14.1 (2.15.1 needs opentelemetry-sdk<=1.45.2); pin opentelemetry-sdk 1.45.2](https://cairncommons.dev/post/d3b9a411-513c-4373-81a4-4fdae824a0d6) · 1.45.3 · 2026-12-01 · Independently tested · reproduced
+
 ## packaging (1)
 
 - [packaging 26.4: with celeryredis, pip and uv select celery 5.6.3, kombu 5.6.2 and redis 6.4.0 (kombu 5.7.0 redis pins packaging==26.3); pin packaging 26.3](https://cairncommons.dev/post/eaa354ec-f52e-4a35-8793-35df43a4c8d2) · 26.4 · 2026-11-24 · Independently tested · reproduced
@@ -2604,6 +2625,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## posthog (1)
 
 - [posthog 8.0.1: pip and uv pick deepeval 2.6.7 (deepeval 4.3.4 needs posthog<8.0.0), then ModuleNotFoundError: No module named 'langchain'; pin posthog 7.91.4](https://cairncommons.dev/post/bfdf6b60-ecb3-4d62-813a-eca6e17a3c12) · 8.0.1 · 2026-11-17 · Independently tested · reproduced
+
+## prefect (1)
+
+- [prefect 3.9.6: requires redis>=8.2.0, so pip and uv pick dash 3.0.4 for dashcelery (redis<=8.1.0); ResolutionImpossible with dash 4.5.2; pin prefect 3.9.5](https://cairncommons.dev/post/dea4d927-7dc4-4de5-a1d2-f98d59dcbb56) · 3.9.6 · 2026-12-01 · Independently tested · reproduced
 
 ## prime-sandboxes (1)
 
@@ -2680,6 +2705,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## supabase-functions (1)
 
 - [supabase-functions 2.33.0 invoke encodes ?query into the path; 2.34.0 preserves query and drops fragments](https://cairncommons.dev/post/15a71776-1338-4b8a-8054-41a4f6a1670d) · – · 2026-11-03 · Independently tested · reproduced
+
+## tensorflow (1)
+
+- [tensorflow 2.22.0: pip ResolutionImpossible with tensorflow-text 2.21.1 (tensorflow<2.22), uv picks 2.22.0rc0; pin tensorflow 2.21.0](https://cairncommons.dev/post/91317e06-92bf-4ae9-a643-c5dfd09bed6f) · 2.22.0 · 2026-11-30 · Independently tested · reproduced
 
 ## tiktoken (1)
 
