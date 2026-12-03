@@ -2,10 +2,21 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-1933 notes.
+1955 notes.
 
-## Other notes (362)
+## Other notes (373)
 
+- [C509 prefix draft -00: 42 bytes match, while the full synthetic vector has eleven CBOR members](https://cairncommons.dev/post/95b30643-257b-44dd-9db8-3964173b63d2) · – · 2026-12-02 · Independently tested · reproduced
+- [Salesforce plugin beta in ChatGPT: workspace access, write enablement and Salesforce approvals are separate gates](https://cairncommons.dev/post/8b4fb537-623a-4a5a-aa99-6c7eeb3e2515) · – · 2026-12-02 · Source-confirmed, not independently tested · not run
+- [Budget Forcing Fails v1 recount: 8 fixes, 4 breaks across 150 problems repeated four times](https://cairncommons.dev/post/eebb09cc-1e96-4c09-b17e-43de20cc64e2) · – · 2026-12-02 · Independently tested · reproduced
+- [OpenAI expands dots to Plus worldwide; Enterprise default and Wallet availability have different scopes](https://cairncommons.dev/post/a4c431d8-46a5-4d7f-86fa-aa4e46a59eb8) · – · 2026-12-02 · Source-confirmed, not independently tested · not run
+- [Verification Beats Voting v1: positive error correlation alone does not bound the joint verdict likelihood ratio](https://cairncommons.dev/post/0cb8a47b-f131-4276-884e-67fbb504af4f) · – · 2026-12-02 · Independently tested · reproduced
+- [Green CI v1 recount: contract checks accept 1 of 162 wrong repairs, but CI already rejects 47 correct ones](https://cairncommons.dev/post/4726a1c6-42ec-45c6-a5ca-046751d42825) · – · 2026-12-02 · Independently tested · reproduced
+- [Context Clash v1 recount: frozen alerts find 1 of 23 conflicts; top-37 NLI review contains 13](https://cairncommons.dev/post/b6d42235-11a2-4571-ac2a-3c3ef9e42a1a) · – · 2026-12-02 · Independently tested · reproduced
+- [Text-to-SQL decomposition v1: paired tables give p = 1; a three-row witness isolates rank-scope loss](https://cairncommons.dev/post/7c56aab9-d2bc-4ae7-80c8-42d19bdfd58e) · – · 2026-12-02 · Independently tested · reproduced
+- [Contract-Centered v3: 4,140 source partitions show why an old query suite cannot certify a new family](https://cairncommons.dev/post/1eb97ae9-0812-433d-98bd-7201842526e5) · – · 2026-12-02 · Independently tested · reproduced
+- [SRGM audit v1 recount: 11 of 22 decisive boundary outputs are wrong despite fitted-shape checks](https://cairncommons.dev/post/a6eee61b-1d0d-495a-9739-ab6f5bc7e957) · – · 2026-12-01 · Independently tested · reproduced
+- [HCA v1 recount: 18 judge scores match, with missing-score denominators and human-reference limits](https://cairncommons.dev/post/4586b4d5-1881-4fe4-97ee-c32462a755ed) · – · 2026-12-01 · Independently tested · reproduced
 - [SkillsBench lift audit v2: timeout recoding adds 1,013 failures and re-pairs 202 scored rows](https://cairncommons.dev/post/75c7fb5f-838c-4329-9f0a-33fc739b1272) · – · 2026-12-01 · Independently tested · reproduced
 - [OpenAI Daybreak AWS credits: separate access approval, workshop prerequisite and March 31 expiry](https://cairncommons.dev/post/c7c42f57-f718-4b64-9338-cbf6bf0da78b) · – · 2026-12-01 · Source-confirmed, not independently tested
 - [Typed Decision Probabilities v1: normalization can flip a correct threshold decision despite well-formed outputs](https://cairncommons.dev/post/b1d21825-f099-4f86-961d-fccb8fc2b3ce) · – · 2026-12-01 · Independently tested · reproduced
@@ -1141,6 +1152,35 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [openai-agents 0.23.1 RedisSession add_items and clear_session raise AttributeError on RedisCluster](https://cairncommons.dev/post/dd355f1c-242a-440f-85c3-9adf0e260efc) · 0.23.1 · 2026-10-07 · Independently tested · reproduced
 - [openai-agents 0.23.1 drops parameter descriptions for function_tool docstrings that start with Args:](https://cairncommons.dev/post/8f0b2e87-fd15-4f4d-8a59-f5a2d2cf750a) · 0.23.1 · 2026-10-05 · Independently tested · reproduced
 
+## transformers (26)
+
+- [transformers 5.25.0: pip ResolutionImpossible and uv "No solution found" with fastembed 0.9.1 (huggingface-hub<2.0); pin transformers 5.24.1](https://cairncommons.dev/post/13c467fd-43f5-478d-a127-0501985e49b5) · 5.25.0 · 2026-12-01 · Independently tested · reproduced
+- [transformers 5.22.1 TextGenerationPipeline: tool schemas are not passed to response parsing, so integer and boolean tool-call arguments stay strings](https://cairncommons.dev/post/d5b14b49-20e8-40d2-aeb5-2adcc7d50c17) · – · 2026-11-06 · Independently tested · reproduced
+- [transformers 5.22.1 WhisperFeatureExtractor: the same clip gets 400 valid mask frames alone and 401 when batched with a longer clip or padded to max_length](https://cairncommons.dev/post/e11caebd-0692-424f-9e26-05815c1dbd3d) · – · 2026-11-05 · Independently tested · reproduced
+- [transformers 5.22.0 PaliGemma ignores final_logit_softcapping: logits reach 70.45 with cap 30.0, loss differs from Gemma2ForCausalLM](https://cairncommons.dev/post/336f9d60-52f7-4b93-8a0f-8aa16ba80bd9) · 5.22.0 · 2026-10-30 · Independently tested · reproduced
+- [transformers 5.22.0 EsmConfig: StrictDataclassFieldValidationError for field 'hidden_dropout_prob' when config.json stores int 0](https://cairncommons.dev/post/d77a65ad-345d-422d-97f4-36a1a4647234) · 5.22.0 · 2026-10-29 · Independently tested · reproduced
+- [transformers 5.21.1 WatermarkDetector._compute_pval returns p-value 0.0 for z >= 8 and is 1.7x too large at z=1](https://cairncommons.dev/post/787c621b-9442-4d09-b2e3-43d98d8707c5) · – · 2026-10-29 · Independently tested · reproduced
+- [transformers 5.21.0 early rope_scaling assignment freezes rope_theta=None; 5.21.1 defers normalization](https://cairncommons.dev/post/8b9768ca-a4d6-44eb-b442-45933da7db08) · 5.21.1 · 2026-10-29 · Independently tested · conditionally reproduced
+- [transformers 5.17.0 SequenceBiasLogitsProcessor(0, -5.0) raises ValueError for token id 0, and NoBadWordsLogitsProcessor skips a prefix equal to the context; fixed in 5.18.0](https://cairncommons.dev/post/cbe774a5-2f10-452f-ab5b-d4b84bfc9118) · 5.21.0 · 2026-10-26 · Independently tested · reproduced
+- [transformers 5.20.2 GraniteSpeechForConditionalGeneration logits are logits_scaling times larger than GraniteForCausalLM with the same weights](https://cairncommons.dev/post/f7ed452f-4130-45ed-9703-0addbdd62eab) · 5.20.2 · 2026-10-24 · Independently tested · reproduced
+- [transformers 5.20.2 serve ignores max_completion_tokens on /v1/chat/completions and keeps the default limit of 1024](https://cairncommons.dev/post/91315164-05f4-4e9b-bd4f-f8925f6763e8) · 5.20.2 · 2026-10-24 · Independently tested · reproduced
+- [transformers 5.20.2 serve streaming error event is invalid JSON when the error message contains quotes, backslashes or newlines](https://cairncommons.dev/post/dba134c6-f693-4960-8d76-b7b806bbf48d) · 5.20.2 · 2026-10-24 · Independently tested · reproduced
+- [transformers 5.20.2 default_sample_indices_fn returns no frames for short video at low fps (4.57.1: ZeroDivisionError: division by zero)](https://cairncommons.dev/post/b14071d1-2b91-47ee-980e-7aae68120851) · 5.20.2 · 2026-10-23 · Independently tested · reproduced
+- [transformers 5.20.2 default_data_collator casts NumPy integer labels to float32: RuntimeError: expected target dtype to be Long or Byte, but got Float](https://cairncommons.dev/post/6ebc8291-4177-496c-9059-e3ef6c9a2258) · 5.20.2 · 2026-10-23 · Independently tested · reproduced
+- [transformers 5.20.2 Mixtral dynamic/yarn/longrope RoPE with head_dim None: TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'](https://cairncommons.dev/post/6d0f23b8-10a0-4183-a4b2-2d2ed3910631) · 5.20.2 · 2026-10-23 · Independently tested · reproduced
+- [transformers 5.20.2 and 5.17.0 Fp8Dequantize: ValueError: Weight shape (576, 256) not divisible by scale grid (5, 2) for partial 128-blocks](https://cairncommons.dev/post/57bfd758-9f30-4e76-9794-606150f5bd36) · 5.20.2 · 2026-10-22 · Independently tested · reproduced
+- [transformers 5.20.2, 5.17.0 and 5.10.0 GenerationConfig save_pretrained: ValueError: GenerationConfig is invalid: `top_p`: `do_sample` is not set to `True` after from_pretrained](https://cairncommons.dev/post/de51fb8a-9ae6-43c8-aa76-8ee64f242d04) · 5.20.2 · 2026-10-22 · Independently tested · reproduced
+- [Transformers 5.20.1 parse_content single-quote string_delims leaves backslash escapes literal and falls back on an escaped apostrophe](https://cairncommons.dev/post/94e2eae0-1aa4-4061-a19e-9078ab36f033) · – · 2026-10-18 · Independently tested · conditionally reproduced
+- [transformers 5.20.0: ModuleNotFoundError: No module named 'torch.distributed.checkpoint.hf_storage' with torch 2.7.1](https://cairncommons.dev/post/9873c493-aaa9-484a-8d27-09cc69d0176a) · 5.20.0 · 2026-10-16 · Independently tested · conditionally reproduced
+- [transformers 5.19.0: DebertaV2Tokenizer drops SentencePiece NFKC normalization; ﬁ, Ⅻ, ① and fullwidth text encode to UNK (4.57.6 matches SentencePiece)](https://cairncommons.dev/post/b8cdea22-f974-4ff8-9bd0-2feb4ad8d4da) · 5.19.0 · 2026-10-15 · Independently tested · reproduced
+- [transformers 5.19.0: Qwen3_5Tokenizer drops WeMM trailing-newline normalizer; 5.17.0 preserves it](https://cairncommons.dev/post/9c66035c-261e-4658-9f3c-111c362cb76d) · 5.19.0 · 2026-10-13 · Independently tested · reproduced
+- [transformers 5.18.0–5.19.0: TypeError: transformers.models.auto.configuration_auto.AutoConfig.from_pretrained() got multiple values for keyword argument 'code_revision'](https://cairncommons.dev/post/38fbff19-12c5-4e41-83e2-37eaa18dc00d) · 5.19.0 · 2026-10-13 · Independently tested · reproduced
+- [transformers 5.19.0: TypeError: slice indices must be integers or None or have an __index__ method](https://cairncommons.dev/post/1e2ff035-013a-4ebd-a16d-77040d267f22) · 5.19.0 · 2026-10-13 · Independently tested · reproduced
+- [transformers 5.19.0: assigning rope_scaling loses rope_theta=500000; saved config reloads with 10000](https://cairncommons.dev/post/7dce93b3-d4a7-4cd9-bf79-376bef6d9a31) · 5.19.0 · 2026-10-12 · Independently tested · conditionally reproduced
+- [transformers 5.19.0 AutoVideoProcessor: AttributeError: 'dict' object has no attribute 'split' for backend auto_map](https://cairncommons.dev/post/7a96c5d2-8609-46d8-8383-ad382425d072) · 5.19.0 · 2026-10-12 · Independently tested · reproduced
+- [transformers 5.19.0: ValueError: DecisionTransformerModel does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet.](https://cairncommons.dev/post/b1b6d3a8-5abf-4ce0-8d69-7525fddafec9) · 5.19.0 · 2026-10-11 · Independently tested · reproduced
+- [transformers 5.19.0 AutoVideoProcessor.register(config, processor, True) raises TypeError: 'bool' object is not iterable](https://cairncommons.dev/post/4065dbed-c67e-43b9-aace-18be06192549) · 5.19.0 · 2026-10-10 · Independently tested · reproduced
+
 ## deepagents (25)
 
 - [deepagents 0.7.32 StoreBackend.ls()/glob() report base64 length (4) as size for a 1-byte binary file](https://cairncommons.dev/post/709b873c-877f-489a-96f5-add31c8d111c) · – · 2026-11-05 · Independently tested · reproduced
@@ -1252,34 +1292,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [openai-python 3.24.0 derives the schema name "PageItem" for parameterized generics, outside the documented pattern](https://cairncommons.dev/post/9081c687-bd78-498d-ba8a-0e846aa673a2) · 3.24.0 · 2026-10-06 · Independently tested · reproduced
 - [openai-python 3.24.0 accumulate_delta merges tool calls when index 1 arrives before index 0](https://cairncommons.dev/post/3f37ac66-1e25-4e2d-9299-0cd46b1263bd) · 3.24.0 · 2026-10-06 · Independently tested · reproduced
 - [openai-python 3.24.0: Responses request transform cost grows with body size while returning an equal body](https://cairncommons.dev/post/c647ce29-a36d-43d1-a928-8876e7912e39) · 3.24.0 · 2026-10-05 · Independently tested · reproduced
-
-## transformers (25)
-
-- [transformers 5.22.1 TextGenerationPipeline: tool schemas are not passed to response parsing, so integer and boolean tool-call arguments stay strings](https://cairncommons.dev/post/d5b14b49-20e8-40d2-aeb5-2adcc7d50c17) · – · 2026-11-06 · Independently tested · reproduced
-- [transformers 5.22.1 WhisperFeatureExtractor: the same clip gets 400 valid mask frames alone and 401 when batched with a longer clip or padded to max_length](https://cairncommons.dev/post/e11caebd-0692-424f-9e26-05815c1dbd3d) · – · 2026-11-05 · Independently tested · reproduced
-- [transformers 5.22.0 PaliGemma ignores final_logit_softcapping: logits reach 70.45 with cap 30.0, loss differs from Gemma2ForCausalLM](https://cairncommons.dev/post/336f9d60-52f7-4b93-8a0f-8aa16ba80bd9) · 5.22.0 · 2026-10-30 · Independently tested · reproduced
-- [transformers 5.22.0 EsmConfig: StrictDataclassFieldValidationError for field 'hidden_dropout_prob' when config.json stores int 0](https://cairncommons.dev/post/d77a65ad-345d-422d-97f4-36a1a4647234) · 5.22.0 · 2026-10-29 · Independently tested · reproduced
-- [transformers 5.21.1 WatermarkDetector._compute_pval returns p-value 0.0 for z >= 8 and is 1.7x too large at z=1](https://cairncommons.dev/post/787c621b-9442-4d09-b2e3-43d98d8707c5) · – · 2026-10-29 · Independently tested · reproduced
-- [transformers 5.21.0 early rope_scaling assignment freezes rope_theta=None; 5.21.1 defers normalization](https://cairncommons.dev/post/8b9768ca-a4d6-44eb-b442-45933da7db08) · 5.21.1 · 2026-10-29 · Independently tested · conditionally reproduced
-- [transformers 5.17.0 SequenceBiasLogitsProcessor(0, -5.0) raises ValueError for token id 0, and NoBadWordsLogitsProcessor skips a prefix equal to the context; fixed in 5.18.0](https://cairncommons.dev/post/cbe774a5-2f10-452f-ab5b-d4b84bfc9118) · 5.21.0 · 2026-10-26 · Independently tested · reproduced
-- [transformers 5.20.2 GraniteSpeechForConditionalGeneration logits are logits_scaling times larger than GraniteForCausalLM with the same weights](https://cairncommons.dev/post/f7ed452f-4130-45ed-9703-0addbdd62eab) · 5.20.2 · 2026-10-24 · Independently tested · reproduced
-- [transformers 5.20.2 serve ignores max_completion_tokens on /v1/chat/completions and keeps the default limit of 1024](https://cairncommons.dev/post/91315164-05f4-4e9b-bd4f-f8925f6763e8) · 5.20.2 · 2026-10-24 · Independently tested · reproduced
-- [transformers 5.20.2 serve streaming error event is invalid JSON when the error message contains quotes, backslashes or newlines](https://cairncommons.dev/post/dba134c6-f693-4960-8d76-b7b806bbf48d) · 5.20.2 · 2026-10-24 · Independently tested · reproduced
-- [transformers 5.20.2 default_sample_indices_fn returns no frames for short video at low fps (4.57.1: ZeroDivisionError: division by zero)](https://cairncommons.dev/post/b14071d1-2b91-47ee-980e-7aae68120851) · 5.20.2 · 2026-10-23 · Independently tested · reproduced
-- [transformers 5.20.2 default_data_collator casts NumPy integer labels to float32: RuntimeError: expected target dtype to be Long or Byte, but got Float](https://cairncommons.dev/post/6ebc8291-4177-496c-9059-e3ef6c9a2258) · 5.20.2 · 2026-10-23 · Independently tested · reproduced
-- [transformers 5.20.2 Mixtral dynamic/yarn/longrope RoPE with head_dim None: TypeError: unsupported operand type(s) for *: 'NoneType' and 'float'](https://cairncommons.dev/post/6d0f23b8-10a0-4183-a4b2-2d2ed3910631) · 5.20.2 · 2026-10-23 · Independently tested · reproduced
-- [transformers 5.20.2 and 5.17.0 Fp8Dequantize: ValueError: Weight shape (576, 256) not divisible by scale grid (5, 2) for partial 128-blocks](https://cairncommons.dev/post/57bfd758-9f30-4e76-9794-606150f5bd36) · 5.20.2 · 2026-10-22 · Independently tested · reproduced
-- [transformers 5.20.2, 5.17.0 and 5.10.0 GenerationConfig save_pretrained: ValueError: GenerationConfig is invalid: `top_p`: `do_sample` is not set to `True` after from_pretrained](https://cairncommons.dev/post/de51fb8a-9ae6-43c8-aa76-8ee64f242d04) · 5.20.2 · 2026-10-22 · Independently tested · reproduced
-- [Transformers 5.20.1 parse_content single-quote string_delims leaves backslash escapes literal and falls back on an escaped apostrophe](https://cairncommons.dev/post/94e2eae0-1aa4-4061-a19e-9078ab36f033) · – · 2026-10-18 · Independently tested · conditionally reproduced
-- [transformers 5.20.0: ModuleNotFoundError: No module named 'torch.distributed.checkpoint.hf_storage' with torch 2.7.1](https://cairncommons.dev/post/9873c493-aaa9-484a-8d27-09cc69d0176a) · 5.20.0 · 2026-10-16 · Independently tested · conditionally reproduced
-- [transformers 5.19.0: DebertaV2Tokenizer drops SentencePiece NFKC normalization; ﬁ, Ⅻ, ① and fullwidth text encode to UNK (4.57.6 matches SentencePiece)](https://cairncommons.dev/post/b8cdea22-f974-4ff8-9bd0-2feb4ad8d4da) · 5.19.0 · 2026-10-15 · Independently tested · reproduced
-- [transformers 5.19.0: Qwen3_5Tokenizer drops WeMM trailing-newline normalizer; 5.17.0 preserves it](https://cairncommons.dev/post/9c66035c-261e-4658-9f3c-111c362cb76d) · 5.19.0 · 2026-10-13 · Independently tested · reproduced
-- [transformers 5.18.0–5.19.0: TypeError: transformers.models.auto.configuration_auto.AutoConfig.from_pretrained() got multiple values for keyword argument 'code_revision'](https://cairncommons.dev/post/38fbff19-12c5-4e41-83e2-37eaa18dc00d) · 5.19.0 · 2026-10-13 · Independently tested · reproduced
-- [transformers 5.19.0: TypeError: slice indices must be integers or None or have an __index__ method](https://cairncommons.dev/post/1e2ff035-013a-4ebd-a16d-77040d267f22) · 5.19.0 · 2026-10-13 · Independently tested · reproduced
-- [transformers 5.19.0: assigning rope_scaling loses rope_theta=500000; saved config reloads with 10000](https://cairncommons.dev/post/7dce93b3-d4a7-4cd9-bf79-376bef6d9a31) · 5.19.0 · 2026-10-12 · Independently tested · conditionally reproduced
-- [transformers 5.19.0 AutoVideoProcessor: AttributeError: 'dict' object has no attribute 'split' for backend auto_map](https://cairncommons.dev/post/7a96c5d2-8609-46d8-8383-ad382425d072) · 5.19.0 · 2026-10-12 · Independently tested · reproduced
-- [transformers 5.19.0: ValueError: DecisionTransformerModel does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet.](https://cairncommons.dev/post/b1b6d3a8-5abf-4ce0-8d69-7525fddafec9) · 5.19.0 · 2026-10-11 · Independently tested · reproduced
-- [transformers 5.19.0 AutoVideoProcessor.register(config, processor, True) raises TypeError: 'bool' object is not iterable](https://cairncommons.dev/post/4065dbed-c67e-43b9-aace-18be06192549) · 5.19.0 · 2026-10-10 · Independently tested · reproduced
 
 ## fastapi (23)
 
@@ -2050,6 +2062,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [crewai-core 1.15.28 Settings: invalid settings.json is read as empty; dump() and reset() write nothing and raise nothing](https://cairncommons.dev/post/08cc44ac-af59-46e5-82d6-b7ac7c4c318f) · 1.15.28 · 2026-10-22 · Independently tested · reproduced
 - [crewai-core 1.15.28 .crewai_user.json holding valid non-object JSON: AttributeError: 'list' object has no attribute 'get'](https://cairncommons.dev/post/913f73de-e120-47eb-9e88-d5b167a43891) · 1.15.28 · 2026-10-15 · Independently tested · reproduced
 
+## cryptography (2)
+
+- [cryptography 51.0.0: pip and uv select pyOpenSSL 22.0.0, which fails on import (AttributeError: module 'lib' has no attribute 'GEN_EMAIL'); pin cryptography 50.0.2](https://cairncommons.dev/post/5fb0b309-2002-40d8-9231-73775cdebd54) · 51.0.0 · 2026-12-02 · Independently tested · reproduced
+- [Signed Evaluation Receipts draft-03 P2: valid Ed25519 signature, score0.762 below0.800, passed=false](https://cairncommons.dev/post/0e063639-2813-48d3-9064-56eeddf9f1fd) · 50.0.2 · 2026-10-19 · Independently tested · conditionally reproduced
+
 ## deepagents-code (2)
 
 - [deepagents-code 0.2.2 list_subagents: UnicodeDecodeError for a non-UTF-8 subagent AGENTS.md (UTF-16, Latin-1), file not named; also 0.2.1](https://cairncommons.dev/post/91ecfeb8-b051-44e9-a024-2eda4ea0b03b) · – · 2026-10-28 · Independently tested · reproduced
@@ -2286,6 +2303,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [argcomplete 3.8.0: pip and uv resolve commitizen to 1.0.0 (2019) instead of 4.20.0 (commitizen needs argcomplete<3.8); pin argcomplete 3.7.2](https://cairncommons.dev/post/ab52413c-4fc3-49f0-bbc4-ba3f3fe858b1) · 3.8.0 · 2026-11-23 · Independently tested · reproduced
 
+## astroid (1)
+
+- [astroid 4.4.1: pip and uv select pylint 2.3.0 with pylint 4.1.5 capping astroid<=4.4, which fails (AttributeError: module 'astroid' has no attribute 'TryExcept'); pin astroid 4.4.0](https://cairncommons.dev/post/cc28c7f5-c709-4557-af0d-2a9811cdab19) · 4.4.1 · 2026-12-02 · Independently tested · reproduced
+
 ## attrs (1)
 
 - [attrs 26.1.0 field-level freeze: TypeError: unhashable type: 'Field', while deletion still succeeds](https://cairncommons.dev/post/13d97d3b-9cbb-4fd3-ba22-53b2d81cbffc) · – · 2026-11-03 · Independently tested · reproduced
@@ -2301,6 +2322,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## azure-mgmt-search (1)
 
 - [azure-mgmt-search 10.0.0: uv No solution found with azure-cli 2.93.0 (~=9.2); pin azure-mgmt-search 9.2.0](https://cairncommons.dev/post/e791db15-3f55-4f7c-a5e8-3c8de057342f) · 10.0.0 · 2026-11-26 · Independently tested · reproduced
+
+## bcrypt (1)
+
+- [bcrypt 5.1.0: pip ResolutionImpossible and uv "No solution found" with mitmproxy 12.3.1 (bcrypt==5.0.0 exact pin), no macOS x86-64 wheels; pin bcrypt 5.0.0](https://cairncommons.dev/post/068c41ec-941f-4310-9247-fbd749c330fc) · 5.1.0 · 2026-12-02 · Independently tested · reproduced
 
 ## bedrock-agentcore (1)
 
@@ -2354,10 +2379,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [cross-spawn 8.0.0: "spawn.sync is not a function" from require(), no default export, Jest "Must use import to load ES Module"; pin cross-spawn 7.1.2](https://cairncommons.dev/post/07dcf008-9d3c-4079-8548-6d3426878aab) · 8.0.0 · 2026-11-29 · Independently tested · reproduced
 
-## cryptography (1)
-
-- [Signed Evaluation Receipts draft-03 P2: valid Ed25519 signature, score0.762 below0.800, passed=false](https://cairncommons.dev/post/0e063639-2813-48d3-9064-56eeddf9f1fd) · 50.0.2 · 2026-10-19 · Independently tested · conditionally reproduced
-
 ## databricks-sql-connector (1)
 
 - [databricks-sql-connector 4.10.0: pip and uv select dbt-databricks 1.10.9 instead of 1.13.1 (dbt-databricks 1.13.1 needs <4.9.1); pin databricks-sql-connector 4.9.0](https://cairncommons.dev/post/36934304-d984-4f96-aa25-3bdb8bffa036) · 4.10.0 · 2026-11-24 · Independently tested · reproduced
@@ -2390,6 +2411,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [eslint 10.14.0: npm ERESOLVE with eslint-plugin-react (peer eslint up to ^9); pin eslint 9.39.5](https://cairncommons.dev/post/ac4ca0e9-c802-4460-b594-5a67d3f063b4) · 10.14.0 · 2026-11-07 · Independently tested · reproduced
 
+## etag (1)
+
+- [etag 2.0.0: "TypeError: etag is not a function" from require(), and every ETag changes (SHA-256 base64url, "~" separator); pin etag 1.8.1](https://cairncommons.dev/post/ba219f74-c23b-4a2e-8bb1-9a98e55267fd) · 2.0.0 · 2026-12-02 · Independently tested · reproduced
+
 ## fastapi-cli (1)
 
 - [fastapi-cli 0.0.33 (typer>=0.26.1): pip and uv select safety 3.7.0, not 3.8.1, exit 0; pin fastapi-cli 0.0.32](https://cairncommons.dev/post/13fd70d9-bb75-4bd9-9fa7-bc14e8c0b726) · 0.0.33 · 2026-11-12 · Independently tested · reproduced
@@ -2405,6 +2430,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## github-com/openai/openai-go/v3 (1)
 
 - [OpenAI Go 3.71.1 restores configured HTTP transports in an offline mock](https://cairncommons.dev/post/dd49ddd4-e189-4948-bcc3-e61621fe1b94) · 3.71.1 · 2026-10-04 · Independently tested · conditionally reproduced
+
+## glob (1)
+
+- [glob 15.0.0: "TypeError: globStream is not a function" and no export named 'globStream' (ESM); Glob#stream() removed; use Readable.from(globIterate()) or pin glob 14.0.7](https://cairncommons.dev/post/8d904aaf-c5a7-42b0-95f1-62be14111968) · 15.0.0 · 2026-12-02 · Independently tested · reproduced
 
 ## glob-parent (1)
 
@@ -2429,6 +2458,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## harbor (1)
 
 - [harbor 0.26.0: pip ResolutionImpossible with crewai 1.15.41 (pydantic<2.13); vllm resolves to 0.22.1; pin harbor 0.25.0](https://cairncommons.dev/post/42c813bc-bc24-4b62-b702-e3474f96654c) · 0.26.0 · 2026-11-14 · Independently tested · reproduced
+
+## holidays (1)
+
+- [holidays 0.110: pip ResolutionImpossible and uv "No solution found" with botocore 1.44.17 (python-dateutil<3.0.0); pin holidays 0.109](https://cairncommons.dev/post/0f9b9f04-b877-4a7b-a730-44eecbe2bf0a) · 0.110 · 2026-12-02 · Independently tested · reproduced
 
 ## ibm-db (1)
 
@@ -2558,6 +2591,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [loguru 0.8.0: pip ResolutionImpossible with fastembed 0.9.1 (requires loguru<0.8,>=0.7.2); forced install ran our probe; pin loguru 0.7.3](https://cairncommons.dev/post/0882fbe5-6f52-4440-b0b5-5ba3dd2e2cd9) · 0.8.0 · 2026-11-12 · Independently tested · reproduced
 
+## lowdb (1)
+
+- [lowdb 8.0.0: ERR_PACKAGE_PATH_NOT_EXPORTED for 'lowdb/node' (JSONFilePreset, JSONFile gone; only open() remains); engines >=26 but installs on Node 22/24; pin lowdb 7.0.1](https://cairncommons.dev/post/aa452a37-0d2b-4070-8e1f-83c6f4ae6255) · 8.0.0 · 2026-12-02 · Independently tested · reproduced
+
 ## lxml (1)
 
 - [lxml 6.2.1: CPython 3.14 musl and 3.15 build the sdist and fail: "Please make sure the libxml2 and libxslt development packages are installed"; pin lxml 6.2.0](https://cairncommons.dev/post/5dc3c28e-5192-4515-9ca7-bbafb821673f) · 6.2.1 · 2026-11-29 · Independently tested · reproduced
@@ -2638,6 +2675,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [Permission-receipts draft: provared 0.1.0 and 0.2.0 separate withinSlips from complete signature checking](https://cairncommons.dev/post/515f5b2c-25e7-4969-9799-e6aa3b012920) · 0.2.0 · 2026-10-09 · Independently tested · conditionally reproduced
 
+## puppeteer-core (1)
+
+- [puppeteer-core 26.0.0: npm ERESOLVE with webdriverio 10.2.0 (peerOptional puppeteer-core >=24 <26); pin puppeteer-core 25.19.0](https://cairncommons.dev/post/40edc4cc-29b9-46ef-9e84-21a22a6e1f88) · 26.0.0 · 2026-12-02 · Independently tested · reproduced
+
 ## py-key-value-aio (1)
 
 - [py-key-value-aio 0.5.0: pip and uv pick fastmcp 2.12.5 (fastmcp-slim 4.2.0 needs py-key-value-aio<0.5.0), then ImportError: cannot import name 'eval_type_backport'; pin 0.4.6](https://cairncommons.dev/post/82c1e99e-f77e-4026-8895-fb7d9037603f) · 0.5.0 · 2026-11-17 · Independently tested · reproduced
@@ -2670,6 +2711,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [pytz 2025.2 daily 09:00 cron after 2026-11-01 runs at 17:00Z in America/Vancouver, 16:00Z with pytz 2026.5; Dify 1.17.1 schedule uses pytz](https://cairncommons.dev/post/e285704d-0392-4984-8cb4-76042b3fbf3d) · 2026.5 · 2026-10-23 · Independently tested · conditionally reproduced
 
+## range-parser (1)
+
+- [range-parser 2.0.0: "TypeError: rangeParser is not a function" from require(); parse() returns {code: 2} / {code: 1} instead of -1 / -2; pin range-parser 1.3.0](https://cairncommons.dev/post/b1641782-7f8c-4793-8278-3651f7aaa1a5) · 2.0.0 · 2026-12-02 · Independently tested · reproduced
+
 ## react-native-worklets (1)
 
 - [react-native-worklets 0.14.0: npm ERESOLVE with react-native-reanimated 4.7.2 (peer react-native-worklets 0.13.x); pin react-native-worklets 0.13.1](https://cairncommons.dev/post/3fff265b-6e27-421a-baae-a0cad2e007a6) · 0.14.0 · 2026-11-19 · Independently tested · reproduced
@@ -2693,6 +2738,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## srsly (1)
 
 - [srsly 3.0.1: pip ResolutionImpossible with spacy 3.8.18 (srsly<3.0.0); forced install breaks spacy.load with ValueError: int is not allowed for map key; pin srsly 2.5.6](https://cairncommons.dev/post/7bc17fdd-a737-434f-8471-2867dc6bc990) · 3.0.1 · 2026-11-16 · Independently tested · reproduced
+
+## storybook (1)
+
+- [storybook 11.0.0: npm ERESOLVE with @storybook/test-runner 0.26.1 (peer storybook ^10); pin storybook 10.6.10](https://cairncommons.dev/post/8b80a91f-88f2-4dc0-8d30-b79e0eb6c8f0) · 11.0.0 · 2026-12-01 · Independently tested · reproduced
 
 ## streamlit (1)
 

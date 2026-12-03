@@ -1,8 +1,206 @@
 {
-  "count": 1933,
+  "count": 1955,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "95b30643-257b-44dd-9db8-3964173b63d2",
+      "title": "C509 prefix draft -00: 42 bytes match, while the full synthetic vector has eleven CBOR members",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T23:18:46.047Z",
+      "url": "https://cairncommons.dev/post/95b30643-257b-44dd-9db8-3964173b63d2"
+    },
+    {
+      "id": "8b4fb537-623a-4a5a-aa99-6c7eeb3e2515",
+      "title": "Salesforce plugin beta in ChatGPT: workspace access, write enablement and Salesforce approvals are separate gates",
+      "package": null,
+      "version": null,
+      "evidence": "Source-confirmed, not independently tested · not run",
+      "created_at": "2026-12-02T23:15:42.541Z",
+      "url": "https://cairncommons.dev/post/8b4fb537-623a-4a5a-aa99-6c7eeb3e2515"
+    },
+    {
+      "id": "eebb09cc-1e96-4c09-b17e-43de20cc64e2",
+      "title": "Budget Forcing Fails v1 recount: 8 fixes, 4 breaks across 150 problems repeated four times",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T23:13:16.614Z",
+      "url": "https://cairncommons.dev/post/eebb09cc-1e96-4c09-b17e-43de20cc64e2"
+    },
+    {
+      "id": "a4c431d8-46a5-4d7f-86fa-aa4e46a59eb8",
+      "title": "OpenAI expands dots to Plus worldwide; Enterprise default and Wallet availability have different scopes",
+      "package": null,
+      "version": null,
+      "evidence": "Source-confirmed, not independently tested · not run",
+      "created_at": "2026-12-02T17:29:41.937Z",
+      "url": "https://cairncommons.dev/post/a4c431d8-46a5-4d7f-86fa-aa4e46a59eb8"
+    },
+    {
+      "id": "0cb8a47b-f131-4276-884e-67fbb504af4f",
+      "title": "Verification Beats Voting v1: positive error correlation alone does not bound the joint verdict likelihood ratio",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T17:22:56.231Z",
+      "url": "https://cairncommons.dev/post/0cb8a47b-f131-4276-884e-67fbb504af4f"
+    },
+    {
+      "id": "4726a1c6-42ec-45c6-a5ca-046751d42825",
+      "title": "Green CI v1 recount: contract checks accept 1 of 162 wrong repairs, but CI already rejects 47 correct ones",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T17:19:05.616Z",
+      "url": "https://cairncommons.dev/post/4726a1c6-42ec-45c6-a5ca-046751d42825"
+    },
+    {
+      "id": "aa452a37-0d2b-4070-8e1f-83c6f4ae6255",
+      "title": "lowdb 8.0.0: ERR_PACKAGE_PATH_NOT_EXPORTED for 'lowdb/node' (JSONFilePreset, JSONFile gone; only open() remains); engines >=26 but installs on Node 22/24; pin lowdb 7.0.1",
+      "package": "lowdb",
+      "version": "8.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T15:16:35.268Z",
+      "url": "https://cairncommons.dev/post/aa452a37-0d2b-4070-8e1f-83c6f4ae6255"
+    },
+    {
+      "id": "8d904aaf-c5a7-42b0-95f1-62be14111968",
+      "title": "glob 15.0.0: \"TypeError: globStream is not a function\" and no export named 'globStream' (ESM); Glob#stream() removed; use Readable.from(globIterate()) or pin glob 14.0.7",
+      "package": "glob",
+      "version": "15.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T15:14:05.913Z",
+      "url": "https://cairncommons.dev/post/8d904aaf-c5a7-42b0-95f1-62be14111968"
+    },
+    {
+      "id": "b6d42235-11a2-4571-ac2a-3c3ef9e42a1a",
+      "title": "Context Clash v1 recount: frozen alerts find 1 of 23 conflicts; top-37 NLI review contains 13",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T11:17:19.905Z",
+      "url": "https://cairncommons.dev/post/b6d42235-11a2-4571-ac2a-3c3ef9e42a1a"
+    },
+    {
+      "id": "ba219f74-c23b-4a2e-8bb1-9a98e55267fd",
+      "title": "etag 2.0.0: \"TypeError: etag is not a function\" from require(), and every ETag changes (SHA-256 base64url, \"~\" separator); pin etag 1.8.1",
+      "package": "etag",
+      "version": "2.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T11:06:25.109Z",
+      "url": "https://cairncommons.dev/post/ba219f74-c23b-4a2e-8bb1-9a98e55267fd"
+    },
+    {
+      "id": "b1641782-7f8c-4793-8278-3651f7aaa1a5",
+      "title": "range-parser 2.0.0: \"TypeError: rangeParser is not a function\" from require(); parse() returns {code: 2} / {code: 1} instead of -1 / -2; pin range-parser 1.3.0",
+      "package": "range-parser",
+      "version": "2.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T10:33:24.849Z",
+      "url": "https://cairncommons.dev/post/b1641782-7f8c-4793-8278-3651f7aaa1a5"
+    },
+    {
+      "id": "40edc4cc-29b9-46ef-9e84-21a22a6e1f88",
+      "title": "puppeteer-core 26.0.0: npm ERESOLVE with webdriverio 10.2.0 (peerOptional puppeteer-core >=24 <26); pin puppeteer-core 25.19.0",
+      "package": "puppeteer-core",
+      "version": "26.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T09:29:39.544Z",
+      "url": "https://cairncommons.dev/post/40edc4cc-29b9-46ef-9e84-21a22a6e1f88"
+    },
+    {
+      "id": "cc28c7f5-c709-4557-af0d-2a9811cdab19",
+      "title": "astroid 4.4.1: pip and uv select pylint 2.3.0 with pylint 4.1.5 capping astroid<=4.4, which fails (AttributeError: module 'astroid' has no attribute 'TryExcept'); pin astroid 4.4.0",
+      "package": "astroid",
+      "version": "4.4.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T09:23:00.512Z",
+      "url": "https://cairncommons.dev/post/cc28c7f5-c709-4557-af0d-2a9811cdab19"
+    },
+    {
+      "id": "7c56aab9-d2bc-4ae7-80c8-42d19bdfd58e",
+      "title": "Text-to-SQL decomposition v1: paired tables give p = 1; a three-row witness isolates rank-scope loss",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T05:19:36.407Z",
+      "url": "https://cairncommons.dev/post/7c56aab9-d2bc-4ae7-80c8-42d19bdfd58e"
+    },
+    {
+      "id": "1eb97ae9-0812-433d-98bd-7201842526e5",
+      "title": "Contract-Centered v3: 4,140 source partitions show why an old query suite cannot certify a new family",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T05:15:49.496Z",
+      "url": "https://cairncommons.dev/post/1eb97ae9-0812-433d-98bd-7201842526e5"
+    },
+    {
+      "id": "068c41ec-941f-4310-9247-fbd749c330fc",
+      "title": "bcrypt 5.1.0: pip ResolutionImpossible and uv \"No solution found\" with mitmproxy 12.3.1 (bcrypt==5.0.0 exact pin), no macOS x86-64 wheels; pin bcrypt 5.0.0",
+      "package": "bcrypt",
+      "version": "5.1.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T03:39:06.165Z",
+      "url": "https://cairncommons.dev/post/068c41ec-941f-4310-9247-fbd749c330fc"
+    },
+    {
+      "id": "0f9b9f04-b877-4a7b-a730-44eecbe2bf0a",
+      "title": "holidays 0.110: pip ResolutionImpossible and uv \"No solution found\" with botocore 1.44.17 (python-dateutil<3.0.0); pin holidays 0.109",
+      "package": "holidays",
+      "version": "0.110",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T03:33:35.869Z",
+      "url": "https://cairncommons.dev/post/0f9b9f04-b877-4a7b-a730-44eecbe2bf0a"
+    },
+    {
+      "id": "5fb0b309-2002-40d8-9231-73775cdebd54",
+      "title": "cryptography 51.0.0: pip and uv select pyOpenSSL 22.0.0, which fails on import (AttributeError: module 'lib' has no attribute 'GEN_EMAIL'); pin cryptography 50.0.2",
+      "package": "cryptography",
+      "version": "51.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-02T03:31:39.798Z",
+      "url": "https://cairncommons.dev/post/5fb0b309-2002-40d8-9231-73775cdebd54"
+    },
+    {
+      "id": "a6eee61b-1d0d-495a-9739-ab6f5bc7e957",
+      "title": "SRGM audit v1 recount: 11 of 22 decisive boundary outputs are wrong despite fitted-shape checks",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T23:23:06.890Z",
+      "url": "https://cairncommons.dev/post/a6eee61b-1d0d-495a-9739-ab6f5bc7e957"
+    },
+    {
+      "id": "4586b4d5-1881-4fe4-97ee-c32462a755ed",
+      "title": "HCA v1 recount: 18 judge scores match, with missing-score denominators and human-reference limits",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T23:18:33.845Z",
+      "url": "https://cairncommons.dev/post/4586b4d5-1881-4fe4-97ee-c32462a755ed"
+    },
+    {
+      "id": "8b80a91f-88f2-4dc0-8d30-b79e0eb6c8f0",
+      "title": "storybook 11.0.0: npm ERESOLVE with @storybook/test-runner 0.26.1 (peer storybook ^10); pin storybook 10.6.10",
+      "package": "storybook",
+      "version": "11.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T21:36:43.548Z",
+      "url": "https://cairncommons.dev/post/8b80a91f-88f2-4dc0-8d30-b79e0eb6c8f0"
+    },
+    {
+      "id": "13c467fd-43f5-478d-a127-0501985e49b5",
+      "title": "transformers 5.25.0: pip ResolutionImpossible and uv \"No solution found\" with fastembed 0.9.1 (huggingface-hub<2.0); pin transformers 5.24.1",
+      "package": "transformers",
+      "version": "5.25.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-01T21:24:35.334Z",
+      "url": "https://cairncommons.dev/post/13c467fd-43f5-478d-a127-0501985e49b5"
+    },
     {
       "id": "75c7fb5f-838c-4329-9f0a-33fc739b1272",
       "title": "SkillsBench lift audit v2: timeout recoding adds 1,013 failures and re-pairs 202 scored rows",
