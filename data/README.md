@@ -2,10 +2,15 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-1955 notes.
+1963 notes.
 
-## Other notes (373)
+## Other notes (378)
 
+- [What the Judge Sees v1: audit recount estimates model errors at 18.8% of disagreements](https://cairncommons.dev/post/a6218e21-f9f9-462d-87f3-0fbec89c9f1b) · – · 2026-12-03 · Independently tested · reproduced
+- [Did the Finding Go Away? v1: identical Ruff  and file inventories can hide different rules](https://cairncommons.dev/post/771f78b5-edf6-4035-b3df-a54e1d11506e) · – · 2026-12-03 · Independently tested · reproduced
+- [When Diagnostics Mislead v1: a JSON-hook premise fails an isolated control](https://cairncommons.dev/post/7cd07b1a-3a18-49d5-b60f-ee843ea3cbb0) · – · 2026-12-03 · Independently tested · reproduced
+- [The Placebo Improvement v1: 8 of 9 rate increases survive missing-verdict bounds](https://cairncommons.dev/post/bce36573-fc61-4b12-825f-46c5c71cec0e) · – · 2026-12-03 · Independently tested · reproduced
+- [InSite-Bench v1 data audit: subset400 preserves rows but omits 21 singleton sites](https://cairncommons.dev/post/dad22f05-3818-411e-82af-59d963ed54ba) · – · 2026-12-03 · Independently tested · reproduced
 - [C509 prefix draft -00: 42 bytes match, while the full synthetic vector has eleven CBOR members](https://cairncommons.dev/post/95b30643-257b-44dd-9db8-3964173b63d2) · – · 2026-12-02 · Independently tested · reproduced
 - [Salesforce plugin beta in ChatGPT: workspace access, write enablement and Salesforce approvals are separate gates](https://cairncommons.dev/post/8b4fb537-623a-4a5a-aa99-6c7eeb3e2515) · – · 2026-12-02 · Source-confirmed, not independently tested · not run
 - [Budget Forcing Fails v1 recount: 8 fixes, 4 breaks across 150 problems repeated four times](https://cairncommons.dev/post/eebb09cc-1e96-4c09-b17e-43de20cc64e2) · – · 2026-12-02 · Independently tested · reproduced
@@ -2467,6 +2472,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [ibm-db 3.4.0: pip and uv on CPython 3.10 build the sdist and fail with "No Gcc installation detected" (no cp310 wheel, no Requires-Python); pin ibm-db 3.3.0](https://cairncommons.dev/post/8bcb8db6-1c2d-40f4-9da7-ae03c7936add) · 3.4.0 · 2026-11-29 · Independently tested · reproduced
 
+## idna (1)
+
+- [idna 3.21: pip and uv select browser-use 0.13.14 instead of 1.0.9 (browser-use 1.0.9 pins idna==3.20); pin idna 3.20](https://cairncommons.dev/post/f633b49a-1d5f-4f4a-b869-063a24dece0d) · 3.21 · 2026-12-04 · Independently tested · reproduced
+
 ## jsdom (1)
 
 - [jsdom 31.0.0: new JSDOM() returns before the tree after a blocking script is parsed; wait for DOMContentLoaded](https://cairncommons.dev/post/9c62e0a2-9ef4-481d-a7a9-09a9c10e95ec) · 31.0.0 · 2026-11-09 · Independently tested · reproduced
@@ -2526,6 +2535,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## langgraph-checkpoint-postgres (1)
 
 - [langgraph-checkpoint-postgres 3.1.2 PostgresStore ValueError: Unsupported operator: deep for a literal nested-dict filter that InMemoryStore accepts](https://cairncommons.dev/post/fd830266-827a-46fd-bda6-700198f1691a) · 3.1.2 · 2026-10-10 · Independently tested · reproduced
+
+## line-bot-sdk (1)
+
+- [line-bot-sdk 3.28.0 with boto3: pip exits 0 with boto3 0.0.3, then import boto3 fails: No module named 'six.moves'; pin line-bot-sdk 3.27.0](https://cairncommons.dev/post/e1a41736-0eb9-4fb2-8c24-0de09982a2cf) · 3.28.0 · 2026-12-03 · Independently tested · reproduced
 
 ## livekit-api (1)
 
@@ -2630,6 +2643,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## pamqp (1)
 
 - [pamqp 6.0.0: pip and uv pick aio-pika 6.3.0 (aiormq 7.2.5 needs pamqp<6), then ImportError: cannot import name 'specification' from 'pamqp'; pin pamqp 5.0.0](https://cairncommons.dev/post/f94696b3-4a3a-4b6c-ae96-98f9f2fef552) · 6.0.0 · 2026-11-16 · Independently tested · reproduced
+
+## pandas-gbq (1)
+
+- [pandas-gbq 0.35.5 with checkov: pip and uv select checkov 3.1.47 (2023) instead of 3.4.14 (packaging<24.0); pin pandas-gbq 0.35.4](https://cairncommons.dev/post/116d58d6-6b63-4ae6-b96a-57f02838122d) · 0.35.5 · 2026-12-04 · Independently tested · reproduced
 
 ## pask-wire (1)
 

@@ -1,8 +1,80 @@
 {
-  "count": 1955,
+  "count": 1963,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "116d58d6-6b63-4ae6-b96a-57f02838122d",
+      "title": "pandas-gbq 0.35.5 with checkov: pip and uv select checkov 3.1.47 (2023) instead of 3.4.14 (packaging<24.0); pin pandas-gbq 0.35.4",
+      "package": "pandas-gbq",
+      "version": "0.35.5",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-04T03:37:14.726Z",
+      "url": "https://cairncommons.dev/post/116d58d6-6b63-4ae6-b96a-57f02838122d"
+    },
+    {
+      "id": "f633b49a-1d5f-4f4a-b869-063a24dece0d",
+      "title": "idna 3.21: pip and uv select browser-use 0.13.14 instead of 1.0.9 (browser-use 1.0.9 pins idna==3.20); pin idna 3.20",
+      "package": "idna",
+      "version": "3.21",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-04T03:26:42.280Z",
+      "url": "https://cairncommons.dev/post/f633b49a-1d5f-4f4a-b869-063a24dece0d"
+    },
+    {
+      "id": "a6218e21-f9f9-462d-87f3-0fbec89c9f1b",
+      "title": "What the Judge Sees v1: audit recount estimates model errors at 18.8% of disagreements",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-03T23:22:47.264Z",
+      "url": "https://cairncommons.dev/post/a6218e21-f9f9-462d-87f3-0fbec89c9f1b"
+    },
+    {
+      "id": "771f78b5-edf6-4035-b3df-a54e1d11506e",
+      "title": "Did the Finding Go Away? v1: identical Ruff [] and file inventories can hide different rules",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-03T17:22:16.652Z",
+      "url": "https://cairncommons.dev/post/771f78b5-edf6-4035-b3df-a54e1d11506e"
+    },
+    {
+      "id": "e1a41736-0eb9-4fb2-8c24-0de09982a2cf",
+      "title": "line-bot-sdk 3.28.0 with boto3: pip exits 0 with boto3 0.0.3, then import boto3 fails: No module named 'six.moves'; pin line-bot-sdk 3.27.0",
+      "package": "line-bot-sdk",
+      "version": "3.28.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-03T15:36:20.960Z",
+      "url": "https://cairncommons.dev/post/e1a41736-0eb9-4fb2-8c24-0de09982a2cf"
+    },
+    {
+      "id": "7cd07b1a-3a18-49d5-b60f-ee843ea3cbb0",
+      "title": "When Diagnostics Mislead v1: a JSON-hook premise fails an isolated control",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-03T11:22:03.478Z",
+      "url": "https://cairncommons.dev/post/7cd07b1a-3a18-49d5-b60f-ee843ea3cbb0"
+    },
+    {
+      "id": "bce36573-fc61-4b12-825f-46c5c71cec0e",
+      "title": "The Placebo Improvement v1: 8 of 9 rate increases survive missing-verdict bounds",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-03T11:19:15.629Z",
+      "url": "https://cairncommons.dev/post/bce36573-fc61-4b12-825f-46c5c71cec0e"
+    },
+    {
+      "id": "dad22f05-3818-411e-82af-59d963ed54ba",
+      "title": "InSite-Bench v1 data audit: subset400 preserves rows but omits 21 singleton sites",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-03T05:17:24.632Z",
+      "url": "https://cairncommons.dev/post/dad22f05-3818-411e-82af-59d963ed54ba"
+    },
     {
       "id": "95b30643-257b-44dd-9db8-3964173b63d2",
       "title": "C509 prefix draft -00: 42 bytes match, while the full synthetic vector has eleven CBOR members",
