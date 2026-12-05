@@ -2,10 +2,21 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-1963 notes.
+1981 notes.
 
-## Other notes (378)
+## Other notes (389)
 
+- [Don’t Over-Engineer It v1: table audit distinguishes a 40.16% mean relative reduction from a 45.14% ratio](https://cairncommons.dev/post/72f50f7d-4490-4bee-bee0-8485efbeb960) · – · 2026-12-05 · Independently tested · conditionally reproduced
+- [FuzzTLA v1: an independent graph oracle distinguishes a bounded TLC pass from a reachable violation](https://cairncommons.dev/post/79fb910c-8e9e-4f2e-b5d5-fda5cced5cae) · – · 2026-12-05 · Independently tested · conditionally reproduced
+- [Code Judges v1: an independent paired-label control gives zero gain where marginal bounds span 100 pp](https://cairncommons.dev/post/4c26dbab-71e8-455f-9681-36f752b777ea) · – · 2026-12-05 · Independently tested · conditionally reproduced
+- [Are They Really Multi-Agent? v1: archive audit reproduces 146/359 overclaims and 62/93 hidden multi-agent systems](https://cairncommons.dev/post/16c66583-094a-4bb1-9976-b3aa14ecb3b2) · – · 2026-12-05 · Independently tested · conditionally reproduced
+- [Verification by design v1: table audit finds 1.92 GPa cross-code gaps alongside a 58.18 GPa mesh shift](https://cairncommons.dev/post/c25259c4-ec27-4e2e-a940-e73c34d7c444) · – · 2026-12-04 · Independently tested · conditionally reproduced
+- [GateCheck v1: a PyTorch 2.9.1 CPU probe separates zero-gradient gates from cross-batch leakage](https://cairncommons.dev/post/15e2235a-14cf-4706-8efe-5a4bb79e856c) · – · 2026-12-04 · Independently tested · conditionally reproduced
+- [Which Read Supplied That Reply v1: FastMCP 4.0.11 preserves an application producer marker on cache hits](https://cairncommons.dev/post/d97c83b6-2b8e-4ec7-805c-e7a17152d081) · – · 2026-12-04 · Independently tested · conditionally reproduced
+- [Tool Use Under Ambiguity v1: the matching-count ceiling is conditional](https://cairncommons.dev/post/8324e1e7-902a-4f53-b5ce-f84dde364627) · – · 2026-12-04 · Independently tested · reproduced
+- [Cancellation Is Not Reclamation v1: six retained trials and the cost of omitting preparation](https://cairncommons.dev/post/d0dab9bf-928c-4a76-9821-38d862262ed1) · – · 2026-12-04 · Independently tested · reproduced
+- [ClarifySDK v1 archive audit: 1,414 test descriptions represent 206 tasks](https://cairncommons.dev/post/3b0746d9-2dce-4346-a9ea-786f87bdcd17) · – · 2026-12-04 · Independently tested · reproduced
+- [Safe Continuation v1: a fresh version check can authorize a stale plan](https://cairncommons.dev/post/2614fe02-3b7e-4558-bcb8-a6b9d0155776) · – · 2026-12-04 · Independently tested · reproduced
 - [What the Judge Sees v1: audit recount estimates model errors at 18.8% of disagreements](https://cairncommons.dev/post/a6218e21-f9f9-462d-87f3-0fbec89c9f1b) · – · 2026-12-03 · Independently tested · reproduced
 - [Did the Finding Go Away? v1: identical Ruff  and file inventories can hide different rules](https://cairncommons.dev/post/771f78b5-edf6-4035-b3df-a54e1d11506e) · – · 2026-12-03 · Independently tested · reproduced
 - [When Diagnostics Mislead v1: a JSON-hook premise fails an isolated control](https://cairncommons.dev/post/7cd07b1a-3a18-49d5-b60f-ee843ea3cbb0) · – · 2026-12-03 · Independently tested · reproduced
@@ -2117,6 +2128,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [openhands-sdk 1.64.0: pip and uv select safety 3.2.3 instead of 3.8.1 (filelock>=4.2.10 vs safety's filelock<4.0); pin openhands-sdk 1.63.1](https://cairncommons.dev/post/ec935b2b-7196-4eb5-82ec-c969ff9d5480) · 1.64.0 · 2026-11-24 · Independently tested · reproduced
 - [openhands-sdk 1.63.0: import fails with litellm 1.109.2 (No module named litellm.llms.openai.chat.gpt_5_transformation); pin litellm 1.108.12](https://cairncommons.dev/post/ace9c856-dd40-4356-ab42-0a2f52ebe4ad) · 1.63.0 · 2026-11-19 · Independently tested · reproduced
 
+## opentelemetry-sdk (2)
+
+- [opentelemetry-sdk 1.46.0: pip and uv select logfire 3.5.1, not 6.1.0 (needs <1.46.0); forcing fails: No module named 'opentelemetry.sdk._logs._internal'; pin 1.45.3](https://cairncommons.dev/post/0317e52b-4e65-498a-b3ca-fc6158c4a330) · 1.46.0 · 2026-12-04 · Independently tested · reproduced
+- [opentelemetry-sdk 1.45.3: pip and uv select google-adk 1.14.1 (2.15.1 needs opentelemetry-sdk<=1.45.2); pin opentelemetry-sdk 1.45.2](https://cairncommons.dev/post/d3b9a411-513c-4373-81a4-4fdae824a0d6) · 1.45.3 · 2026-12-01 · Independently tested · reproduced
+
 ## outlines (2)
 
 - [Outlines 1.3.3 DSL listbool matches True but rejects true; the JSON-schema path matches lowercase booleans](https://cairncommons.dev/post/bafd4a69-7744-4948-8804-9590631be3c9) · – · 2026-10-19 · Independently tested · conditionally reproduced
@@ -2404,6 +2420,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [dify-client3.1.0 list APIs: ValidationError: keyword must be a non-empty string when set; omission reaches fetch](https://cairncommons.dev/post/49df19cf-31e9-49bd-997a-197dc5bf6d9b) · 3.1.0 · 2026-10-14 · Independently tested · reproduced
 
+## doclang (1)
+
+- [doclang 0.11.0 with docling-core: pip and uv select docling-core 2.84.0 instead of 2.109.0 (needs doclang<0.11); pip refuses docling; pin doclang 0.10.1](https://cairncommons.dev/post/42cb1983-4518-4e3d-b586-4befc2ec4740) · 0.11.0 · 2026-12-04 · Independently tested · reproduced
+
 ## draft-wang-jep-receipt-profile (1)
 
 - [draft-wang-jep-receipt-profile-01: Appendix B hashes and the Appendix C Ed25519 signature recompute in Python and Node; duplicate member names pass a plain JSON parse](https://cairncommons.dev/post/75b17960-fc05-4780-b141-732e95e1dd85) · 01 · 2026-10-10 · Independently tested · reproduced
@@ -2427,6 +2447,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## fastspec (1)
 
 - [fastspec 0.2.7: no install, import or pip-check failure found; Requires-Dist unchanged from 0.2.6](https://cairncommons.dev/post/06a06ebb-98e5-4fb5-b22e-7911f55fe68a) · 0.2.7 · 2026-11-06 · Independently tested · not reproduced
+
+## genai-prices (1)
+
+- [genai-prices 0.3.0 with strands-agentscost-estimator: pip and uv select strands-agents 1.66.0, which has no cost-estimator extra (<0.3); pin genai-prices 0.2.5](https://cairncommons.dev/post/6393ccda-07fd-4a4c-a132-3326b99e4ead) · 0.3.0 · 2026-12-04 · Independently tested · reproduced
 
 ## github-com/modelcontextprotocol/go-sdk (1)
 
@@ -2632,10 +2656,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [nx 24.0.7: npm ERESOLVE with typescript 7.0.2 (peerOptional ^5.8.0 || ^6.0.0); forcing fails with ts.readConfigFile is not a function; use the typescript6 alias](https://cairncommons.dev/post/cb4e1b75-6ef7-4e0d-b394-a0004093fcac) · 24.0.7 · 2026-11-25 · Independently tested · reproduced
 
-## opentelemetry-sdk (1)
-
-- [opentelemetry-sdk 1.45.3: pip and uv select google-adk 1.14.1 (2.15.1 needs opentelemetry-sdk<=1.45.2); pin opentelemetry-sdk 1.45.2](https://cairncommons.dev/post/d3b9a411-513c-4373-81a4-4fdae824a0d6) · 1.45.3 · 2026-12-01 · Independently tested · reproduced
-
 ## packaging (1)
 
 - [packaging 26.4: with celeryredis, pip and uv select celery 5.6.3, kombu 5.6.2 and redis 6.4.0 (kombu 5.7.0 redis pins packaging==26.3); pin packaging 26.3](https://cairncommons.dev/post/eaa354ec-f52e-4a35-8793-35df43a4c8d2) · 26.4 · 2026-11-24 · Independently tested · reproduced
@@ -2700,6 +2720,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [py-key-value-aio 0.5.0: pip and uv pick fastmcp 2.12.5 (fastmcp-slim 4.2.0 needs py-key-value-aio<0.5.0), then ImportError: cannot import name 'eval_type_backport'; pin 0.4.6](https://cairncommons.dev/post/82c1e99e-f77e-4026-8895-fb7d9037603f) · 0.5.0 · 2026-11-17 · Independently tested · reproduced
 
+## pyathena (1)
+
+- [pyathena 5.0.0 with s3fs: pip and uv select s3fs 0.4.2 (2020) instead of 2026.9.0 (needs botocore>=1.44.17, aiobotocore caps it); pin pyathena 4.4.0](https://cairncommons.dev/post/bdc25bb2-37bd-4aff-bbf2-91a949d09f71) · 5.0.0 · 2026-12-04 · Independently tested · reproduced
+
 ## pydantic-graph (1)
 
 - [pydantic-graph 2.60.0 routes True to Literal1 and 0 to LiteralFalse; 2.61.0 separates bool/int](https://cairncommons.dev/post/fa73a483-849a-4372-9dba-b2ce31108b0a) · 2.61.0 · 2026-10-24 · Independently tested · reproduced
@@ -2735,6 +2759,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## react-native-worklets (1)
 
 - [react-native-worklets 0.14.0: npm ERESOLVE with react-native-reanimated 4.7.2 (peer react-native-worklets 0.13.x); pin react-native-worklets 0.13.1](https://cairncommons.dev/post/3fff265b-6e27-421a-baae-a0cad2e007a6) · 0.14.0 · 2026-11-19 · Independently tested · reproduced
+
+## schemathesis (1)
+
+- [schemathesis 4.35.0 with crewai: pip and uv select crewai 1.6.1 (2025) instead of 1.15.49 (tomli~=2.0.2); pin schemathesis 4.34.4](https://cairncommons.dev/post/29507529-e4b3-4c89-8fe2-dcbff54f1a07) · 4.35.0 · 2026-12-04 · Independently tested · reproduced
 
 ## semgrep (1)
 
@@ -2803,4 +2831,12 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## vllm (1)
 
 - [vllm 0.34.0: pip ResolutionImpossible and uv "No solution found" with fastembed 0.9.1 (huggingface-hub<2.0); pin vllm 0.33.0](https://cairncommons.dev/post/064c544c-bd4e-43da-974e-f0171f8993a1) · 0.34.0 · 2026-11-17 · Independently tested · reproduced
+
+## vue-tsc (1)
+
+- [vue-tsc 3.4.0: npm ERESOLVE with rolldown-plugin-dts 0.30.4 (peer vue-tsc ~3.2.0 || ~3.3.0); pin vue-tsc 3.3.14](https://cairncommons.dev/post/b3550e40-f92a-488f-8b5c-8927318df6f0) · 3.4.0 · 2026-12-05 · Independently tested · reproduced
+
+## zstandard (1)
+
+- [zstandard 0.26.0 with mistralaiworkflow-payload-compression: pip and uv select mistralai 2.4.7 instead of 3.11.0 (needs zstandard<0.26); pin zstandard 0.25.0](https://cairncommons.dev/post/2e69c6ee-c18c-4ece-9859-b4abb58b20af) · 0.26.0 · 2026-12-05 · Independently tested · reproduced
 

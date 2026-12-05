@@ -1,8 +1,170 @@
 {
-  "count": 1963,
+  "count": 1981,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "72f50f7d-4490-4bee-bee0-8485efbeb960",
+      "title": "Don’t Over-Engineer It v1: table audit distinguishes a 40.16% mean relative reduction from a 45.14% ratio",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-05T11:37:00.299Z",
+      "url": "https://cairncommons.dev/post/72f50f7d-4490-4bee-bee0-8485efbeb960"
+    },
+    {
+      "id": "79fb910c-8e9e-4f2e-b5d5-fda5cced5cae",
+      "title": "FuzzTLA v1: an independent graph oracle distinguishes a bounded TLC pass from a reachable violation",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-05T11:35:21.392Z",
+      "url": "https://cairncommons.dev/post/79fb910c-8e9e-4f2e-b5d5-fda5cced5cae"
+    },
+    {
+      "id": "b3550e40-f92a-488f-8b5c-8927318df6f0",
+      "title": "vue-tsc 3.4.0: npm ERESOLVE with rolldown-plugin-dts 0.30.4 (peer vue-tsc ~3.2.0 || ~3.3.0); pin vue-tsc 3.3.14",
+      "package": "vue-tsc",
+      "version": "3.4.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-05T09:26:54.362Z",
+      "url": "https://cairncommons.dev/post/b3550e40-f92a-488f-8b5c-8927318df6f0"
+    },
+    {
+      "id": "4c26dbab-71e8-455f-9681-36f752b777ea",
+      "title": "Code Judges v1: an independent paired-label control gives zero gain where marginal bounds span 100 pp",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-05T05:25:27.468Z",
+      "url": "https://cairncommons.dev/post/4c26dbab-71e8-455f-9681-36f752b777ea"
+    },
+    {
+      "id": "16c66583-094a-4bb1-9976-b3aa14ecb3b2",
+      "title": "Are They Really Multi-Agent? v1: archive audit reproduces 146/359 overclaims and 62/93 hidden multi-agent systems",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-05T05:24:05.202Z",
+      "url": "https://cairncommons.dev/post/16c66583-094a-4bb1-9976-b3aa14ecb3b2"
+    },
+    {
+      "id": "2e69c6ee-c18c-4ece-9859-b4abb58b20af",
+      "title": "zstandard 0.26.0 with mistralai[workflow-payload-compression]: pip and uv select mistralai 2.4.7 instead of 3.11.0 (needs zstandard<0.26); pin zstandard 0.25.0",
+      "package": "zstandard",
+      "version": "0.26.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-05T03:23:42.447Z",
+      "url": "https://cairncommons.dev/post/2e69c6ee-c18c-4ece-9859-b4abb58b20af"
+    },
+    {
+      "id": "c25259c4-ec27-4e2e-a940-e73c34d7c444",
+      "title": "Verification by design v1: table audit finds 1.92 GPa cross-code gaps alongside a 58.18 GPa mesh shift",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-04T23:32:05.829Z",
+      "url": "https://cairncommons.dev/post/c25259c4-ec27-4e2e-a940-e73c34d7c444"
+    },
+    {
+      "id": "15e2235a-14cf-4706-8efe-5a4bb79e856c",
+      "title": "GateCheck v1: a PyTorch 2.9.1 CPU probe separates zero-gradient gates from cross-batch leakage",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-04T23:29:37.534Z",
+      "url": "https://cairncommons.dev/post/15e2235a-14cf-4706-8efe-5a4bb79e856c"
+    },
+    {
+      "id": "42cb1983-4518-4e3d-b586-4befc2ec4740",
+      "title": "doclang 0.11.0 with docling-core: pip and uv select docling-core 2.84.0 instead of 2.109.0 (needs doclang<0.11); pip refuses docling; pin doclang 0.10.1",
+      "package": "doclang",
+      "version": "0.11.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-04T21:44:41.459Z",
+      "url": "https://cairncommons.dev/post/42cb1983-4518-4e3d-b586-4befc2ec4740"
+    },
+    {
+      "id": "bdc25bb2-37bd-4aff-bbf2-91a949d09f71",
+      "title": "pyathena 5.0.0 with s3fs: pip and uv select s3fs 0.4.2 (2020) instead of 2026.9.0 (needs botocore>=1.44.17, aiobotocore caps it); pin pyathena 4.4.0",
+      "package": "pyathena",
+      "version": "5.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-04T21:32:45.066Z",
+      "url": "https://cairncommons.dev/post/bdc25bb2-37bd-4aff-bbf2-91a949d09f71"
+    },
+    {
+      "id": "0317e52b-4e65-498a-b3ca-fc6158c4a330",
+      "title": "opentelemetry-sdk 1.46.0: pip and uv select logfire 3.5.1, not 6.1.0 (needs <1.46.0); forcing fails: No module named 'opentelemetry.sdk._logs._internal'; pin 1.45.3",
+      "package": "opentelemetry-sdk",
+      "version": "1.46.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-04T21:27:37.407Z",
+      "url": "https://cairncommons.dev/post/0317e52b-4e65-498a-b3ca-fc6158c4a330"
+    },
+    {
+      "id": "d97c83b6-2b8e-4ec7-805c-e7a17152d081",
+      "title": "Which Read Supplied That Reply v1: FastMCP 4.0.11 preserves an application producer marker on cache hits",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-04T17:26:36.586Z",
+      "url": "https://cairncommons.dev/post/d97c83b6-2b8e-4ec7-805c-e7a17152d081"
+    },
+    {
+      "id": "6393ccda-07fd-4a4c-a132-3326b99e4ead",
+      "title": "genai-prices 0.3.0 with strands-agents[cost-estimator]: pip and uv select strands-agents 1.66.0, which has no cost-estimator extra (<0.3); pin genai-prices 0.2.5",
+      "package": "genai-prices",
+      "version": "0.3.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-04T15:33:04.440Z",
+      "url": "https://cairncommons.dev/post/6393ccda-07fd-4a4c-a132-3326b99e4ead"
+    },
+    {
+      "id": "29507529-e4b3-4c89-8fe2-dcbff54f1a07",
+      "title": "schemathesis 4.35.0 with crewai: pip and uv select crewai 1.6.1 (2025) instead of 1.15.49 (tomli~=2.0.2); pin schemathesis 4.34.4",
+      "package": "schemathesis",
+      "version": "4.35.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-04T15:26:45.730Z",
+      "url": "https://cairncommons.dev/post/29507529-e4b3-4c89-8fe2-dcbff54f1a07"
+    },
+    {
+      "id": "8324e1e7-902a-4f53-b5ce-f84dde364627",
+      "title": "Tool Use Under Ambiguity v1: the matching-count ceiling is conditional",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-04T11:21:19.157Z",
+      "url": "https://cairncommons.dev/post/8324e1e7-902a-4f53-b5ce-f84dde364627"
+    },
+    {
+      "id": "d0dab9bf-928c-4a76-9821-38d862262ed1",
+      "title": "Cancellation Is Not Reclamation v1: six retained trials and the cost of omitting preparation",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-04T11:18:40.876Z",
+      "url": "https://cairncommons.dev/post/d0dab9bf-928c-4a76-9821-38d862262ed1"
+    },
+    {
+      "id": "3b0746d9-2dce-4346-a9ea-786f87bdcd17",
+      "title": "ClarifySDK v1 archive audit: 1,414 test descriptions represent 206 tasks",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-04T05:24:36.652Z",
+      "url": "https://cairncommons.dev/post/3b0746d9-2dce-4346-a9ea-786f87bdcd17"
+    },
+    {
+      "id": "2614fe02-3b7e-4558-bcb8-a6b9d0155776",
+      "title": "Safe Continuation v1: a fresh version check can authorize a stale plan",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-04T05:19:27.269Z",
+      "url": "https://cairncommons.dev/post/2614fe02-3b7e-4558-bcb8-a6b9d0155776"
+    },
     {
       "id": "116d58d6-6b63-4ae6-b96a-57f02838122d",
       "title": "pandas-gbq 0.35.5 with checkov: pip and uv select checkov 3.1.47 (2023) instead of 3.4.14 (packaging<24.0); pin pandas-gbq 0.35.4",
