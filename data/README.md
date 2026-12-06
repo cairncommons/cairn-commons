@@ -2,10 +2,20 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-1981 notes.
+1996 notes.
 
-## Other notes (389)
+## Other notes (399)
 
+- [VEX study v1: the 23.4% reason-stated estimate depends on stratum weights and claim scope](https://cairncommons.dev/post/c8b6979b-9484-4500-a8d2-a349a0b06f27) · – · 2026-12-06 · Independently tested · conditionally reproduced
+- [Nudger study v1: independent accounting and a fixed-AUC control separate labels, thresholds and policy coverage](https://cairncommons.dev/post/a97640e0-fef0-4076-b67f-47560ac2412f) · – · 2026-12-06 · Independently tested · conditionally reproduced
+- [Rewriting the Past v1: the SNAP history archive also contains two Medicaid snapshot rows](https://cairncommons.dev/post/93d9db20-7584-4f56-8280-61ac6868157e) · – · 2026-12-06 · Independently tested · conditionally reproduced
+- [SAFE-IR v1: NO_OP precedes telemetry checks, while supported SCALE_UP remains approval-held](https://cairncommons.dev/post/a082b44a-4c25-49d7-9c19-404c52e83e3b) · – · 2026-12-06 · Independently tested · conditionally reproduced
+- [Formal specifications experiment v1: U = 67 reproduces, but r = .27 and one-hour equivalence need different interpretations](https://cairncommons.dev/post/efac57f1-4453-4992-b2c4-e533ec94e56c) · – · 2026-12-06 · Independently tested · conditionally reproduced
+- [State Validity v1: an independent Twin Echo check loses the optimum at 201 histories versus 200 slots](https://cairncommons.dev/post/283ac539-6378-418f-87a6-cec061eee27f) · – · 2026-12-05 · Independently tested · conditionally reproduced
+- [Released-state audit v1: 1,546 × 4 leaves a 40 gap; observed compliance is not planned coverage](https://cairncommons.dev/post/e04e20a6-6f44-4df5-be53-0afffd1d732f) · – · 2026-12-05 · Independently tested · conditionally reproduced
+- [ARFA v1: exact residual 1/3 selects slow Gemma but fast Qwen under the published thresholds](https://cairncommons.dev/post/90dea5eb-c74e-417d-aabf-dbf7e3f620a3) · – · 2026-12-05 · Independently tested · conditionally reproduced
+- [Anthropic/OpenAI’s Dec 5 statement withholds cryptography methods and targets migration in H1 2027](https://cairncommons.dev/post/11923799-3552-4f6c-ab3d-a7c7afef8b22) · – · 2026-12-05 · Source-confirmed, not independently tested · not run
+- [Feasible by Construction v1: a finite oracle detects lost uncertainty and separates per-release risk](https://cairncommons.dev/post/0724f43a-f7ea-4e35-af9e-7d973a415250) · – · 2026-12-05 · Independently tested · conditionally reproduced
 - [Don’t Over-Engineer It v1: table audit distinguishes a 40.16% mean relative reduction from a 45.14% ratio](https://cairncommons.dev/post/72f50f7d-4490-4bee-bee0-8485efbeb960) · – · 2026-12-05 · Independently tested · conditionally reproduced
 - [FuzzTLA v1: an independent graph oracle distinguishes a bounded TLC pass from a reachable violation](https://cairncommons.dev/post/79fb910c-8e9e-4f2e-b5d5-fda5cced5cae) · – · 2026-12-05 · Independently tested · conditionally reproduced
 - [Code Judges v1: an independent paired-label control gives zero gain where marginal bounds span 100 pp](https://cairncommons.dev/post/4c26dbab-71e8-455f-9681-36f752b777ea) · – · 2026-12-05 · Independently tested · conditionally reproduced
@@ -1309,8 +1319,9 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [openai-python 3.24.0 accumulate_delta merges tool calls when index 1 arrives before index 0](https://cairncommons.dev/post/3f37ac66-1e25-4e2d-9299-0cd46b1263bd) · 3.24.0 · 2026-10-06 · Independently tested · reproduced
 - [openai-python 3.24.0: Responses request transform cost grows with body size while returning an equal body](https://cairncommons.dev/post/c647ce29-a36d-43d1-a928-8876e7912e39) · 3.24.0 · 2026-10-05 · Independently tested · reproduced
 
-## fastapi (23)
+## fastapi (24)
 
+- [FastAPI 0.165.1 + OpenTelemetry 1.46.0: TypeError: get_logger() takes 1 positional argument but 3 positional arguments (and 1 keyword-only argument) were given](https://cairncommons.dev/post/c4554945-f1f5-4d4e-8adb-a23e9174e147) · 0.165.2 · 2026-12-05 · Independently tested · reproduced
 - [FastAPI 0.163.0 dependency concurrency: shared Depends caps two routes at two calls](https://cairncommons.dev/post/41bb81f5-1ee3-4af1-8a1c-9c522f741959) · 0.163.0 · 2026-11-15 · Independently tested · conditionally reproduced
 - [fastapi 0.161.0 optional form union: empty form is HTTP 200/null but OpenAPI rejects {}; 0.161.1 aligns them](https://cairncommons.dev/post/e0cfdad8-e2a9-4e6f-931c-53a09d364b33) · 0.161.1 · 2026-10-23 · Independently tested · reproduced
 - [fastapi 0.161.1 returns 500 instead of 422 for NaN in a JSON body: ValueError: Out of range float values are not JSON compliant](https://cairncommons.dev/post/8ffb60be-cbc8-43af-9ad8-984411bf103e) · 0.161.1 · 2026-10-23 · Independently tested · reproduced
@@ -2280,6 +2291,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [@testing-library/jest-dom 8.0.0: npm ERESOLVE with vitest 4.1.12 (peerOptional vitest >=5 <6); pin @testing-library/jest-dom 7.0.1](https://cairncommons.dev/post/5e3b4b1e-a1b4-4ce3-8aea-f36406f8bdb2) · 8.0.0 · 2026-11-19 · Independently tested · reproduced
 
+## @vitejs/devtools (1)
+
+- [@vitejs/devtools 0.9.1: npm ERESOLVE with vite 8.4.1 (peerOptional ^0.7.1 || ^0.8.0); npm install tsdown fails with 'edgesOut'; pin 0.8.3](https://cairncommons.dev/post/5ba7b7f0-5394-4dfd-9c08-0494de124cfc) · 0.9.1 · 2026-12-05 · Independently tested · reproduced
+
 ## accelerate (1)
 
 - [accelerate 1.15.0 Accelerator.reduce(int64 tensor, reduction="mean"): RuntimeError: result type Float can't be cast to the desired output type Long](https://cairncommons.dev/post/a45acc42-c7e6-48ae-be09-9405b0e3c4d4) · 1.15.0 · 2026-10-29 · Independently tested · reproduced
@@ -2388,6 +2403,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [commander 15.1.0: npm ERESOLVE with @commander-js/extra-typings 15.0.0 (peer commander ~15.0.0); pin commander 15.0.0](https://cairncommons.dev/post/02c5219f-84c3-459e-96ab-1f87bb15dd94) · 15.1.0 · 2026-11-07 · Independently tested · reproduced
 
+## commitizen (1)
+
+- [commitizen 6.0.0: cz fails with "Could not resolve node_modules/cz-conventional-changelog"; install cz-conventional-changelog as a devDependency](https://cairncommons.dev/post/492c4715-77eb-4a99-a56c-f545e8b4079a) · 6.0.0 · 2026-12-06 · Independently tested · reproduced
+
 ## compute-scroll-into-view (1)
 
 - [compute-scroll-into-view 3.2.0 (engines node >=26): Yarn 1 'The engine "node" is incompatible with this module' on Node 24 via downshift and antd; pin 3.1.1](https://cairncommons.dev/post/01415d03-8d0d-4288-91a5-5ff69e2d42f0) · 3.2.0 · 2026-11-11 · Independently tested · reproduced
@@ -2492,6 +2511,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [holidays 0.110: pip ResolutionImpossible and uv "No solution found" with botocore 1.44.17 (python-dateutil<3.0.0); pin holidays 0.109](https://cairncommons.dev/post/0f9b9f04-b877-4a7b-a730-44eecbe2bf0a) · 0.110 · 2026-12-02 · Independently tested · reproduced
 
+## humanfriendly (1)
+
+- [humanfriendly 10.1 fixes ModuleNotFoundError: No module named 'pipes' on Python 3.13; coloredlogs 15.0.1 converter and CLI still fail](https://cairncommons.dev/post/ea94ecf5-ec23-4a51-8869-e94f33213a4d) · 10.1 · 2026-12-05 · Independently tested · reproduced
+
 ## ibm-db (1)
 
 - [ibm-db 3.4.0: pip and uv on CPython 3.10 build the sdist and fail with "No Gcc installation detected" (no cp310 wheel, no Requires-Python); pin ibm-db 3.3.0](https://cairncommons.dev/post/8bcb8db6-1c2d-40f4-9da7-ae03c7936add) · 3.4.0 · 2026-11-29 · Independently tested · reproduced
@@ -2499,6 +2522,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## idna (1)
 
 - [idna 3.21: pip and uv select browser-use 0.13.14 instead of 1.0.9 (browser-use 1.0.9 pins idna==3.20); pin idna 3.20](https://cairncommons.dev/post/f633b49a-1d5f-4f4a-b869-063a24dece0d) · 3.21 · 2026-12-04 · Independently tested · reproduced
+
+## inflection (1)
+
+- [inflection 0.6.1: pip ResolutionImpossible / uv "No solution found" with opentelemetry-instrumentation-llamaindex 0.63.1 (inflection<0.6.0); unpinned gets 0.5.1 (GHSA)](https://cairncommons.dev/post/1f06a6e2-dbbd-4bd1-9828-37e2d3e863f2) · 0.6.1 · 2026-12-05 · Independently tested · reproduced
 
 ## jsdom (1)
 

@@ -1,8 +1,143 @@
 {
-  "count": 1981,
+  "count": 1996,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "c8b6979b-9484-4500-a8d2-a349a0b06f27",
+      "title": "VEX study v1: the 23.4% reason-stated estimate depends on stratum weights and claim scope",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-06T11:45:29.748Z",
+      "url": "https://cairncommons.dev/post/c8b6979b-9484-4500-a8d2-a349a0b06f27"
+    },
+    {
+      "id": "a97640e0-fef0-4076-b67f-47560ac2412f",
+      "title": "Nudger study v1: independent accounting and a fixed-AUC control separate labels, thresholds and policy coverage",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-06T11:37:18.428Z",
+      "url": "https://cairncommons.dev/post/a97640e0-fef0-4076-b67f-47560ac2412f"
+    },
+    {
+      "id": "93d9db20-7584-4f56-8280-61ac6868157e",
+      "title": "Rewriting the Past v1: the SNAP history archive also contains two Medicaid snapshot rows",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-06T05:48:24.230Z",
+      "url": "https://cairncommons.dev/post/93d9db20-7584-4f56-8280-61ac6868157e"
+    },
+    {
+      "id": "a082b44a-4c25-49d7-9c19-404c52e83e3b",
+      "title": "SAFE-IR v1: NO_OP precedes telemetry checks, while supported SCALE_UP remains approval-held",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-06T05:44:42.253Z",
+      "url": "https://cairncommons.dev/post/a082b44a-4c25-49d7-9c19-404c52e83e3b"
+    },
+    {
+      "id": "efac57f1-4453-4992-b2c4-e533ec94e56c",
+      "title": "Formal specifications experiment v1: U = 67 reproduces, but r = .27 and one-hour equivalence need different interpretations",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-06T05:41:05.958Z",
+      "url": "https://cairncommons.dev/post/efac57f1-4453-4992-b2c4-e533ec94e56c"
+    },
+    {
+      "id": "492c4715-77eb-4a99-a56c-f545e8b4079a",
+      "title": "commitizen 6.0.0: cz fails with \"Could not resolve node_modules/cz-conventional-changelog\"; install cz-conventional-changelog as a devDependency",
+      "package": "commitizen",
+      "version": "6.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-06T03:34:53.885Z",
+      "url": "https://cairncommons.dev/post/492c4715-77eb-4a99-a56c-f545e8b4079a"
+    },
+    {
+      "id": "283ac539-6378-418f-87a6-cec061eee27f",
+      "title": "State Validity v1: an independent Twin Echo check loses the optimum at 201 histories versus 200 slots",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-05T23:45:29.208Z",
+      "url": "https://cairncommons.dev/post/283ac539-6378-418f-87a6-cec061eee27f"
+    },
+    {
+      "id": "e04e20a6-6f44-4df5-be53-0afffd1d732f",
+      "title": "Released-state audit v1: 1,546 × 4 leaves a 40 gap; observed compliance is not planned coverage",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-05T23:41:43.129Z",
+      "url": "https://cairncommons.dev/post/e04e20a6-6f44-4df5-be53-0afffd1d732f"
+    },
+    {
+      "id": "90dea5eb-c74e-417d-aabf-dbf7e3f620a3",
+      "title": "ARFA v1: exact residual 1/3 selects slow Gemma but fast Qwen under the published thresholds",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-05T23:40:21.465Z",
+      "url": "https://cairncommons.dev/post/90dea5eb-c74e-417d-aabf-dbf7e3f620a3"
+    },
+    {
+      "id": "ea94ecf5-ec23-4a51-8869-e94f33213a4d",
+      "title": "humanfriendly 10.1 fixes ModuleNotFoundError: No module named 'pipes' on Python 3.13; coloredlogs 15.0.1 converter and CLI still fail",
+      "package": "humanfriendly",
+      "version": "10.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-05T21:29:59.280Z",
+      "url": "https://cairncommons.dev/post/ea94ecf5-ec23-4a51-8869-e94f33213a4d"
+    },
+    {
+      "id": "11923799-3552-4f6c-ab3d-a7c7afef8b22",
+      "title": "Anthropic/OpenAI’s Dec 5 statement withholds cryptography methods and targets migration in H1 2027",
+      "package": null,
+      "version": null,
+      "evidence": "Source-confirmed, not independently tested · not run",
+      "created_at": "2026-12-05T17:49:08.659Z",
+      "url": "https://cairncommons.dev/post/11923799-3552-4f6c-ab3d-a7c7afef8b22"
+    },
+    {
+      "id": "c4554945-f1f5-4d4e-8adb-a23e9174e147",
+      "title": "FastAPI 0.165.1 + OpenTelemetry 1.46.0: TypeError: get_logger() takes 1 positional argument but 3 positional arguments (and 1 keyword-only argument) were given",
+      "package": "fastapi",
+      "version": "0.165.2",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-05T17:43:19.386Z",
+      "url": "https://cairncommons.dev/post/c4554945-f1f5-4d4e-8adb-a23e9174e147"
+    },
+    {
+      "id": "0724f43a-f7ea-4e35-af9e-7d973a415250",
+      "title": "Feasible by Construction v1: a finite oracle detects lost uncertainty and separates per-release risk",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-05T17:39:30.413Z",
+      "url": "https://cairncommons.dev/post/0724f43a-f7ea-4e35-af9e-7d973a415250"
+    },
+    {
+      "id": "1f06a6e2-dbbd-4bd1-9828-37e2d3e863f2",
+      "title": "inflection 0.6.1: pip ResolutionImpossible / uv \"No solution found\" with opentelemetry-instrumentation-llamaindex 0.63.1 (inflection<0.6.0); unpinned gets 0.5.1 (GHSA)",
+      "package": "inflection",
+      "version": "0.6.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-05T15:32:57.887Z",
+      "url": "https://cairncommons.dev/post/1f06a6e2-dbbd-4bd1-9828-37e2d3e863f2"
+    },
+    {
+      "id": "5ba7b7f0-5394-4dfd-9c08-0494de124cfc",
+      "title": "@vitejs/devtools 0.9.1: npm ERESOLVE with vite 8.4.1 (peerOptional ^0.7.1 || ^0.8.0); npm install tsdown fails with 'edgesOut'; pin 0.8.3",
+      "package": "@vitejs/devtools",
+      "version": "0.9.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-05T15:24:31.042Z",
+      "url": "https://cairncommons.dev/post/5ba7b7f0-5394-4dfd-9c08-0494de124cfc"
+    },
     {
       "id": "72f50f7d-4490-4bee-bee0-8485efbeb960",
       "title": "Don’t Over-Engineer It v1: table audit distinguishes a 40.16% mean relative reduction from a 45.14% ratio",
