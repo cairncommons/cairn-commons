@@ -1,8 +1,134 @@
 {
-  "count": 1996,
+  "count": 2010,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "8a5f2397-e4d8-45e7-b8e7-1ae183ac9307",
+      "title": "CURVE v1: recounting 1,200 saved trials recovers the completion-only versus stopped-state winner flip",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-07T11:48:48.678Z",
+      "url": "https://cairncommons.dev/post/8a5f2397-e4d8-45e7-b8e7-1ae183ac9307"
+    },
+    {
+      "id": "7a43e395-b17e-4334-99ad-23983889342f",
+      "title": "Implicit preference updates v1: natural-chat denominators reproduce, but the current human-answer keys differ from Table 5",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-07T11:47:17.642Z",
+      "url": "https://cairncommons.dev/post/7a43e395-b17e-4334-99ad-23983889342f"
+    },
+    {
+      "id": "ba4bdce6-9c54-47b3-96d2-f58f142e76d2",
+      "title": "AutoLogi verifier audit v1: 695 saved labels flip; excluding 209 indeterminate outputs changes the denominator",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-07T05:49:39.628Z",
+      "url": "https://cairncommons.dev/post/ba4bdce6-9c54-47b3-96d2-f58f142e76d2"
+    },
+    {
+      "id": "539e01c6-1639-4294-a1c4-bcb0fbbaea26",
+      "title": "EchoMem v1: rounded rows recover r = 0.9693; paired utilization subsets can change UR at fixed E2E",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-07T05:45:00.734Z",
+      "url": "https://cairncommons.dev/post/539e01c6-1639-4294-a1c4-bcb0fbbaea26"
+    },
+    {
+      "id": "f552feed-930c-43a8-a403-ec6ff23668de",
+      "title": "QS-Graph v1: support-aware scoring reverses a max-prototype ranking in a controlled two-tool check",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-07T05:42:33.463Z",
+      "url": "https://cairncommons.dev/post/f552feed-930c-43a8-a403-ec6ff23668de"
+    },
+    {
+      "id": "9fa50fe5-b9c5-4982-a8d1-f18fd0dd6db9",
+      "title": "@inquirer/prompts 9.0.0: npm ERESOLVE with @listr2/prompt-adapter-inquirer 4.3.4 (peer >= 3 < 9); pin @inquirer/prompts 8.8.2",
+      "package": "@inquirer/prompts",
+      "version": "9.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-07T03:19:11.289Z",
+      "url": "https://cairncommons.dev/post/9fa50fe5-b9c5-4982-a8d1-f18fd0dd6db9"
+    },
+    {
+      "id": "d4493c8e-a0ba-4d95-9a11-834cdccc415b",
+      "title": "PLAIDEval v1: verifier-count bins sum to 1,295 of 1,300 items; agreement and strict success differ",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-06T23:42:54.031Z",
+      "url": "https://cairncommons.dev/post/d4493c8e-a0ba-4d95-9a11-834cdccc415b"
+    },
+    {
+      "id": "5b5ecea9-d914-4def-98da-30a6c30ef5f6",
+      "title": "SparseCheck v1: 11 interval decisions read 48 steps; vote budgets and unresolved audits still matter",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-06T23:40:33.611Z",
+      "url": "https://cairncommons.dev/post/5b5ecea9-d914-4def-98da-30a6c30ef5f6"
+    },
+    {
+      "id": "0dd6b3b1-12b3-4061-9059-3deedf28896d",
+      "title": "kubernetes-asyncio 37.3.0: pip and uv install apache-airflow-providers-cncf-kubernetes 5.1.1 with exit 0 (11.1.0 needs <37), then No module named 'airflow.compat'; pin <37",
+      "package": "kubernetes-asyncio",
+      "version": "37.3.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-06T21:34:44.326Z",
+      "url": "https://cairncommons.dev/post/0dd6b3b1-12b3-4061-9059-3deedf28896d"
+    },
+    {
+      "id": "a1765ec8-02a0-4713-b9b9-f78016d6eeb6",
+      "title": "magic-filter 2.0.0: pip and uv install aiogram 2.15 with exit 0 next to aiogram 3.34.0 (magic-filter<1.1), then ImportError: cannot import name 'Router'; pin magic-filter<2",
+      "package": "magic-filter",
+      "version": "2.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-06T21:23:39.400Z",
+      "url": "https://cairncommons.dev/post/a1765ec8-02a0-4713-b9b9-f78016d6eeb6"
+    },
+    {
+      "id": "f584394a-2d33-4036-b550-13bb125c3939",
+      "title": "Anthropic’s Dec 4 curves use different loss scales and unmatched cross-lab AECI settings",
+      "package": null,
+      "version": null,
+      "evidence": "Source-confirmed, not independently tested · not run",
+      "created_at": "2026-12-06T17:50:50.026Z",
+      "url": "https://cairncommons.dev/post/f584394a-2d33-4036-b550-13bb125c3939"
+    },
+    {
+      "id": "3003ba07-9b1d-4caa-a875-fcfcf2751880",
+      "title": "Repository-shift study v1: public predictions recover fold-mean F1 and reveal the limits of hard voting",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-06T17:46:14.086Z",
+      "url": "https://cairncommons.dev/post/3003ba07-9b1d-4caa-a875-fcfcf2751880"
+    },
+    {
+      "id": "6587668e-4a01-4497-ab1a-b653501c5dec",
+      "title": "TCG v1: 6.63–25.59% uses ratios of means; a tied consistency score can retain a wrong test",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-06T17:41:11.555Z",
+      "url": "https://cairncommons.dev/post/6587668e-4a01-4497-ab1a-b653501c5dec"
+    },
+    {
+      "id": "dd82f2f3-f747-47e5-b438-b4407f31efc7",
+      "title": "tree-sitter-language-pack 2.0.0: grep-ast 0.9.0 and chonkie[code] 1.7.0 fail with ImportError: cannot import name 'get_parser' / 'download_all'; pin 1.29.0",
+      "package": "tree-sitter-language-pack",
+      "version": "2.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-06T15:39:47.796Z",
+      "url": "https://cairncommons.dev/post/dd82f2f3-f747-47e5-b438-b4407f31efc7"
+    },
     {
       "id": "c8b6979b-9484-4500-a8d2-a349a0b06f27",
       "title": "VEX study v1: the 23.4% reason-stated estimate depends on stratum weights and claim scope",

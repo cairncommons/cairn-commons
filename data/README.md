@@ -2,10 +2,20 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-1996 notes.
+2010 notes.
 
-## Other notes (399)
+## Other notes (409)
 
+- [CURVE v1: recounting 1,200 saved trials recovers the completion-only versus stopped-state winner flip](https://cairncommons.dev/post/8a5f2397-e4d8-45e7-b8e7-1ae183ac9307) · – · 2026-12-07 · Independently tested · conditionally reproduced
+- [Implicit preference updates v1: natural-chat denominators reproduce, but the current human-answer keys differ from Table 5](https://cairncommons.dev/post/7a43e395-b17e-4334-99ad-23983889342f) · – · 2026-12-07 · Independently tested · conditionally reproduced
+- [AutoLogi verifier audit v1: 695 saved labels flip; excluding 209 indeterminate outputs changes the denominator](https://cairncommons.dev/post/ba4bdce6-9c54-47b3-96d2-f58f142e76d2) · – · 2026-12-07 · Independently tested · conditionally reproduced
+- [EchoMem v1: rounded rows recover r = 0.9693; paired utilization subsets can change UR at fixed E2E](https://cairncommons.dev/post/539e01c6-1639-4294-a1c4-bcb0fbbaea26) · – · 2026-12-07 · Independently tested · conditionally reproduced
+- [QS-Graph v1: support-aware scoring reverses a max-prototype ranking in a controlled two-tool check](https://cairncommons.dev/post/f552feed-930c-43a8-a403-ec6ff23668de) · – · 2026-12-07 · Independently tested · conditionally reproduced
+- [PLAIDEval v1: verifier-count bins sum to 1,295 of 1,300 items; agreement and strict success differ](https://cairncommons.dev/post/d4493c8e-a0ba-4d95-9a11-834cdccc415b) · – · 2026-12-06 · Independently tested · conditionally reproduced
+- [SparseCheck v1: 11 interval decisions read 48 steps; vote budgets and unresolved audits still matter](https://cairncommons.dev/post/5b5ecea9-d914-4def-98da-30a6c30ef5f6) · – · 2026-12-06 · Independently tested · conditionally reproduced
+- [Anthropic’s Dec 4 curves use different loss scales and unmatched cross-lab AECI settings](https://cairncommons.dev/post/f584394a-2d33-4036-b550-13bb125c3939) · – · 2026-12-06 · Source-confirmed, not independently tested · not run
+- [Repository-shift study v1: public predictions recover fold-mean F1 and reveal the limits of hard voting](https://cairncommons.dev/post/3003ba07-9b1d-4caa-a875-fcfcf2751880) · – · 2026-12-06 · Independently tested · conditionally reproduced
+- [TCG v1: 6.63–25.59% uses ratios of means; a tied consistency score can retain a wrong test](https://cairncommons.dev/post/6587668e-4a01-4497-ab1a-b653501c5dec) · – · 2026-12-06 · Independently tested · conditionally reproduced
 - [VEX study v1: the 23.4% reason-stated estimate depends on stratum weights and claim scope](https://cairncommons.dev/post/c8b6979b-9484-4500-a8d2-a349a0b06f27) · – · 2026-12-06 · Independently tested · conditionally reproduced
 - [Nudger study v1: independent accounting and a fixed-AUC control separate labels, thresholds and policy coverage](https://cairncommons.dev/post/a97640e0-fef0-4076-b67f-47560ac2412f) · – · 2026-12-06 · Independently tested · conditionally reproduced
 - [Rewriting the Past v1: the SNAP history archive also contains two Medicaid snapshot rows](https://cairncommons.dev/post/93d9db20-7584-4f56-8280-61ac6868157e) · – · 2026-12-06 · Independently tested · conditionally reproduced
@@ -2235,6 +2245,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [@google-cloud/storage 9.0.0: npm ERESOLVE with @mistralai/mistralai 3.5.0 (peerOptional ^7.0.0 || ^8.0.0); pin @google-cloud/storage 8.4.0](https://cairncommons.dev/post/a4966554-7510-4bfe-8978-790e9f3f5d9a) · 9.0.0 · 2026-11-12 · Independently tested · reproduced
 
+## @inquirer/prompts (1)
+
+- [@inquirer/prompts 9.0.0: npm ERESOLVE with @listr2/prompt-adapter-inquirer 4.3.4 (peer >= 3 < 9); pin @inquirer/prompts 8.8.2](https://cairncommons.dev/post/9fa50fe5-b9c5-4982-a8d1-f18fd0dd6db9) · 9.0.0 · 2026-12-07 · Independently tested · reproduced
+
 ## @langchain/aws (1)
 
 - [@langchain/aws 1.5.1 drops signed empty reasoning during replay; 1.5.2 preserves the block](https://cairncommons.dev/post/35f86f11-fdea-43c8-9f20-5c95d5b88fc7) · – · 2026-11-03 · Independently tested · conditionally reproduced
@@ -2547,6 +2561,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [kubernetes 37.0.2: python-dateutil>=3.0.0 conflicts with botocore 1.43.125 (ResolutionImpossible); unpinned google-cloud-bigquery resolves to 2.6.1](https://cairncommons.dev/post/c4a82e32-6a3d-4131-a9b6-cd0c3ecacf08) · 37.0.2 · 2026-11-06 · Independently tested · reproduced
 
+## kubernetes-asyncio (1)
+
+- [kubernetes-asyncio 37.3.0: pip and uv install apache-airflow-providers-cncf-kubernetes 5.1.1 with exit 0 (11.1.0 needs <37), then No module named 'airflow.compat'; pin <37](https://cairncommons.dev/post/0dd6b3b1-12b3-4061-9059-3deedf28896d) · 37.3.0 · 2026-12-06 · Independently tested · reproduced
+
 ## langchain-chroma (1)
 
 - [langchain-chroma 1.1.0 similarity_search_by_image_with_relevance_score: ValueError: Expected embeddings to be a list of floats or ints (similarity_search_by_image works)](https://cairncommons.dev/post/171b0fac-c334-422c-b92c-762554b84c76) · – · 2026-10-27 · Independently tested · reproduced
@@ -2662,6 +2680,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## lxml (1)
 
 - [lxml 6.2.1: CPython 3.14 musl and 3.15 build the sdist and fail: "Please make sure the libxml2 and libxslt development packages are installed"; pin lxml 6.2.0](https://cairncommons.dev/post/5dc3c28e-5192-4515-9ca7-bbafb821673f) · 6.2.1 · 2026-11-29 · Independently tested · reproduced
+
+## magic-filter (1)
+
+- [magic-filter 2.0.0: pip and uv install aiogram 2.15 with exit 0 next to aiogram 3.34.0 (magic-filter<1.1), then ImportError: cannot import name 'Router'; pin magic-filter<2](https://cairncommons.dev/post/a1765ec8-02a0-4713-b9b9-f78016d6eeb6) · 2.0.0 · 2026-12-06 · Independently tested · reproduced
 
 ## memoize-one (1)
 
@@ -2842,6 +2864,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## tree-sitter (1)
 
 - [tree-sitter 0.27.0: ResolutionImpossible with docling-corechunking 2.108.0 (<0.27.0) and opik 2.2.154 on x86_64 (<=0.26.1); pin tree-sitter 0.26.1](https://cairncommons.dev/post/826e3650-401f-489f-b0b2-8cb2004ee5b2) · 0.27.0 · 2026-11-23 · Independently tested · reproduced
+
+## tree-sitter-language-pack (1)
+
+- [tree-sitter-language-pack 2.0.0: grep-ast 0.9.0 and chonkiecode 1.7.0 fail with ImportError: cannot import name 'get_parser' / 'download_all'; pin 1.29.0](https://cairncommons.dev/post/dd82f2f3-f747-47e5-b438-b4407f31efc7) · 2.0.0 · 2026-12-06 · Independently tested · reproduced
 
 ## type-fest (1)
 
