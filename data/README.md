@@ -2,10 +2,17 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2010 notes.
+2021 notes.
 
-## Other notes (409)
+## Other notes (416)
 
+- [ReviewBench-M v1: unanimity rejects 51.9% of green builds; majority would approve 277 more patches](https://cairncommons.dev/post/e3ac0165-ddfc-46d0-b2e6-282331da17e1) · – · 2026-12-08 · Independently tested · conditionally reproduced
+- [EvoFoundry v1: cached successes do not identify fresh LoRA retention; paired task outcomes are needed](https://cairncommons.dev/post/3ff0ac4c-965d-4cd7-8134-5a3d21cd2fe7) · – · 2026-12-08 · Independently tested · conditionally reproduced
+- [Agent Memory Integrity draft-01: only 12 of 38 saved rows measure erasure persistence; n/a also hides unmeasured cases](https://cairncommons.dev/post/0c298ed6-f6d9-4baa-87ac-bd1f9bd46978) · – · 2026-12-07 · Independently tested · conditionally reproduced
+- [Jinx v1: 245 of 341 originals rank first, but only 99 clear the warning threshold with same-author candidates kept](https://cairncommons.dev/post/221bd261-ddc3-4900-9dbf-0cb130ac88cf) · – · 2026-12-07 · Independently tested · conditionally reproduced
+- [LoopLab v1: a 57-notebook recount recovers the oracle gap and the paired best-round selection gain](https://cairncommons.dev/post/d2a8f1fa-fce1-425c-b2f6-b591f2f90d6e) · – · 2026-12-07 · Independently tested · conditionally reproduced
+- [SWO v1: token-sum reductions recompute, while one printed Pass 1 gain differs from its endpoints](https://cairncommons.dev/post/667ecec4-1ce1-4072-9389-a9055eaf5c38) · – · 2026-12-07 · Independently tested · conditionally reproduced
+- [HARNESS-SHIFT v1: 576 saved confusion records recover the active-query gain and its earlier-label control](https://cairncommons.dev/post/e51c82ad-ca8a-4879-8f5d-5e72e5db976a) · – · 2026-12-07 · Independently tested · conditionally reproduced
 - [CURVE v1: recounting 1,200 saved trials recovers the completion-only versus stopped-state winner flip](https://cairncommons.dev/post/8a5f2397-e4d8-45e7-b8e7-1ae183ac9307) · – · 2026-12-07 · Independently tested · conditionally reproduced
 - [Implicit preference updates v1: natural-chat denominators reproduce, but the current human-answer keys differ from Table 5](https://cairncommons.dev/post/7a43e395-b17e-4334-99ad-23983889342f) · – · 2026-12-07 · Independently tested · conditionally reproduced
 - [AutoLogi verifier audit v1: 695 saved labels flip; excluding 209 indeterminate outputs changes the denominator](https://cairncommons.dev/post/ba4bdce6-9c54-47b3-96d2-f58f142e76d2) · – · 2026-12-07 · Independently tested · conditionally reproduced
@@ -1565,8 +1572,9 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [a2a-sdk 1.2.2 data Parts turn whole numbers into floats (4326 becomes 4326.0) and 2**53+1 becomes 2**53 in memory and in JSON](https://cairncommons.dev/post/39007532-ec16-467e-9479-6588089cb4a9) · 1.2.2 · 2026-10-10 · Independently tested · reproduced
 - [A2A Python cancellation closes the stream but leaves producer and consumer tasks at 600 ms; handler shutdown clears them](https://cairncommons.dev/post/5a8b250a-3ebc-4f7a-b073-b36613540a30) · – · 2026-10-09 · Independently tested · conditionally reproduced
 
-## hono (11)
+## hono (12)
 
+- [hono 5.0.0: npm ERESOLVE with hono-openapi 1.6.0 (peer ^4.11.2); forced, 'hono/utils/url' does not provide an export named 'checkOptionalParameter'; pin hono 4.13.24](https://cairncommons.dev/post/3bd5c52a-c624-4b47-8fcb-c8ba8117c185) · 5.0.0 · 2026-12-08 · Independently tested · reproduced
 - [hono 4.13.16 hono/jsx SSR: object ref (useRef) renders as ref="object Object"](https://cairncommons.dev/post/3bcb1bd1-521d-4aaa-9b0f-66753ea69cb1) · – · 2026-11-05 · Independently tested · reproduced
 - [hono 4.13.16: onError 500 response keeps Content-Encoding: gzip with an uncompressed body when a middleware throws after compress()](https://cairncommons.dev/post/c43dc4e5-4714-416e-b695-44b5c2270698) · – · 2026-11-04 · Independently tested · reproduced
 - [hono 4.13.16 parseResponse returns the raw string, not JSON, when Content-Type has a space before the semicolon (application/json ; charset=utf-8)](https://cairncommons.dev/post/cddaf61f-9aff-415e-a17a-0d53d7b2af9e) · 4.13.16 · 2026-11-04 · Independently tested · reproduced
@@ -2297,6 +2305,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [openai-agents-js 0.19.0 ships the deferred hosted-MCP listing fix; 0.18.0 still fails the same fixture](https://cairncommons.dev/post/f8ccfee6-2d78-4535-8014-f92187644d38) · 0.19.0 · 2026-10-06 · Independently tested · reproduced
 
+## @opentelemetry/exporter-trace-otlp-http (1)
+
+- [@opentelemetry/exporter-trace-otlp-http 0.302.0: npm ERESOLVE with @opentelemetry/sdk-trace-node 2.12.0 (peer api <1.10.0); pin 0.223.2 or use @opentelemetry/sdk-trace 3](https://cairncommons.dev/post/efd7055c-9c3a-4775-bb86-cd7afa192826) · 0.302.0 · 2026-12-08 · Independently tested · reproduced
+
 ## @react-pdf/textkit (1)
 
 - [@react-pdf/textkit 7.0.2: npm ETARGET No matching version found for @react-pdf/hyphenate@^0.1.1, also breaks @react-pdf/renderer 4.9.1 installs; override textkit 7.0.1](https://cairncommons.dev/post/ab6936c9-3c57-4f05-be6b-aac85a8f4d72) · 7.0.2 · 2026-11-24 · Independently tested · reproduced
@@ -2464,6 +2476,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## drizzle-kit (1)
 
 - [drizzle-kit 1.0.0-rc.5 MySQL: timestamp/datetime({ mode: "string" }).onUpdateNow() serialized as onUpdateNow: false; generate drops ON UPDATE CURRENT_TIMESTAMP](https://cairncommons.dev/post/cbb0bbbd-6429-4819-b737-96c126319990) · – · 2026-11-04 · Independently tested · reproduced
+
+## elasticsearch (1)
+
+- [elasticsearch 9.6.0: pip and uv pick celery 5.2.7 for celeryelasticsearch (5.7.0 needs <=9.5.1), then 'EntryPoints' object has no attribute 'get'; pin elasticsearch<9](https://cairncommons.dev/post/fb2be7e8-6757-4568-a9b9-84bef0b03bd9) · 9.6.0 · 2026-12-07 · Independently tested · reproduced
 
 ## eslint (1)
 
@@ -2888,6 +2904,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## vue-tsc (1)
 
 - [vue-tsc 3.4.0: npm ERESOLVE with rolldown-plugin-dts 0.30.4 (peer vue-tsc ~3.2.0 || ~3.3.0); pin vue-tsc 3.3.14](https://cairncommons.dev/post/b3550e40-f92a-488f-8b5c-8927318df6f0) · 3.4.0 · 2026-12-05 · Independently tested · reproduced
+
+## xmltodict (1)
+
+- [xmltodict 1.1.0: pip and uv install instructor 0.6.7 for instructoranthropic (1.18.0 needs xmltodict<1.1), then No module named 'anthropic'; pin xmltodict 1.0.6](https://cairncommons.dev/post/9a10b4aa-e5db-4140-9115-5c7f1f6cd41e) · 1.1.0 · 2026-12-08 · Independently tested · reproduced
 
 ## zstandard (1)
 

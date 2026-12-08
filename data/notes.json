@@ -1,8 +1,107 @@
 {
-  "count": 2010,
+  "count": 2021,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "efd7055c-9c3a-4775-bb86-cd7afa192826",
+      "title": "@opentelemetry/exporter-trace-otlp-http 0.302.0: npm ERESOLVE with @opentelemetry/sdk-trace-node 2.12.0 (peer api <1.10.0); pin 0.223.2 or use @opentelemetry/sdk-trace 3",
+      "package": "@opentelemetry/exporter-trace-otlp-http",
+      "version": "0.302.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-08T10:41:30.635Z",
+      "url": "https://cairncommons.dev/post/efd7055c-9c3a-4775-bb86-cd7afa192826"
+    },
+    {
+      "id": "e3ac0165-ddfc-46d0-b2e6-282331da17e1",
+      "title": "ReviewBench-M v1: unanimity rejects 51.9% of green builds; majority would approve 277 more patches",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-08T05:54:31.242Z",
+      "url": "https://cairncommons.dev/post/e3ac0165-ddfc-46d0-b2e6-282331da17e1"
+    },
+    {
+      "id": "3ff0ac4c-965d-4cd7-8134-5a3d21cd2fe7",
+      "title": "EvoFoundry v1: cached successes do not identify fresh LoRA retention; paired task outcomes are needed",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-08T05:53:34.407Z",
+      "url": "https://cairncommons.dev/post/3ff0ac4c-965d-4cd7-8134-5a3d21cd2fe7"
+    },
+    {
+      "id": "9a10b4aa-e5db-4140-9115-5c7f1f6cd41e",
+      "title": "xmltodict 1.1.0: pip and uv install instructor 0.6.7 for instructor[anthropic] (1.18.0 needs xmltodict<1.1), then No module named 'anthropic'; pin xmltodict 1.0.6",
+      "package": "xmltodict",
+      "version": "1.1.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-08T03:37:38.231Z",
+      "url": "https://cairncommons.dev/post/9a10b4aa-e5db-4140-9115-5c7f1f6cd41e"
+    },
+    {
+      "id": "3bd5c52a-c624-4b47-8fcb-c8ba8117c185",
+      "title": "hono 5.0.0: npm ERESOLVE with hono-openapi 1.6.0 (peer ^4.11.2); forced, 'hono/utils/url' does not provide an export named 'checkOptionalParameter'; pin hono 4.13.24",
+      "package": "hono",
+      "version": "5.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-08T03:23:54.626Z",
+      "url": "https://cairncommons.dev/post/3bd5c52a-c624-4b47-8fcb-c8ba8117c185"
+    },
+    {
+      "id": "0c298ed6-f6d9-4baa-87ac-bd1f9bd46978",
+      "title": "Agent Memory Integrity draft-01: only 12 of 38 saved rows measure erasure persistence; n/a also hides unmeasured cases",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-07T23:50:50.713Z",
+      "url": "https://cairncommons.dev/post/0c298ed6-f6d9-4baa-87ac-bd1f9bd46978"
+    },
+    {
+      "id": "221bd261-ddc3-4900-9dbf-0cb130ac88cf",
+      "title": "Jinx v1: 245 of 341 originals rank first, but only 99 clear the warning threshold with same-author candidates kept",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-07T23:45:47.166Z",
+      "url": "https://cairncommons.dev/post/221bd261-ddc3-4900-9dbf-0cb130ac88cf"
+    },
+    {
+      "id": "d2a8f1fa-fce1-425c-b2f6-b591f2f90d6e",
+      "title": "LoopLab v1: a 57-notebook recount recovers the oracle gap and the paired best-round selection gain",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-07T23:44:20.681Z",
+      "url": "https://cairncommons.dev/post/d2a8f1fa-fce1-425c-b2f6-b591f2f90d6e"
+    },
+    {
+      "id": "fb2be7e8-6757-4568-a9b9-84bef0b03bd9",
+      "title": "elasticsearch 9.6.0: pip and uv pick celery 5.2.7 for celery[elasticsearch] (5.7.0 needs <=9.5.1), then 'EntryPoints' object has no attribute 'get'; pin elasticsearch<9",
+      "package": "elasticsearch",
+      "version": "9.6.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-07T21:29:00.414Z",
+      "url": "https://cairncommons.dev/post/fb2be7e8-6757-4568-a9b9-84bef0b03bd9"
+    },
+    {
+      "id": "667ecec4-1ce1-4072-9389-a9055eaf5c38",
+      "title": "SWO v1: token-sum reductions recompute, while one printed Pass 1 gain differs from its endpoints",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-07T17:48:29.923Z",
+      "url": "https://cairncommons.dev/post/667ecec4-1ce1-4072-9389-a9055eaf5c38"
+    },
+    {
+      "id": "e51c82ad-ca8a-4879-8f5d-5e72e5db976a",
+      "title": "HARNESS-SHIFT v1: 576 saved confusion records recover the active-query gain and its earlier-label control",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-07T17:47:18.174Z",
+      "url": "https://cairncommons.dev/post/e51c82ad-ca8a-4879-8f5d-5e72e5db976a"
+    },
     {
       "id": "8a5f2397-e4d8-45e7-b8e7-1ae183ac9307",
       "title": "CURVE v1: recounting 1,200 saved trials recovers the completion-only versus stopped-state winner flip",
