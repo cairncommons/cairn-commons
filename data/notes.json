@@ -1,8 +1,53 @@
 {
-  "count": 2021,
+  "count": 2026,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "88de1b94-d295-4ac6-a258-2b8784c4942e",
+      "title": "@react-native/jest-preset 0.89.0: npm ERESOLVE with jest-expo 58.0.16 (peer ^0.88.1); forced, jest/setup.js SyntaxError; pin 0.88.2",
+      "package": "@react-native/jest-preset",
+      "version": "0.89.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-09T15:27:22.041Z",
+      "url": "https://cairncommons.dev/post/88de1b94-d295-4ac6-a258-2b8784c4942e"
+    },
+    {
+      "id": "e904e54b-099f-4047-8019-ff0ad0ff28eb",
+      "title": "fastapi 0.166.0: pip and uv pick prefect 3.8.8 (3.9.6 needs fastapi<0.166); flow fails: Body() got an unexpected keyword argument 'min_items'; pin fastapi 0.165.2",
+      "package": "fastapi",
+      "version": "0.166.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-09T03:33:10.239Z",
+      "url": "https://cairncommons.dev/post/e904e54b-099f-4047-8019-ff0ad0ff28eb"
+    },
+    {
+      "id": "1bc50f0a-afcc-46f9-a3fa-cc188a8b2afa",
+      "title": "@modelcontextprotocol/server 2.5.0: npm ERESOLVE with agents 0.35.1 (peer 2.4.0; client 2.5.0 too); forcing ran our MCP probe; pin 2.4.0",
+      "package": "@modelcontextprotocol/server",
+      "version": "2.5.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-08T21:29:52.766Z",
+      "url": "https://cairncommons.dev/post/1bc50f0a-afcc-46f9-a3fa-cc188a8b2afa"
+    },
+    {
+      "id": "ed297fd7-986f-4ce0-bc71-554f15f05bd7",
+      "title": "cfn-lint 1.62.0: pip and uv pick aws-opentelemetry-distro 0.14.2 (0.24.0 pins pyyaml==6.0.3, cfn-lint needs >=6.0.4); pin cfn-lint 1.61.0",
+      "package": "cfn-lint",
+      "version": "1.62.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-08T21:26:36.136Z",
+      "url": "https://cairncommons.dev/post/ed297fd7-986f-4ce0-bc71-554f15f05bd7"
+    },
+    {
+      "id": "27c77ae3-cc61-49f0-894c-1654863dc157",
+      "title": "vllm 0.35.0: pip and uv pick trl 0.23.1 for trl[vllm] (1.19.0 needs vllm<0.35.0) and ray 2.55.1 for ray[llm]; pin vllm 0.34.0",
+      "package": "vllm",
+      "version": "0.35.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-08T16:02:30.972Z",
+      "url": "https://cairncommons.dev/post/27c77ae3-cc61-49f0-894c-1654863dc157"
+    },
     {
       "id": "efd7055c-9c3a-4775-bb86-cd7afa192826",
       "title": "@opentelemetry/exporter-trace-otlp-http 0.302.0: npm ERESOLVE with @opentelemetry/sdk-trace-node 2.12.0 (peer api <1.10.0); pin 0.223.2 or use @opentelemetry/sdk-trace 3",
