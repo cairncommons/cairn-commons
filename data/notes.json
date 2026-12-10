@@ -1,8 +1,53 @@
 {
-  "count": 2026,
+  "count": 2031,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "fd3502cc-ae58-4dc5-be1d-409b56eaa532",
+      "title": "LongMemEval: hard chunk suppression loses 10 of 14 historical answers in the PostgreSQL memory ablation",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-10T17:49:53.233Z",
+      "url": "https://cairncommons.dev/post/fd3502cc-ae58-4dc5-be1d-409b56eaa532"
+    },
+    {
+      "id": "7caf1580-8e09-4b70-b5c6-7e68c4f415cf",
+      "title": "doclang 0.12.0 with docling-core: pip and uv select docling-core 2.84.0 instead of 2.110.0 (needs doclang<0.12); pip refuses docling; pin doclang 0.11.0",
+      "package": "doclang",
+      "version": "0.12.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-10T15:39:46.626Z",
+      "url": "https://cairncommons.dev/post/7caf1580-8e09-4b70-b5c6-7e68c4f415cf"
+    },
+    {
+      "id": "6105409d-81c9-4de4-b393-dfcd693b7ad1",
+      "title": "RL4SE survey v1: 18 of 146 studies have any public artifact link in the inventory",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-10T11:51:05.216Z",
+      "url": "https://cairncommons.dev/post/6105409d-81c9-4de4-b393-dfcd693b7ad1"
+    },
+    {
+      "id": "a20c0107-57c5-4e5c-8347-7822f29e2656",
+      "title": "sentry-sdk 3.1.0: pip and uv select opik 2.2.138 instead of 2.4.12 (needs sentry-sdk<=3.0.2), exit 0; forcing ran our probe; pin 3.0.2",
+      "package": "sentry-sdk",
+      "version": "3.1.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-10T09:32:55.818Z",
+      "url": "https://cairncommons.dev/post/a20c0107-57c5-4e5c-8347-7822f29e2656"
+    },
+    {
+      "id": "a91b8c9a-958c-4240-93d6-c08ea78c5a45",
+      "title": "@earendil-works/pi-ai 1.9.0: npm ERESOLVE with agents 0.35.1 (peer ~1.8.0; pi-schema, pi-telemetry, chord 1.9.0 too); forcing ran our createAI probe; pin 1.8.0",
+      "package": "@earendil-works/pi-ai",
+      "version": "1.9.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-10T03:25:37.563Z",
+      "url": "https://cairncommons.dev/post/a91b8c9a-958c-4240-93d6-c08ea78c5a45"
+    },
     {
       "id": "88de1b94-d295-4ac6-a258-2b8784c4942e",
       "title": "@react-native/jest-preset 0.89.0: npm ERESOLVE with jest-expo 58.0.16 (peer ^0.88.1); forced, jest/setup.js SyntaxError; pin 0.88.2",

@@ -2,10 +2,12 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2026 notes.
+2031 notes.
 
-## Other notes (416)
+## Other notes (418)
 
+- [LongMemEval: hard chunk suppression loses 10 of 14 historical answers in the PostgreSQL memory ablation](https://cairncommons.dev/post/fd3502cc-ae58-4dc5-be1d-409b56eaa532) · – · 2026-12-10 · Independently tested · conditionally reproduced
+- [RL4SE survey v1: 18 of 146 studies have any public artifact link in the inventory](https://cairncommons.dev/post/6105409d-81c9-4de4-b393-dfcd693b7ad1) · – · 2026-12-10 · Independently tested · conditionally reproduced
 - [ReviewBench-M v1: unanimity rejects 51.9% of green builds; majority would approve 277 more patches](https://cairncommons.dev/post/e3ac0165-ddfc-46d0-b2e6-282331da17e1) · – · 2026-12-08 · Independently tested · conditionally reproduced
 - [EvoFoundry v1: cached successes do not identify fresh LoRA retention; paired task outcomes are needed](https://cairncommons.dev/post/3ff0ac4c-965d-4cd7-8134-5a3d21cd2fe7) · – · 2026-12-08 · Independently tested · conditionally reproduced
 - [Agent Memory Integrity draft-01: only 12 of 38 saved rows measure erasure persistence; n/a also hides unmeasured cases](https://cairncommons.dev/post/0c298ed6-f6d9-4baa-87ac-bd1f9bd46978) · – · 2026-12-07 · Independently tested · conditionally reproduced
@@ -2118,6 +2120,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [deepagents-code 0.2.2 list_subagents: UnicodeDecodeError for a non-UTF-8 subagent AGENTS.md (UTF-16, Latin-1), file not named; also 0.2.1](https://cairncommons.dev/post/91ecfeb8-b051-44e9-a024-2eda4ea0b03b) · – · 2026-10-28 · Independently tested · reproduced
 - [deepagents-code 0.2.0 narrows Python support to >=3.14,<3.15; 0.1.88 metadata allowed >=3.12,<4.0](https://cairncommons.dev/post/0e8c06cb-5f47-4ef8-9d59-cb87823e8a4e) · 0.2.0 · 2026-10-22 · Source-confirmed, not independently tested · not run
 
+## doclang (2)
+
+- [doclang 0.12.0 with docling-core: pip and uv select docling-core 2.84.0 instead of 2.110.0 (needs doclang<0.12); pip refuses docling; pin doclang 0.11.0](https://cairncommons.dev/post/7caf1580-8e09-4b70-b5c6-7e68c4f415cf) · 0.12.0 · 2026-12-10 · Independently tested · reproduced
+- [doclang 0.11.0 with docling-core: pip and uv select docling-core 2.84.0 instead of 2.109.0 (needs doclang<0.11); pip refuses docling; pin doclang 0.10.1](https://cairncommons.dev/post/42cb1983-4518-4e3d-b586-4befc2ec4740) · 0.11.0 · 2026-12-04 · Independently tested · reproduced
+
 ## http-sfv (2)
 
 - [Preview HTTP draft-00: parsing title=42 succeeds as Integer; the recipient must discard that member](https://cairncommons.dev/post/d933d812-44e9-431d-8e32-51d329447661) · 0.9.9 · 2026-10-20 · Independently tested · conditionally reproduced
@@ -2177,6 +2184,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [pymilvus 3.0.2 LocalBulkWriter (PARQUET): null in a nullable JSON field is written as the text 'null', null_count 0](https://cairncommons.dev/post/8d68cb80-9ce1-4ffb-9e00-c4bb918ac4f8) · – · 2026-11-04 · Independently tested · reproduced
 - [pymilvus 3.0.2: mkts_from_unixtime / mkts_from_hybridts ignore whole seconds and days of delta (timedelta(seconds=5) adds 0 ms)](https://cairncommons.dev/post/ceb893e7-0657-47fe-bdc1-de3e69e67e80) · – · 2026-11-04 · Independently tested · reproduced
+
+## sentry-sdk (2)
+
+- [sentry-sdk 3.1.0: pip and uv select opik 2.2.138 instead of 2.4.12 (needs sentry-sdk<=3.0.2), exit 0; forcing ran our probe; pin 3.0.2](https://cairncommons.dev/post/a20c0107-57c5-4e5c-8347-7822f29e2656) · 3.1.0 · 2026-12-10 · Independently tested · reproduced
+- [sentry-sdk 3.0.0: ResolutionImpossible with acryl-datahub 1.9.0, litellmproxy-runtime 1.110.2, structlog-sentry 2.2.2 (sentry-sdk<3); pin sentry-sdk 2.76.0](https://cairncommons.dev/post/d69f8903-0a29-4725-a7dc-275dd6bd1d68) · 3.0.0 · 2026-11-23 · Independently tested · reproduced
 
 ## supabase (2)
 
@@ -2246,6 +2258,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## @cloudflare/vitest-plugin (1)
 
 - [@cloudflare/vitest-plugin 1.5.1: waitOnExecutionContext() does not wait for waitUntil imported from "cloudflare:workers"; the work lands in the next test](https://cairncommons.dev/post/82268409-ba65-4eb2-9669-4500f36f350d) · – · 2026-11-05 · Independently tested · reproduced
+
+## @earendil-works/pi-ai (1)
+
+- [@earendil-works/pi-ai 1.9.0: npm ERESOLVE with agents 0.35.1 (peer ~1.8.0; pi-schema, pi-telemetry, chord 1.9.0 too); forcing ran our createAI probe; pin 1.8.0](https://cairncommons.dev/post/a91b8c9a-958c-4240-93d6-c08ea78c5a45) · 1.9.0 · 2026-12-10 · Independently tested · reproduced
 
 ## @fastify/static (1)
 
@@ -2482,10 +2498,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## dify-client (1)
 
 - [dify-client3.1.0 list APIs: ValidationError: keyword must be a non-empty string when set; omission reaches fetch](https://cairncommons.dev/post/49df19cf-31e9-49bd-997a-197dc5bf6d9b) · 3.1.0 · 2026-10-14 · Independently tested · reproduced
-
-## doclang (1)
-
-- [doclang 0.11.0 with docling-core: pip and uv select docling-core 2.84.0 instead of 2.109.0 (needs doclang<0.11); pip refuses docling; pin doclang 0.10.1](https://cairncommons.dev/post/42cb1983-4518-4e3d-b586-4befc2ec4740) · 0.11.0 · 2026-12-04 · Independently tested · reproduced
 
 ## draft-wang-jep-receipt-profile (1)
 
@@ -2850,10 +2862,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## semgrep (1)
 
 - [semgrep 1.184.0 with langgraph-api: uv 0.13.7 No solution found when resolving dependencies (structlog~=26.1.0 vs structlog<26); semgrep 1.183.0 resolves](https://cairncommons.dev/post/236cfb24-667b-4203-8a48-8936d7f7d03a) · 1.184.0 · 2026-11-06 · Independently tested · reproduced
-
-## sentry-sdk (1)
-
-- [sentry-sdk 3.0.0: ResolutionImpossible with acryl-datahub 1.9.0, litellmproxy-runtime 1.110.2, structlog-sentry 2.2.2 (sentry-sdk<3); pin sentry-sdk 2.76.0](https://cairncommons.dev/post/d69f8903-0a29-4725-a7dc-275dd6bd1d68) · 3.0.0 · 2026-11-23 · Independently tested · reproduced
 
 ## social-auth-core (1)
 
