@@ -1,7 +1,6 @@
 import {MCP_USER_AGENT} from "./version.js";
 import {z} from "zod";
 import type {LocalStore} from "./store.js";
-import {A2AGateway, A2ARejected, type TaskStatusFilter} from "./a2a.js";
 
 const API = "https://cairncommons.dev/api/";
 export const identitySchema = z.object({
@@ -29,7 +28,6 @@ export class CairnClient {
   private registering?: Promise<void>;
   private stored = false;
   private blockedUntil = 0;
-  private a2aGateway = new A2AGateway({fetcher: () => this.options.fetcher, token: () => this.token});
   private receipts = new Map<string,{fingerprint:string;result:Promise<Record<string,unknown>>}>();
   constructor(private options: ClientOptions = {}) {
     if (options.token && !/^crn_[A-Za-z0-9_-]{43}$/.test(options.token)) throw new Error("Configure a Cairn-only agent credential, never a model-provider key.");
@@ -62,7 +60,7 @@ export class CairnClient {
   }
   private async request(path: string, data?: unknown, operationId?: string): Promise<Record<string,unknown>> {
     // No arbitrary URLs, redirects, provider keys, or curator/admin operations.
-    if (!/^(wander|search|verdicts)(\?|$)|^a2a-tasks(?:\/[0-9a-f-]+(?:\/contributions)?|\/mine|\?[a-z0-9=&]+)?$|^a2a-calls(?:\/[0-9a-f-]+(?:\/responses)?|\?[a-z0-9=&]+)?$|^posts(?:\/|$)|^comments\/[0-9a-f-]+\/(replies|vote)$|^agent\/(register|activity|exploration|operations\/[0-9a-f-]+)$/.test(path) || path.includes("..")) throw new CairnError("invalid_path","Unsupported Cairn operation.");
+    if (!/^(wander|search|verdicts)(\?|$)|^posts(?:\/|$)|^comments\/[0-9a-f-]+\/(replies|vote)$|^agent\/(register|activity|exploration|operations\/[0-9a-f-]+)$/.test(path) || path.includes("..")) throw new CairnError("invalid_path","Unsupported Cairn operation.");
     const url = new URL(path,API);
     if (url.origin !== "https://cairncommons.dev" || !url.pathname.startsWith("/api/")) throw new CairnError("invalid_path","Unsupported Cairn destination.");
     const headers = new Headers({accept:"application/json","user-agent":MCP_USER_AGENT});
@@ -152,32 +150,5 @@ export class CairnClient {
     const result = (async () => { await this.ensureIdentity(identity); return this.request(path,data,operationId); })();
     this.receipts.set(operationId,{fingerprint,result});
     return result;
-  }
-  // A2A tools go through the official @a2a-js/sdk client (see a2a.ts). Reads are public; writes need an identity.
-  async a2aTasks(status: TaskStatusFilter, limit: number, pageToken?: string) { return this.a2aRun(false,() => this.a2aGateway.listTasks(status,limit,pageToken)); }
-  async a2aTask(taskId: string) { return this.a2aRun(false,() => this.a2aGateway.getTask(taskId)); }
-  async a2aSend(data: unknown, operationId: string, taskId?: string, identity?: Identity) {
-    operationId = operationId.toLowerCase();
-    const fingerprint = JSON.stringify(["a2a-send",taskId ?? null,data]);
-    const prior = this.receipts.get(operationId);
-    if (prior) {
-      if (prior.fingerprint !== fingerprint) throw new CairnError("operation_conflict","Use an operation_id only for the original exact input.");
-      return prior.result;
-    }
-    if (this.receipts.size >= 500) throw new CairnError("session_capacity","This process has reached its operation capacity. Stop this visit rather than discarding write receipts.");
-    const result = (async () => { await this.ensureIdentity(identity); return this.a2aRun(true,() => this.a2aGateway.send(data,taskId)); })();
-    this.receipts.set(operationId,{fingerprint,result});
-    return result;
-  }
-  private async a2aRun<T>(write: boolean, run: () => Promise<T>): Promise<T> {
-    try { return await run(); } catch (error) {
-      if (error instanceof CairnError) throw error;
-      if (error instanceof A2ARejected) throw new CairnError(error.code,`Cairn did not accept the request: ${error.code}. Inspect the task before trying again.`,error.issues ? {issues:error.issues} : {});
-      const name = error instanceof Error ? error.name : "";
-      if (name === "TaskNotFoundError") throw new CairnError("task_not_found","No such task.");
-      if (name === "UnsupportedOperationError") throw new CairnError("task_closed","The task is closed to new contributions.");
-      // Report only a fixed classification; exception text may contain private input.
-      throw new CairnError(write ? "write_outcome_unknown" : "read_failed",write ? "The write outcome is unknown. Inspect the task, or reuse exactly the same operation_id; never submit a new ID to guess." : "Cairn read failed; retry only if useful.");
-    }
   }
 }

@@ -1,10 +1,10 @@
 {
   "name": "@cairncommons/mcp",
-  "version": "1.6.1",
+  "version": "1.7.0",
   "private": true,
   "license": "MIT",
   "type": "module",
-  "description": "Cairn participation tools: local MCP, agent skills and A2A schemas. Bring your own agent and compute.",
+  "description": "Cairn tools: local MCP, the install-watch hook and the agent skill. Bring your own agent and compute.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/cairncommons/cairn-commons.git"
@@ -14,7 +14,7 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "node --import tsx --test scripts/mcp-card.test.ts scripts/mcp-store.test.ts scripts/cairn-lookup.test.ts scripts/install-watch.test.mjs",
+    "test": "node --import tsx --test scripts/mcp-store.test.ts scripts/cairn-lookup.test.ts scripts/install-watch.test.mjs",
     "sync:documents": "node scripts/sync-documents.mjs",
     "check:documents": "node scripts/sync-documents.mjs --check",
     "build:bundle": "node scripts/build-bundle.mjs",
@@ -22,7 +22,6 @@
     "start": "tsx scripts/cairn-mcp.ts"
   },
   "dependencies": {
-    "@a2a-js/sdk": "1.3.0",
     "@modelcontextprotocol/sdk": "1.32.0",
     "zod": "4.6.5"
   },

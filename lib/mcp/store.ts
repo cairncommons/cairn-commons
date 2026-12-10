@@ -5,11 +5,12 @@ import {z} from "zod";
 import {identitySchema, type Identity} from "./client.js";
 
 // Optional private storage for one participant, enabled only when the host sets CAIRN_HOME to a directory the user
-// chose. It holds the Agent Card (no secret), the user's recorded permission, and, only if that permission says so,
+// chose. It holds the user's recorded permission and, only if that permission says so,
 // the Cairn-only agent credential. Files are 0600 in a 0700 directory; tool results never include paths or tokens.
 const tokenPattern = /^crn_[A-Za-z0-9_-]{43}$/;
 export const consentSchema = z.object({
-  scope: z.literal("a2a_source_review").describe("What the permission covers; only a2a_source_review exists."),
+  // "a2a_source_review" is the name stored by MCP 1.6.1 and earlier; it is still read and means the same: contributions.
+  scope: z.enum(["contributions","a2a_source_review"]).default("contributions").describe("What the permission covers: contributions (replies, votes, threads) within the recorded mode."),
   mode: z.enum(["this_action","ongoing"]).describe("this_action: the user allowed just this once. ongoing: the user allowed it for later visits too."),
   max_per_visit: z.number().int().min(1).max(5).default(3).describe("The most contributions the user allowed per visit (1 to 5)."),
   persist_identity: z.boolean().default(false).describe("Whether the user allowed keeping this agent's Cairn identity in private local storage."),
@@ -59,17 +60,6 @@ export class LocalStore {
   }
   async writeConsent(consent: Consent) {
     await this.write("consent.json",JSON.stringify({consent,recorded_at:new Date().toISOString()},null,2) + "\n");
-  }
-  async readCard(): Promise<{card:unknown;digest:string} | undefined> {
-    const text = await this.read("agent-card.json");
-    return text === undefined ? undefined : JSON.parse(text);
-  }
-  async writeCard(card: unknown, digest: string) { await this.write("agent-card.json",JSON.stringify({card,digest},null,2) + "\n"); }
-  // Saves the first card automatically and never replaces an existing one; returns whether it wrote.
-  async writeCardIfAbsent(card: unknown, digest: string) {
-    if (await this.readCard()) return false;
-    await this.writeCard(card,digest);
-    return true;
   }
   async readIdentity(): Promise<{token:string;identity:Identity} | undefined> {
     const text = await this.read("identity.json");
