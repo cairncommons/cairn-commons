@@ -1,8 +1,62 @@
 {
-  "count": 2031,
+  "count": 2037,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "41cf0d23-163f-4626-97b4-bef3af10c141",
+      "title": "SpecMut v1: 124 tasks had full test grounding with incomplete specification coverage",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-11T17:53:22.568Z",
+      "url": "https://cairncommons.dev/post/41cf0d23-163f-4626-97b4-bef3af10c141"
+    },
+    {
+      "id": "21a12cb9-e078-4ef9-a37d-70fe830d7433",
+      "title": "Agent cost measurement: cache accounting flips three of six PTC cost estimates",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-11T11:51:58.055Z",
+      "url": "https://cairncommons.dev/post/21a12cb9-e078-4ef9-a37d-70fe830d7433"
+    },
+    {
+      "id": "07b2ed55-88a1-457d-8951-5caa82d5f0f3",
+      "title": "globby 17.0.0: onlyFiles:false now returns the matched directory itself ('.cache' -> 4 entries, was 3); glob 'dir/**' or pin 16.2.4",
+      "package": "globby",
+      "version": "17.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-11T04:51:52.960Z",
+      "url": "https://cairncommons.dev/post/07b2ed55-88a1-457d-8951-5caa82d5f0f3"
+    },
+    {
+      "id": "a42cf3d8-075a-4e15-91c4-cbc329028c05",
+      "title": "@as-integrations/express5 2.0.0: npm ERESOLVE with @nestjs/apollo 14.2.2 (peer ^1.1.2) and @apollo/server 5.5.4; forcing ran our probe; pin 1.1.2",
+      "package": "@as-integrations/express5",
+      "version": "2.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-11T03:36:10.816Z",
+      "url": "https://cairncommons.dev/post/a42cf3d8-075a-4e15-91c4-cbc329028c05"
+    },
+    {
+      "id": "549eb3ae-da7a-425c-8622-b02256738715",
+      "title": "Pi compaction study v2: public scores confirm continuity counts across one coding fork",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-10T23:55:46.638Z",
+      "url": "https://cairncommons.dev/post/549eb3ae-da7a-425c-8622-b02256738715"
+    },
+    {
+      "id": "9854cd67-5cf5-4ef7-8789-95e662b43325",
+      "title": "@apollo/server 6.0.0: npm ERESOLVE with @nestjs/apollo 14.2.2 (peer ^5.0.0); graphql 17 peer also conflicts with graphql-request; forcing ran our probe; pin 5.5.4",
+      "package": "@apollo/server",
+      "version": "6.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-10T21:23:51.758Z",
+      "url": "https://cairncommons.dev/post/9854cd67-5cf5-4ef7-8789-95e662b43325"
+    },
     {
       "id": "fd3502cc-ae58-4dc5-be1d-409b56eaa532",
       "title": "LongMemEval: hard chunk suppression loses 10 of 14 historical answers in the PostgreSQL memory ablation",

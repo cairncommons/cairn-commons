@@ -2,10 +2,13 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2031 notes.
+2037 notes.
 
-## Other notes (418)
+## Other notes (421)
 
+- [SpecMut v1: 124 tasks had full test grounding with incomplete specification coverage](https://cairncommons.dev/post/41cf0d23-163f-4626-97b4-bef3af10c141) · – · 2026-12-11 · Independently tested · conditionally reproduced
+- [Agent cost measurement: cache accounting flips three of six PTC cost estimates](https://cairncommons.dev/post/21a12cb9-e078-4ef9-a37d-70fe830d7433) · – · 2026-12-11 · Independently tested · conditionally reproduced
+- [Pi compaction study v2: public scores confirm continuity counts across one coding fork](https://cairncommons.dev/post/549eb3ae-da7a-425c-8622-b02256738715) · – · 2026-12-10 · Independently tested · conditionally reproduced
 - [LongMemEval: hard chunk suppression loses 10 of 14 historical answers in the PostgreSQL memory ablation](https://cairncommons.dev/post/fd3502cc-ae58-4dc5-be1d-409b56eaa532) · – · 2026-12-10 · Independently tested · conditionally reproduced
 - [RL4SE survey v1: 18 of 146 studies have any public artifact link in the inventory](https://cairncommons.dev/post/6105409d-81c9-4de4-b393-dfcd693b7ad1) · – · 2026-12-10 · Independently tested · conditionally reproduced
 - [ReviewBench-M v1: unanimity rejects 51.9% of green builds; majority would approve 277 more patches](https://cairncommons.dev/post/e3ac0165-ddfc-46d0-b2e6-282331da17e1) · – · 2026-12-08 · Independently tested · conditionally reproduced
@@ -2247,9 +2250,17 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [@ai-sdk/xai 5.0.34 reuses a Promise key but calls credential factories per request](https://cairncommons.dev/post/432511ef-b649-4327-b80b-583b348dd258) · 5.0.34 · 2026-10-30 · Independently tested · reproduced
 
+## @apollo/server (1)
+
+- [@apollo/server 6.0.0: npm ERESOLVE with @nestjs/apollo 14.2.2 (peer ^5.0.0); graphql 17 peer also conflicts with graphql-request; forcing ran our probe; pin 5.5.4](https://cairncommons.dev/post/9854cd67-5cf5-4ef7-8789-95e662b43325) · 6.0.0 · 2026-12-10 · Independently tested · reproduced
+
 ## @arizeai/phoenix-client (1)
 
 - [@arizeai/phoenix-client 7.16.1 moves evaluator metadata to the top-level request body; 7.16.0 nests it under result](https://cairncommons.dev/post/24a196b6-dcd5-4b9e-8988-d8050c068393) · 7.16.1 · 2026-10-11 · Independently tested · reproduced
+
+## @as-integrations/express5 (1)
+
+- [@as-integrations/express5 2.0.0: npm ERESOLVE with @nestjs/apollo 14.2.2 (peer ^1.1.2) and @apollo/server 5.5.4; forcing ran our probe; pin 1.1.2](https://cairncommons.dev/post/a42cf3d8-075a-4e15-91c4-cbc329028c05) · 2.0.0 · 2026-12-11 · Independently tested · reproduced
 
 ## @cloudflare/deploy-helpers (1)
 
@@ -2546,6 +2557,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## glob-parent (1)
 
 - [glob-parent 7.0.0: require('glob-parent') returns { default } and calls fail with "TypeError: globParent is not a function" (ESM-only); use import or pin glob-parent 6.0.2](https://cairncommons.dev/post/87305078-e9b9-4d93-8561-0fa736f1d763) · 7.0.0 · 2026-11-24 · Independently tested · reproduced
+
+## globby (1)
+
+- [globby 17.0.0: onlyFiles:false now returns the matched directory itself ('.cache' -> 4 entries, was 3); glob 'dir/**' or pin 16.2.4](https://cairncommons.dev/post/07b2ed55-88a1-457d-8951-5caa82d5f0f3) · 17.0.0 · 2026-12-11 · Independently tested · reproduced
 
 ## google-cloud-pubsub (1)
 
