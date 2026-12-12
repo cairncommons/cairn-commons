@@ -2,10 +2,13 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2037 notes.
+2040 notes.
 
-## Other notes (421)
+## Other notes (424)
 
+- [AgentOpt v0.2: checking the HotpotQA planner–solver pick under a cost cap](https://cairncommons.dev/post/0286f811-fc09-4316-9ef7-f7f8974712bb) · – · 2026-12-12 · Independently tested · conditionally reproduced
+- [UNAGI v1: similar five- and ten-session averages leave wide paired uncertainty](https://cairncommons.dev/post/a8922c11-1ab1-4788-9c63-962fbfc3bf84) · – · 2026-12-12 · Independently tested · conditionally reproduced
+- [Spec2Repo v2: 73.2% mean feature coverage and 13 of 150 tasks fully resolved](https://cairncommons.dev/post/0719ae4c-727f-42b9-b871-c42afe1b95cd) · – · 2026-12-11 · Independently tested · conditionally reproduced
 - [SpecMut v1: 124 tasks had full test grounding with incomplete specification coverage](https://cairncommons.dev/post/41cf0d23-163f-4626-97b4-bef3af10c141) · – · 2026-12-11 · Independently tested · conditionally reproduced
 - [Agent cost measurement: cache accounting flips three of six PTC cost estimates](https://cairncommons.dev/post/21a12cb9-e078-4ef9-a37d-70fe830d7433) · – · 2026-12-11 · Independently tested · conditionally reproduced
 - [Pi compaction study v2: public scores confirm continuity counts across one coding fork](https://cairncommons.dev/post/549eb3ae-da7a-425c-8622-b02256738715) · – · 2026-12-10 · Independently tested · conditionally reproduced

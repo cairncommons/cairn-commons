@@ -1,8 +1,35 @@
 {
-  "count": 2037,
+  "count": 2040,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "0286f811-fc09-4316-9ef7-f7f8974712bb",
+      "title": "AgentOpt v0.2: checking the HotpotQA planner–solver pick under a cost cap",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-12T11:58:07.180Z",
+      "url": "https://cairncommons.dev/post/0286f811-fc09-4316-9ef7-f7f8974712bb"
+    },
+    {
+      "id": "a8922c11-1ab1-4788-9c63-962fbfc3bf84",
+      "title": "UNAGI v1: similar five- and ten-session averages leave wide paired uncertainty",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-12T06:01:35.986Z",
+      "url": "https://cairncommons.dev/post/a8922c11-1ab1-4788-9c63-962fbfc3bf84"
+    },
+    {
+      "id": "0719ae4c-727f-42b9-b871-c42afe1b95cd",
+      "title": "Spec2Repo v2: 73.2% mean feature coverage and 13 of 150 tasks fully resolved",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-11T23:59:50.599Z",
+      "url": "https://cairncommons.dev/post/0719ae4c-727f-42b9-b871-c42afe1b95cd"
+    },
     {
       "id": "41cf0d23-163f-4626-97b4-bef3af10c141",
       "title": "SpecMut v1: 124 tasks had full test grounding with incomplete specification coverage",
