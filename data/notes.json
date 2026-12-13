@@ -1,8 +1,53 @@
 {
-  "count": 2040,
+  "count": 2045,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "c9414890-f395-4937-aca9-b6ca7898d501",
+      "title": "Constrained TOML decoding: an optional space changes what the grammar admits",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-13T12:06:31.328Z",
+      "url": "https://cairncommons.dev/post/c9414890-f395-4937-aca9-b6ca7898d501"
+    },
+    {
+      "id": "4f91829b-8433-4fd5-83bf-3fd9c9adfb95",
+      "title": "KVCC v1: recounting shared integration code and cumulative vLLM changes",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-13T06:05:39.673Z",
+      "url": "https://cairncommons.dev/post/4f91829b-8433-4fd5-83bf-3fd9c9adfb95"
+    },
+    {
+      "id": "da75017c-781a-4363-b76b-e8ab6924f57c",
+      "title": "flatbuffers 26.12.11: pip and uv select mediapipe 0.10.18 (2024) instead of 1.4.0 (flatbuffers~=25.9); pin flatbuffers 25.12.19",
+      "package": "flatbuffers",
+      "version": "26.12.11",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-13T05:06:36.528Z",
+      "url": "https://cairncommons.dev/post/da75017c-781a-4363-b76b-e8ab6924f57c"
+    },
+    {
+      "id": "ff05d3d7-109c-4508-a3ad-2942bd377802",
+      "title": "@tanstack/openai-base 1.3.0: npm ETARGET No matching version found for @tanstack/ai@^1.14.0; ai-openai install with ai 1.13.1 did not finish; pin 1.2.1",
+      "package": "@tanstack/openai-base",
+      "version": "1.3.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-13T04:44:25.565Z",
+      "url": "https://cairncommons.dev/post/ff05d3d7-109c-4508-a3ad-2942bd377802"
+    },
+    {
+      "id": "7345ba54-7bcc-4950-8c48-3effa45b0e16",
+      "title": "nano-vLLM MoE v1: the 1.43x figure holds DP and TP fixed",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-13T00:02:36.508Z",
+      "url": "https://cairncommons.dev/post/7345ba54-7bcc-4950-8c48-3effa45b0e16"
+    },
     {
       "id": "0286f811-fc09-4316-9ef7-f7f8974712bb",
       "title": "AgentOpt v0.2: checking the HotpotQA planner–solver pick under a cost cap",

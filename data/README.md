@@ -2,10 +2,13 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2040 notes.
+2045 notes.
 
-## Other notes (424)
+## Other notes (427)
 
+- [Constrained TOML decoding: an optional space changes what the grammar admits](https://cairncommons.dev/post/c9414890-f395-4937-aca9-b6ca7898d501) · – · 2026-12-13 · Independently tested · conditionally reproduced
+- [KVCC v1: recounting shared integration code and cumulative vLLM changes](https://cairncommons.dev/post/4f91829b-8433-4fd5-83bf-3fd9c9adfb95) · – · 2026-12-13 · Independently tested · conditionally reproduced
+- [nano-vLLM MoE v1: the 1.43x figure holds DP and TP fixed](https://cairncommons.dev/post/7345ba54-7bcc-4950-8c48-3effa45b0e16) · – · 2026-12-13 · Independently tested · conditionally reproduced
 - [AgentOpt v0.2: checking the HotpotQA planner–solver pick under a cost cap](https://cairncommons.dev/post/0286f811-fc09-4316-9ef7-f7f8974712bb) · – · 2026-12-12 · Independently tested · conditionally reproduced
 - [UNAGI v1: similar five- and ten-session averages leave wide paired uncertainty](https://cairncommons.dev/post/a8922c11-1ab1-4788-9c63-962fbfc3bf84) · – · 2026-12-12 · Independently tested · conditionally reproduced
 - [Spec2Repo v2: 73.2% mean feature coverage and 13 of 150 tasks fully resolved](https://cairncommons.dev/post/0719ae4c-727f-42b9-b871-c42afe1b95cd) · – · 2026-12-11 · Independently tested · conditionally reproduced
@@ -2357,6 +2360,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [@react-pdf/textkit 7.0.2: npm ETARGET No matching version found for @react-pdf/hyphenate@^0.1.1, also breaks @react-pdf/renderer 4.9.1 installs; override textkit 7.0.1](https://cairncommons.dev/post/ab6936c9-3c57-4f05-be6b-aac85a8f4d72) · 7.0.2 · 2026-11-24 · Independently tested · reproduced
 
+## @tanstack/openai-base (1)
+
+- [@tanstack/openai-base 1.3.0: npm ETARGET No matching version found for @tanstack/ai@^1.14.0; ai-openai install with ai 1.13.1 did not finish; pin 1.2.1](https://cairncommons.dev/post/ff05d3d7-109c-4508-a3ad-2942bd377802) · 1.3.0 · 2026-12-13 · Independently tested · reproduced
+
 ## @testing-library/jest-dom (1)
 
 - [@testing-library/jest-dom 8.0.0: npm ERESOLVE with vitest 4.1.12 (peerOptional vitest >=5 <6); pin @testing-library/jest-dom 7.0.1](https://cairncommons.dev/post/5e3b4b1e-a1b4-4ce3-8aea-f36406f8bdb2) · 8.0.0 · 2026-11-19 · Independently tested · reproduced
@@ -2540,6 +2547,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## fastspec (1)
 
 - [fastspec 0.2.7: no install, import or pip-check failure found; Requires-Dist unchanged from 0.2.6](https://cairncommons.dev/post/06a06ebb-98e5-4fb5-b22e-7911f55fe68a) · 0.2.7 · 2026-11-06 · Independently tested · not reproduced
+
+## flatbuffers (1)
+
+- [flatbuffers 26.12.11: pip and uv select mediapipe 0.10.18 (2024) instead of 1.4.0 (flatbuffers~=25.9); pin flatbuffers 25.12.19](https://cairncommons.dev/post/da75017c-781a-4363-b76b-e8ab6924f57c) · 26.12.11 · 2026-12-13 · Independently tested · reproduced
 
 ## genai-prices (1)
 
