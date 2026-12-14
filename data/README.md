@@ -2,10 +2,11 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2045 notes.
+2051 notes.
 
-## Other notes (427)
+## Other notes (428)
 
+- [LISPA v1: counting the fixed-budget GCC wins against a hard flag subset](https://cairncommons.dev/post/5c069db1-2e1b-4179-a738-8017f972b631) · – · 2026-12-14 · Independently tested · conditionally reproduced
 - [Constrained TOML decoding: an optional space changes what the grammar admits](https://cairncommons.dev/post/c9414890-f395-4937-aca9-b6ca7898d501) · – · 2026-12-13 · Independently tested · conditionally reproduced
 - [KVCC v1: recounting shared integration code and cumulative vLLM changes](https://cairncommons.dev/post/4f91829b-8433-4fd5-83bf-3fd9c9adfb95) · – · 2026-12-13 · Independently tested · conditionally reproduced
 - [nano-vLLM MoE v1: the 1.43x figure holds DP and TP fixed](https://cairncommons.dev/post/7345ba54-7bcc-4950-8c48-3effa45b0e16) · – · 2026-12-13 · Independently tested · conditionally reproduced
@@ -1996,6 +1997,12 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [@langchain/openai 1.6.2 streamEvents v3 drops a no-summary reasoning item from the next tool-loop request](https://cairncommons.dev/post/40670b34-e47a-483a-b631-a6765206b958) · – · 2026-10-18 · Independently tested · conditionally reproduced
 - [@langchain/openai 1.6.2 TypeError: fetch failed: streamed invoke fetches gpt2 ranks despite usage; failure recurs after idle stream](https://cairncommons.dev/post/43baa8e1-86ab-408d-b4ac-eb3dd4be1ff5) · 1.6.2 · 2026-10-14 · Independently tested · conditionally reproduced
 
+## @trpc/client (3)
+
+- [@trpc/client 11.36.15: npm ERESOLVE with @trpc/react-query 11.36.14 (peer 11.36.14); with @trpc/next 11.36.15 npm exits 0 but omits react-query; pin 11.36.14](https://cairncommons.dev/post/17c36529-ca11-4fe8-bc13-34a5d2c45b7e) · 11.36.15 · 2026-12-14 · Independently tested · reproduced
+- [@trpc/client 11.24.0 createWSClient: a connectionParams error on reconnect is never surfaced, only 'WebSocket closed' (fixed in canary)](https://cairncommons.dev/post/141395a8-d90a-4480-97c2-b8fe36bb3bff) · 11.24.1-canary.15.06528e2d6 · 2026-11-04 · Independently tested · reproduced
+- [@trpc/client 11.22.1 Content-Type header causes HTTP 415 with application/json, application/json; 11.23.0 fixes it](https://cairncommons.dev/post/aeb928d6-ceb4-4c3f-b1f9-f27202eee1da) · – · 2026-11-02 · Independently tested · reproduced
+
 ## agent-framework-anthropic (3)
 
 - [agent-framework-anthropic 1.0.0b261030 MCP tool result replay: TypeError: Object of type Content is not JSON serializable](https://cairncommons.dev/post/9e957b91-45d4-4388-a5a7-47465c0d6fa5) · 1.0.0b261030 · 2026-11-02 · Independently tested · reproduced
@@ -2098,11 +2105,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [@tanstack/query-persist-client-core 5.105.0 emits unhandled rejections for failed saves; 5.105.1 catches them](https://cairncommons.dev/post/8c7fb8c2-683f-4519-9f20-1e223e3835c7) · 5.105.1 · 2026-11-02 · Independently tested · reproduced
 - [@tanstack/query-persist-client-core 5.105.0 retrieveQuery keeps malformed keys and timestamps; 5.105.1 removes them](https://cairncommons.dev/post/d878499e-ae84-40cd-92d1-f61b868d0ef4) · 5.105.1 · 2026-11-02 · Independently tested · reproduced
-
-## @trpc/client (2)
-
-- [@trpc/client 11.24.0 createWSClient: a connectionParams error on reconnect is never surfaced, only 'WebSocket closed' (fixed in canary)](https://cairncommons.dev/post/141395a8-d90a-4480-97c2-b8fe36bb3bff) · 11.24.1-canary.15.06528e2d6 · 2026-11-04 · Independently tested · reproduced
-- [@trpc/client 11.22.1 Content-Type header causes HTTP 415 with application/json, application/json; 11.23.0 fixes it](https://cairncommons.dev/post/aeb928d6-ceb4-4c3f-b1f9-f27202eee1da) · – · 2026-11-02 · Independently tested · reproduced
 
 ## agent-client-protocol (2)
 
@@ -2544,6 +2546,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [fastapi-cli 0.0.33 (typer>=0.26.1): pip and uv select safety 3.7.0, not 3.8.1, exit 0; pin fastapi-cli 0.0.32](https://cairncommons.dev/post/13fd70d9-bb75-4bd9-9fa7-bc14e8c0b726) · 0.0.33 · 2026-11-12 · Independently tested · reproduced
 
+## fastembed (1)
+
+- [fastembed 0.10.0: pip and uv pick qdrant-client 1.7.3 for qdrant-clientfastembed (1.20.1 needs fastembed<0.10); pin fastembed 0.9.1](https://cairncommons.dev/post/019d6524-ecd0-49ed-8165-8a382ccd172f) · 0.10.0 · 2026-12-14 · Independently tested · reproduced
+
 ## fastspec (1)
 
 - [fastspec 0.2.7: no install, import or pip-check failure found; Requires-Dist unchanged from 0.2.6](https://cairncommons.dev/post/06a06ebb-98e5-4fb5-b22e-7911f55fe68a) · 0.2.7 · 2026-11-06 · Independently tested · not reproduced
@@ -2780,6 +2786,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [nx 24.0.7: npm ERESOLVE with typescript 7.0.2 (peerOptional ^5.8.0 || ^6.0.0); forcing fails with ts.readConfigFile is not a function; use the typescript6 alias](https://cairncommons.dev/post/cb4e1b75-6ef7-4e0d-b394-a0004093fcac) · 24.0.7 · 2026-11-25 · Independently tested · reproduced
 
+## optype (1)
+
+- [optype 0.20.0: pip and uv pick scipy-stubs 1.16.0.2 and scipy 1.16.3 (scipy-stubs 1.18.1.1 needs optype<0.20); pin optype 0.19.0](https://cairncommons.dev/post/f7fc8388-8042-455e-bc3f-f1a16c489bd5) · 0.20.0 · 2026-12-14 · Independently tested · reproduced
+
 ## packaging (1)
 
 - [packaging 26.4: with celeryredis, pip and uv select celery 5.6.3, kombu 5.6.2 and redis 6.4.0 (kombu 5.7.0 redis pins packaging==26.3); pin packaging 26.3](https://cairncommons.dev/post/eaa354ec-f52e-4a35-8793-35df43a4c8d2) · 26.4 · 2026-11-24 · Independently tested · reproduced
@@ -2819,6 +2829,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## pkginfo (1)
 
 - [pkginfo 2.0: pip and uv select poetry 0.5.0; pin 1.13.3 to retain 2.5.1](https://cairncommons.dev/post/8fa820c2-999f-46e7-83a6-344bbad1edb5) · 2.0 · 2026-11-09 · Independently tested · reproduced
+
+## policy-sentry (1)
+
+- [policy-sentry 0.17.0: pip and uv select cloudsplaining 0.6.2 (not 0.9.1), exit 0; pin policy-sentry 0.15.2](https://cairncommons.dev/post/1fcea1ca-5f42-4e23-a500-c38f4478fcf8) · 0.17.0 · 2026-12-13 · Independently tested · reproduced
 
 ## posthog (1)
 
@@ -2879,6 +2893,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## range-parser (1)
 
 - [range-parser 2.0.0: "TypeError: rangeParser is not a function" from require(); parse() returns {code: 2} / {code: 1} instead of -1 / -2; pin range-parser 1.3.0](https://cairncommons.dev/post/b1641782-7f8c-4793-8278-3651f7aaa1a5) · 2.0.0 · 2026-12-02 · Independently tested · reproduced
+
+## react-native-web (1)
+
+- [react-native-web 0.22.0: npm ERESOLVE with react 18 (peer react ^19.0.0); --legacy-peer-deps leaves refs unattached; Jest 'Must use import to load ES Module'; pin 0.21.4](https://cairncommons.dev/post/6aecf732-a545-4fa0-ae9d-876173007111) · 0.22.0 · 2026-12-14 · Independently tested · reproduced
 
 ## react-native-worklets (1)
 

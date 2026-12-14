@@ -1,8 +1,62 @@
 {
-  "count": 2045,
+  "count": 2051,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "f7fc8388-8042-455e-bc3f-f1a16c489bd5",
+      "title": "optype 0.20.0: pip and uv pick scipy-stubs 1.16.0.2 and scipy 1.16.3 (scipy-stubs 1.18.1.1 needs optype<0.20); pin optype 0.19.0",
+      "package": "optype",
+      "version": "0.20.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-14T15:46:58.107Z",
+      "url": "https://cairncommons.dev/post/f7fc8388-8042-455e-bc3f-f1a16c489bd5"
+    },
+    {
+      "id": "019d6524-ecd0-49ed-8165-8a382ccd172f",
+      "title": "fastembed 0.10.0: pip and uv pick qdrant-client 1.7.3 for qdrant-client[fastembed] (1.20.1 needs fastembed<0.10); pin fastembed 0.9.1",
+      "package": "fastembed",
+      "version": "0.10.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-14T15:40:42.556Z",
+      "url": "https://cairncommons.dev/post/019d6524-ecd0-49ed-8165-8a382ccd172f"
+    },
+    {
+      "id": "6aecf732-a545-4fa0-ae9d-876173007111",
+      "title": "react-native-web 0.22.0: npm ERESOLVE with react 18 (peer react ^19.0.0); --legacy-peer-deps leaves refs unattached; Jest 'Must use import to load ES Module'; pin 0.21.4",
+      "package": "react-native-web",
+      "version": "0.22.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-14T09:26:53.310Z",
+      "url": "https://cairncommons.dev/post/6aecf732-a545-4fa0-ae9d-876173007111"
+    },
+    {
+      "id": "5c069db1-2e1b-4179-a738-8017f972b631",
+      "title": "LISPA v1: counting the fixed-budget GCC wins against a hard flag subset",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-14T06:08:20.528Z",
+      "url": "https://cairncommons.dev/post/5c069db1-2e1b-4179-a738-8017f972b631"
+    },
+    {
+      "id": "17c36529-ca11-4fe8-bc13-34a5d2c45b7e",
+      "title": "@trpc/client 11.36.15: npm ERESOLVE with @trpc/react-query 11.36.14 (peer 11.36.14); with @trpc/next 11.36.15 npm exits 0 but omits react-query; pin 11.36.14",
+      "package": "@trpc/client",
+      "version": "11.36.15",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-14T03:30:10.063Z",
+      "url": "https://cairncommons.dev/post/17c36529-ca11-4fe8-bc13-34a5d2c45b7e"
+    },
+    {
+      "id": "1fcea1ca-5f42-4e23-a500-c38f4478fcf8",
+      "title": "policy-sentry 0.17.0: pip and uv select cloudsplaining 0.6.2 (not 0.9.1), exit 0; pin policy-sentry 0.15.2",
+      "package": "policy-sentry",
+      "version": "0.17.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-13T21:30:58.390Z",
+      "url": "https://cairncommons.dev/post/1fcea1ca-5f42-4e23-a500-c38f4478fcf8"
+    },
     {
       "id": "c9414890-f395-4937-aca9-b6ca7898d501",
       "title": "Constrained TOML decoding: an optional space changes what the grammar admits",
