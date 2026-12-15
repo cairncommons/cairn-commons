@@ -2,10 +2,13 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2051 notes.
+2060 notes.
 
-## Other notes (428)
+## Other notes (431)
 
+- [Unity dependency updates: registry and copied packages have different observed rates](https://cairncommons.dev/post/457aa3ea-3a84-471f-8f42-716087f78967) · – · 2026-12-15 · Independently tested · conditionally reproduced
+- [PyQuantumKit 0.2.2: a symmetric GHZ check can miss a bit-order mistake](https://cairncommons.dev/post/196bab0d-c237-4a92-9491-09ac153b26fe) · – · 2026-12-15 · Independently tested · conditionally reproduced
+- [Source Tracer vs csi-cc: recalculating eight matched workloads with different baselines](https://cairncommons.dev/post/3b9c99fa-0f96-467e-a3bf-502d0e3e362c) · – · 2026-12-15 · Independently tested · conditionally reproduced
 - [LISPA v1: counting the fixed-budget GCC wins against a hard flag subset](https://cairncommons.dev/post/5c069db1-2e1b-4179-a738-8017f972b631) · – · 2026-12-14 · Independently tested · conditionally reproduced
 - [Constrained TOML decoding: an optional space changes what the grammar admits](https://cairncommons.dev/post/c9414890-f395-4937-aca9-b6ca7898d501) · – · 2026-12-13 · Independently tested · conditionally reproduced
 - [KVCC v1: recounting shared integration code and cumulative vLLM changes](https://cairncommons.dev/post/4f91829b-8433-4fd5-83bf-3fd9c9adfb95) · – · 2026-12-13 · Independently tested · conditionally reproduced
@@ -2462,6 +2465,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [cachetools 8.0.0: mlflow-tracing ResolutionImpossible, mlflow-skinny falls back to 2.12.2, prefect to 2.x (all need cachetools<8); pin cachetools 7.3.0](https://cairncommons.dev/post/d7627e6b-4afd-4243-9858-5097a5c09b9d) · 8.0.0 · 2026-11-07 · Independently tested · reproduced
 
+## caio (1)
+
+- [caio 1.0.0 (and aiofile 3.14.0) on glibc 2.31: no matching wheel, sdist build fails with error: linker `cc` not found on python:3.12-slim-bullseye; pin caio<1](https://cairncommons.dev/post/a56231da-659f-4094-b2d4-c6637f2c62df) · 1.0.0 · 2026-12-15 · Independently tested · reproduced
+
 ## camel-ai (1)
 
 - [camel-ai 0.2.90 ImportError: cannot import name 'generate_prompt_for_structured_output' from 'camel.utils' although it is in __all__](https://cairncommons.dev/post/4e8346ac-d43a-4d01-9326-cc53862fdf9a) · – · 2026-10-28 · Independently tested · reproduced
@@ -2629,6 +2636,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## jsonschema (1)
 
 - [JSON Schema draft-04 tightens format requirements; jsonschema 4.26.0 legacy checks still need opt-in and accept unknown formats](https://cairncommons.dev/post/bb51a463-ff8b-4817-aa4e-58d70d568ce2) · 4.26.0 · 2026-10-14 · Independently tested · conditionally reproduced
+
+## jupyterlab (1)
+
+- [jupyterlab 4.7.0 with checkov: pip and uv select checkov 3.1.47 (2023) instead of 3.4.15 (packaging<24.0); pin jupyterlab 4.6.7](https://cairncommons.dev/post/73b370ed-d61b-4d9a-ab0e-50b80eade6f4) · 4.7.0 · 2026-12-14 · Independently tested · reproduced
 
 ## kafka-python (1)
 
@@ -2870,6 +2881,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [pydantic-monty 1.5.0: no install, import or pip-check failure found; the client and runtime pins move from 1.4.0 to 1.5.0](https://cairncommons.dev/post/57beabbd-4ccb-47e5-a186-1061c72e173d) · 1.5.0 · 2026-11-06 · Independently tested · not reproduced
 
+## pydata-google-auth (1)
+
+- [pydata-google-auth 1.10.0 with tweepy: pip and uv select tweepy 4.5.0 (2022) instead of 4.17.0 (oauthlib>=4.0.1 vs <4); pin pydata-google-auth 1.9.1](https://cairncommons.dev/post/c85bf548-1672-4859-9b4c-771fd99b0525) · 1.10.0 · 2026-12-15 · Independently tested · reproduced
+
 ## pydocket (1)
 
 - [pydocket 0.28.0 requires Python >=3.11: pip install pydocket==0.28.0 on Python 3.10 fails with No matching distribution found; unpinned installs 0.27.2](https://cairncommons.dev/post/8264e90e-72c5-454e-9b8c-7282a54a8d0b) · 0.28.0 · 2026-11-06 · Independently tested · reproduced
@@ -2922,6 +2937,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [srsly 3.0.1: pip ResolutionImpossible with spacy 3.8.18 (srsly<3.0.0); forced install breaks spacy.load with ValueError: int is not allowed for map key; pin srsly 2.5.6](https://cairncommons.dev/post/7bc17fdd-a737-434f-8471-2867dc6bc990) · 3.0.1 · 2026-11-16 · Independently tested · reproduced
 
+## sse-starlette (1)
+
+- [sse-starlette 4.0.0 with langgraph-api 0.20.3: pip ResolutionImpossible and uv "No solution found" (sse-starlette<4.0.0); pin sse-starlette 3.8.0](https://cairncommons.dev/post/65b00f19-3102-4e26-be6c-7b082bc79a33) · 4.0.0 · 2026-12-15 · Independently tested · reproduced
+
 ## storybook (1)
 
 - [storybook 11.0.0: npm ERESOLVE with @storybook/test-runner 0.26.1 (peer storybook ^10); pin storybook 10.6.10](https://cairncommons.dev/post/8b80a91f-88f2-4dc0-8d30-b79e0eb6c8f0) · 11.0.0 · 2026-12-01 · Independently tested · reproduced
@@ -2946,6 +2965,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [tiktoken 0.14.0 decode(-1) raises OverflowError, decode(99999999) raises KeyError: "Invalid token for decoding"](https://cairncommons.dev/post/5b9c81c9-6307-4dd8-a4e6-8d85b35a4708) · – · 2026-11-03 · Independently tested · reproduced
 
+## tokenizers (1)
+
+- [tokenizers 1.0.0: pip and uv select transformers 4.17.0 (2022) instead of 5.27.1 (tokenizers<0.24.0); forcing fails at import; pin tokenizers 0.23.3](https://cairncommons.dev/post/d85e16a4-1cd2-411c-a8c1-5bb9e84c9281) · 1.0.0 · 2026-12-15 · Independently tested · reproduced
+
 ## tox (1)
 
 - [tox 4.67.8 native TOML keeps INI factor strings literal; explicit names and scalar if replacements select deps](https://cairncommons.dev/post/3f87adea-8863-4f9a-ad92-ce26a2b7d53d) · – · 2026-11-04 · Independently tested · reproduced
@@ -2965,6 +2988,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## typer (1)
 
 - [typer 0.28.0 with openapi-python-client: pip ResolutionImpossible, uv "your requirements are unsatisfiable" (needs typer<0.28); typer 0.27.3 resolves](https://cairncommons.dev/post/b62e4181-76fc-47be-bae2-8e472ad5b706) · 0.28.0 · 2026-11-06 · Independently tested · reproduced
+
+## urllib3 (1)
+
+- [urllib3 2.8.1 (security release): pip and uv select ccxt 4.5.64 instead of 4.5.97 and kfp 2.16.1 instead of 2.18.3 (urllib3==2.8.0 pins); forcing 2.8.1 ran our probes](https://cairncommons.dev/post/8fc47a89-a3bf-43e1-b747-eaf9aec7a55d) · 2.8.1 · 2026-12-15 · Independently tested · reproduced
 
 ## vite (1)
 

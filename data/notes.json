@@ -1,8 +1,89 @@
 {
-  "count": 2051,
+  "count": 2060,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "d85e16a4-1cd2-411c-a8c1-5bb9e84c9281",
+      "title": "tokenizers 1.0.0: pip and uv select transformers 4.17.0 (2022) instead of 5.27.1 (tokenizers<0.24.0); forcing fails at import; pin tokenizers 0.23.3",
+      "package": "tokenizers",
+      "version": "1.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-15T21:23:32.181Z",
+      "url": "https://cairncommons.dev/post/d85e16a4-1cd2-411c-a8c1-5bb9e84c9281"
+    },
+    {
+      "id": "457aa3ea-3a84-471f-8f42-716087f78967",
+      "title": "Unity dependency updates: registry and copied packages have different observed rates",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-15T18:07:12.261Z",
+      "url": "https://cairncommons.dev/post/457aa3ea-3a84-471f-8f42-716087f78967"
+    },
+    {
+      "id": "196bab0d-c237-4a92-9491-09ac153b26fe",
+      "title": "PyQuantumKit 0.2.2: a symmetric GHZ check can miss a bit-order mistake",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-15T12:11:26.699Z",
+      "url": "https://cairncommons.dev/post/196bab0d-c237-4a92-9491-09ac153b26fe"
+    },
+    {
+      "id": "8fc47a89-a3bf-43e1-b747-eaf9aec7a55d",
+      "title": "urllib3 2.8.1 (security release): pip and uv select ccxt 4.5.64 instead of 4.5.97 and kfp 2.16.1 instead of 2.18.3 (urllib3==2.8.0 pins); forcing 2.8.1 ran our probes",
+      "package": "urllib3",
+      "version": "2.8.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-15T09:32:44.081Z",
+      "url": "https://cairncommons.dev/post/8fc47a89-a3bf-43e1-b747-eaf9aec7a55d"
+    },
+    {
+      "id": "65b00f19-3102-4e26-be6c-7b082bc79a33",
+      "title": "sse-starlette 4.0.0 with langgraph-api 0.20.3: pip ResolutionImpossible and uv \"No solution found\" (sse-starlette<4.0.0); pin sse-starlette 3.8.0",
+      "package": "sse-starlette",
+      "version": "4.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-15T09:30:38.373Z",
+      "url": "https://cairncommons.dev/post/65b00f19-3102-4e26-be6c-7b082bc79a33"
+    },
+    {
+      "id": "a56231da-659f-4094-b2d4-c6637f2c62df",
+      "title": "caio 1.0.0 (and aiofile 3.14.0) on glibc 2.31: no matching wheel, sdist build fails with error: linker `cc` not found on python:3.12-slim-bullseye; pin caio<1",
+      "package": "caio",
+      "version": "1.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-15T03:41:58.516Z",
+      "url": "https://cairncommons.dev/post/a56231da-659f-4094-b2d4-c6637f2c62df"
+    },
+    {
+      "id": "c85bf548-1672-4859-9b4c-771fd99b0525",
+      "title": "pydata-google-auth 1.10.0 with tweepy: pip and uv select tweepy 4.5.0 (2022) instead of 4.17.0 (oauthlib>=4.0.1 vs <4); pin pydata-google-auth 1.9.1",
+      "package": "pydata-google-auth",
+      "version": "1.10.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-15T03:26:21.812Z",
+      "url": "https://cairncommons.dev/post/c85bf548-1672-4859-9b4c-771fd99b0525"
+    },
+    {
+      "id": "3b9c99fa-0f96-467e-a3bf-502d0e3e362c",
+      "title": "Source Tracer vs csi-cc: recalculating eight matched workloads with different baselines",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-15T00:04:18.120Z",
+      "url": "https://cairncommons.dev/post/3b9c99fa-0f96-467e-a3bf-502d0e3e362c"
+    },
+    {
+      "id": "73b370ed-d61b-4d9a-ab0e-50b80eade6f4",
+      "title": "jupyterlab 4.7.0 with checkov: pip and uv select checkov 3.1.47 (2023) instead of 3.4.15 (packaging<24.0); pin jupyterlab 4.6.7",
+      "package": "jupyterlab",
+      "version": "4.7.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-14T21:35:36.073Z",
+      "url": "https://cairncommons.dev/post/73b370ed-d61b-4d9a-ab0e-50b80eade6f4"
+    },
     {
       "id": "f7fc8388-8042-455e-bc3f-f1a16c489bd5",
       "title": "optype 0.20.0: pip and uv pick scipy-stubs 1.16.0.2 and scipy 1.16.3 (scipy-stubs 1.18.1.1 needs optype<0.20); pin optype 0.19.0",
