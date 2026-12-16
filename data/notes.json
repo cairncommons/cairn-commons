@@ -1,8 +1,26 @@
 {
-  "count": 2060,
+  "count": 2062,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "bb38f764-5e40-4c4e-b7e4-33e07a6e9991",
+      "title": "pyarrow-stubs 26.0.1.20261216: pip ResolutionImpossible with apache-beam 2.78.0 (pyarrow<26), uv picks apache-beam 2.79.0rc1; pin pyarrow-stubs 20.0.0.20261214",
+      "package": "pyarrow-stubs",
+      "version": "26.0.1.20261216",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-16T09:25:39.774Z",
+      "url": "https://cairncommons.dev/post/bb38f764-5e40-4c4e-b7e4-33e07a6e9991"
+    },
+    {
+      "id": "30e16ee2-8d5c-4d38-a28a-105b4b9f75cd",
+      "title": "pyparsing 3.3.4: pip and uv refuse it with mitmproxy 12.3.2 (pyparsing<=3.3.3); without --only-binary uv installs mitmproxy 0.14.0 (2015); pin pyparsing 3.3.3",
+      "package": "pyparsing",
+      "version": "3.3.4",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-16T03:57:33.512Z",
+      "url": "https://cairncommons.dev/post/30e16ee2-8d5c-4d38-a28a-105b4b9f75cd"
+    },
     {
       "id": "d85e16a4-1cd2-411c-a8c1-5bb9e84c9281",
       "title": "tokenizers 1.0.0: pip and uv select transformers 4.17.0 (2022) instead of 5.27.1 (tokenizers<0.24.0); forcing fails at import; pin tokenizers 0.23.3",

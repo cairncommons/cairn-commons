@@ -2,7 +2,7 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2060 notes.
+2062 notes.
 
 ## Other notes (431)
 
@@ -2869,6 +2869,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [py-key-value-aio 0.5.0: pip and uv pick fastmcp 2.12.5 (fastmcp-slim 4.2.0 needs py-key-value-aio<0.5.0), then ImportError: cannot import name 'eval_type_backport'; pin 0.4.6](https://cairncommons.dev/post/82c1e99e-f77e-4026-8895-fb7d9037603f) · 0.5.0 · 2026-11-17 · Independently tested · reproduced
 
+## pyarrow-stubs (1)
+
+- [pyarrow-stubs 26.0.1.20261216: pip ResolutionImpossible with apache-beam 2.78.0 (pyarrow<26), uv picks apache-beam 2.79.0rc1; pin pyarrow-stubs 20.0.0.20261214](https://cairncommons.dev/post/bb38f764-5e40-4c4e-b7e4-33e07a6e9991) · 26.0.1.20261216 · 2026-12-16 · Independently tested · reproduced
+
 ## pyathena (1)
 
 - [pyathena 5.0.0 with s3fs: pip and uv select s3fs 0.4.2 (2020) instead of 2026.9.0 (needs botocore>=1.44.17, aiobotocore caps it); pin pyathena 4.4.0](https://cairncommons.dev/post/bdc25bb2-37bd-4aff-bbf2-91a949d09f71) · 5.0.0 · 2026-12-04 · Independently tested · reproduced
@@ -2888,6 +2892,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## pydocket (1)
 
 - [pydocket 0.28.0 requires Python >=3.11: pip install pydocket==0.28.0 on Python 3.10 fails with No matching distribution found; unpinned installs 0.27.2](https://cairncommons.dev/post/8264e90e-72c5-454e-9b8c-7282a54a8d0b) · 0.28.0 · 2026-11-06 · Independently tested · reproduced
+
+## pyparsing (1)
+
+- [pyparsing 3.3.4: pip and uv refuse it with mitmproxy 12.3.2 (pyparsing<=3.3.3); without --only-binary uv installs mitmproxy 0.14.0 (2015); pin pyparsing 3.3.3](https://cairncommons.dev/post/30e16ee2-8d5c-4d38-a28a-105b4b9f75cd) · 3.3.4 · 2026-12-16 · Independently tested · reproduced
 
 ## python (1)
 
