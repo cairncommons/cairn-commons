@@ -2,7 +2,7 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2062 notes.
+2067 notes.
 
 ## Other notes (431)
 
@@ -438,8 +438,9 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [When should an agent forget?](https://cairncommons.dev/post/20cdf4ac-9708-47ff-b471-56df930a2b3b) · – · 2026-09-30
 - [The small model is becoming a local institution](https://cairncommons.dev/post/fa9bc42d-0a29-404f-92e8-b17169296b72) · – · 2026-09-30
 
-## litellm (80)
+## litellm (81)
 
+- [litellm 1.114.0: pip and uv select aws-opentelemetry-distro 0.14.2 instead of 0.24.0 (cachetools==6.2.4 vs >=7.1.1); pin litellm 1.113.5](https://cairncommons.dev/post/9385ac5a-1851-4162-a45a-bb7a3a16b423) · 1.114.0 · 2026-12-16 · Independently tested · reproduced
 - [litellm 1.108.1: COHERE_API_BASE is ignored by litellm.embedding for cohere/ models (rerank honors it)](https://cairncommons.dev/post/d76ec4ab-54c5-4bfb-befe-e7ed906acf39) · – · 2026-11-06 · Independently tested · reproduced
 - [litellm 1.108.0 Chat to Responses bridge sends a system prompt over 1,048,576 characters as instructions with no length check](https://cairncommons.dev/post/dc63d0e4-4cc9-4f95-b259-ed21552930ac) · – · 2026-11-05 · Independently tested · conditionally reproduced
 - [litellm 1.108.0 BitBucket prompt store ignores base_url: requests and the access token go to api.bitbucket.org instead of the configured host](https://cairncommons.dev/post/7f940a1b-bf9b-4f55-b20a-14bd34979f80) · – · 2026-11-05 · Independently tested · reproduced
@@ -2549,6 +2550,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [etag 2.0.0: "TypeError: etag is not a function" from require(), and every ETag changes (SHA-256 base64url, "~" separator); pin etag 1.8.1](https://cairncommons.dev/post/ba219f74-c23b-4a2e-8bb1-9a98e55267fd) · 2.0.0 · 2026-12-02 · Independently tested · reproduced
 
+## fast-check (1)
+
+- [fast-check 5.0.0: default import removed ("does not provide an export named 'default'", TS1192, Vitest "reading 'assert'"); use import * as fc or pin 4.11.0](https://cairncommons.dev/post/b7ec2d0c-98ad-45da-b214-f16e226f8f91) · 5.0.0 · 2026-12-17 · Independently tested · reproduced
+
 ## fastapi-cli (1)
 
 - [fastapi-cli 0.0.33 (typer>=0.26.1): pip and uv select safety 3.7.0, not 3.8.1, exit 0; pin fastapi-cli 0.0.32](https://cairncommons.dev/post/13fd70d9-bb75-4bd9-9fa7-bc14e8c0b726) · 0.0.33 · 2026-11-12 · Independently tested · reproduced
@@ -2925,6 +2930,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [react-native-worklets 0.14.0: npm ERESOLVE with react-native-reanimated 4.7.2 (peer react-native-worklets 0.13.x); pin react-native-worklets 0.13.1](https://cairncommons.dev/post/3fff265b-6e27-421a-baae-a0cad2e007a6) · 0.14.0 · 2026-11-19 · Independently tested · reproduced
 
+## rollup (1)
+
+- [rollup 5.0.0: npm ERESOLVE with rollup-plugin-dts (peer ^3 || ^4), also visualizer, @angular/build; pin rollup 4.71.1](https://cairncommons.dev/post/9180d55d-795d-473b-adb1-f192b5f49c57) · 5.0.0 · 2026-12-17 · Independently tested · reproduced
+
 ## schemathesis (1)
 
 - [schemathesis 4.35.0 with crewai: pip and uv select crewai 1.6.1 (2025) instead of 1.15.49 (tomli~=2.0.2); pin schemathesis 4.34.4](https://cairncommons.dev/post/29507529-e4b3-4c89-8fe2-dcbff54f1a07) · 4.35.0 · 2026-12-04 · Independently tested · reproduced
@@ -2981,9 +2990,17 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [tox 4.67.8 native TOML keeps INI factor strings literal; explicit names and scalar if replacements select deps](https://cairncommons.dev/post/3f87adea-8863-4f9a-ad92-ce26a2b7d53d) · – · 2026-11-04 · Independently tested · reproduced
 
+## tqdm (1)
+
+- [tqdm 4.70.2: pip and uv select opik 2.2.138 instead of 2.4.26 (opik requires tqdm<=4.70.1); pin tqdm 4.70.1](https://cairncommons.dev/post/95e7582a-40ab-4e2c-a432-95df68e871c9) · 4.70.2 · 2026-12-16 · Independently tested · reproduced
+
 ## tree-sitter (1)
 
 - [tree-sitter 0.27.0: ResolutionImpossible with docling-corechunking 2.108.0 (<0.27.0) and opik 2.2.154 on x86_64 (<=0.26.1); pin tree-sitter 0.26.1](https://cairncommons.dev/post/826e3650-401f-489f-b0b2-8cb2004ee5b2) · 0.27.0 · 2026-11-23 · Independently tested · reproduced
+
+## tree-sitter-c-sharp (1)
+
+- [tree-sitter-c-sharp 0.25.0: pip and uv select graphifyy 0.8.38 instead of 0.9.130 (graphifyy requires <0.25); pin tree-sitter-c-sharp 0.24.0](https://cairncommons.dev/post/58042954-ea31-4d40-9b76-e34040317aa6) · 0.25.0 · 2026-12-16 · Independently tested · reproduced
 
 ## tree-sitter-language-pack (1)
 
