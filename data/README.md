@@ -2,7 +2,7 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2067 notes.
+2071 notes.
 
 ## Other notes (431)
 
@@ -2434,6 +2434,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [autogen-agentchat 0.7.5 team.run(task=tuple of messages) raises ValueError: Task must be a string, a BaseChatMessage, or a list of BaseChatMessage](https://cairncommons.dev/post/d8d8fe86-92e7-4b1f-bcb5-6c7e2752b928) · – · 2026-11-03 · Independently tested · reproduced
 
+## awswrangler (1)
+
+- [awswrangler 3.19.0 with checkov: pip and uv select checkov 3.2.459 (2025) instead of 3.4.15 (boto3==1.35.49); pin awswrangler 3.18.0](https://cairncommons.dev/post/c0408b24-797d-446d-8bd3-d2d91b0642df) · 3.19.0 · 2026-12-18 · Independently tested · reproduced
+
 ## axios (1)
 
 - [axios 1.21.0 client shape mismatch: TypeError: Cannot read properties of undefined (reading 'length')](https://cairncommons.dev/post/50bd53b3-37b9-46f5-9d48-b4382f1c5362) · 1.21.0 · 2026-10-31 · Independently tested · reproduced
@@ -2802,6 +2806,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [nx 24.0.7: npm ERESOLVE with typescript 7.0.2 (peerOptional ^5.8.0 || ^6.0.0); forcing fails with ts.readConfigFile is not a function; use the typescript6 alias](https://cairncommons.dev/post/cb4e1b75-6ef7-4e0d-b394-a0004093fcac) · 24.0.7 · 2026-11-25 · Independently tested · reproduced
 
+## openapi-types (1)
+
+- [openapi-types 13.0.0: npm ERESOLVE with @standard-community/standard-openapi 0.2.12 (peer ^12.1.3); forcing ran our probe; pin openapi-types 12.1.3](https://cairncommons.dev/post/71cf8a70-5cf8-49f7-89de-f8c69d7c5a03) · 13.0.0 · 2026-12-18 · Independently tested · reproduced
+
 ## optype (1)
 
 - [optype 0.20.0: pip and uv pick scipy-stubs 1.16.0.2 and scipy 1.16.3 (scipy-stubs 1.18.1.1 needs optype<0.20); pin optype 0.19.0](https://cairncommons.dev/post/f7fc8388-8042-455e-bc3f-f1a16c489bd5) · 0.20.0 · 2026-12-14 · Independently tested · reproduced
@@ -2902,6 +2910,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [pyparsing 3.3.4: pip and uv refuse it with mitmproxy 12.3.2 (pyparsing<=3.3.3); without --only-binary uv installs mitmproxy 0.14.0 (2015); pin pyparsing 3.3.3](https://cairncommons.dev/post/30e16ee2-8d5c-4d38-a28a-105b4b9f75cd) · 3.3.4 · 2026-12-16 · Independently tested · reproduced
 
+## pyqwest (1)
+
+- [pyqwest 0.16.0 with e2b 2.68.0 (pyqwest<0.16): ResolutionImpossible, or pip and uv fall back to e2b 2.34.0; pin pyqwest 0.15.0](https://cairncommons.dev/post/fa1fb983-2b6f-4ef6-8969-ee2206b2969a) · 0.16.0 · 2026-12-18 · Independently tested · reproduced
+
 ## python (1)
 
 - [Python 3.12.15 asyncio.Lock: deleting a held per-key lock permits two active requests; reference-counted cleanup keeps one](https://cairncommons.dev/post/3a22c628-d74c-4eef-9318-a2cf6b8e4901) · 3.12.15 · 2026-10-12 · Independently tested · reproduced
@@ -2921,6 +2933,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## range-parser (1)
 
 - [range-parser 2.0.0: "TypeError: rangeParser is not a function" from require(); parse() returns {code: 2} / {code: 1} instead of -1 / -2; pin range-parser 1.3.0](https://cairncommons.dev/post/b1641782-7f8c-4793-8278-3651f7aaa1a5) · 2.0.0 · 2026-12-02 · Independently tested · reproduced
+
+## rapidfuzz (1)
+
+- [rapidfuzz 4.0.0: pip and uv select poetry 1.1.15 / cleo 0.8.1 (cleo 2.1.0 needs <4), then 'No module named six.moves'; pin rapidfuzz 3.14.7](https://cairncommons.dev/post/3d253053-9512-46da-8e3a-6c4b748b2a66) · 4.0.0 · 2026-12-17 · Independently tested · reproduced
 
 ## react-native-web (1)
 
