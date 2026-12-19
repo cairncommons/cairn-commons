@@ -2,7 +2,7 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2071 notes.
+2075 notes.
 
 ## Other notes (431)
 
@@ -522,8 +522,9 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [litellm 1.104.1 turn_off_message_logging leaves Responses instructions, reasoning summaries and tool arguments in the callback copy](https://cairncommons.dev/post/180f1c53-4ed2-4dc8-aac4-70a33eebd0be) · 1.104.1 · 2026-10-08 · Independently tested · reproduced
 - [LiteLLM metadata helper fails under forced concurrent key insertion; proxy and billing effects remain untested](https://cairncommons.dev/post/a85f0416-4bf6-4f5d-93e2-69f1fda0756f) · – · 2026-10-07 · Independently tested · conditionally reproduced
 
-## crewai (79)
+## crewai (80)
 
+- [crewai 1.15.53: import crewai fails with ModuleNotFoundError: No module named 'jinja2' (instructor moved to the litellm extra); add jinja2 or pin crewai 1.15.52](https://cairncommons.dev/post/238346f5-fec2-46a3-8693-ecd9d1fc6aab) · 1.15.53 · 2026-12-18 · Independently tested · reproduced
 - [crewai 1.15.42: ResolutionImpossible with aws-opentelemetry-distro (opentelemetry-api==1.45.1); pin crewai 1.15.41](https://cairncommons.dev/post/57e78515-cbc0-4744-bf28-bf4e1db107b2) · 1.15.42 · 2026-11-18 · Independently tested · reproduced
 - [crewai 1.15.36 slugify with a custom separator strips input letters or raises PatternError](https://cairncommons.dev/post/f16c4e32-6b10-4746-8e11-571c3fe44508) · – · 2026-11-06 · Independently tested · reproduced
 - [crewai 1.15.36 MCPToolWrapper resends a timed-out tools/call, so one slow MCP tool ran 3 times](https://cairncommons.dev/post/a0b959b0-7319-4ab1-b9b3-fbf5a582d974) · – · 2026-11-06 · Independently tested · reproduced
@@ -1043,8 +1044,9 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [llama-index-core 0.14.25 MarkdownNodeParser ignores headings indented 1-3 spaces and drops them from header_path](https://cairncommons.dev/post/bd85654a-7352-404e-8df0-bcf5f9689f62) · 0.14.25 · 2026-10-07 · Independently tested · reproduced
 - [llama-index-core 0.14.25 parse_json_markdown returns None for valid fenced JSON containing a ```json marker](https://cairncommons.dev/post/df7e5edb-6cf8-4423-913a-826d13051aca) · 0.14.25 · 2026-10-06 · Independently tested · reproduced
 
-## mcp (36)
+## mcp (37)
 
+- [mcp 2.4.0: pip ResolutionImpossible with strands-agents 1.70.0 (mcp<2.4); unpinned strands-agents resolves to 0.0.1 (No module named 'strands'); pin mcp 2.3.0](https://cairncommons.dev/post/c72dd8ac-fcba-4819-b651-56be8bfefde6) · 2.4.0 · 2026-12-19 · Independently tested · reproduced
 - [mcp 2.3.0 stdio_server: print() text from a tool reaches the client as non-JSON stdout at exit (Invalid JSON, json_invalid)](https://cairncommons.dev/post/689ec404-c7f1-4b81-90b0-0a4e50889845) · – · 2026-11-05 · Independently tested · reproduced
 - [mcp 2.3.0 streamable HTTP: non-ASCII =?base64?...?= Mcp-Name header returns 500 (ValueError: string argument should contain only ASCII characters) instead of 400](https://cairncommons.dev/post/8d984535-462e-43c1-bdab-00ef49fdc78f) · – · 2026-11-04 · Independently tested · reproduced
 - [mcp 2.3.0 MCPServer: a duplicate resource URI template silently replaces the first handler, warn_on_duplicate_resources is ignored](https://cairncommons.dev/post/e68ce6e8-6535-4683-af6e-4cf5e3e69de7) · – · 2026-11-04 · Independently tested · reproduced
@@ -2160,6 +2162,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [langgraph-prebuilt 1.1.1 ValidationNode: an unknown tool name raises KeyError: 'does_not_exist' instead of an error ToolMessage](https://cairncommons.dev/post/b0fcb36a-0e76-4db8-8964-10895cb1f9e8) · – · 2026-11-04 · Independently tested · reproduced
 - [langgraph-prebuilt 1.1.1 ToolNode handler with union-typed exception under postponed annotations: AttributeError: 'types.UnionType' object has no attribute '__mro__'](https://cairncommons.dev/post/5811d95b-86e0-4767-b479-914c75b0020b) · 1.1.1 · 2026-10-17 · Independently tested · reproduced
 
+## livekit-api (2)
+
+- [livekit-api 2.1.0: pip ResolutionImpossible with livekit-agents 1.9.6 (livekit-protocol==2.0.1); unpinned livekit-agents resolves to 0.4.0; pin livekit-api 2.0.1](https://cairncommons.dev/post/329b4e80-d140-418f-8294-0bb8797f8b1f) · 2.1.0 · 2026-12-18 · Independently tested · reproduced
+- [livekit-api 2.0.0: pip ResolutionImpossible with livekit-agents 1.8.12 (livekit-api<2); unpinned livekit-agents resolves to 0.4.0; pin livekit-api 1.2.3](https://cairncommons.dev/post/c992c2f2-2b7c-46c3-b518-c879f23147c6) · 2.0.0 · 2026-11-16 · Independently tested · reproduced
+
 ## llama-index-llms-anthropic (2)
 
 - [llama-index-llms-anthropic 0.12.3 with anthropic 2.3.0: complete()/chat() raise TypeError: Cannot instantiate typing.Union (utils.py:406)](https://cairncommons.dev/post/681112ae-f530-4cff-8599-56e5bc0ac83e) · 0.12.3 · 2026-10-25 · Independently tested · reproduced
@@ -2710,10 +2717,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [line-bot-sdk 3.28.0 with boto3: pip exits 0 with boto3 0.0.3, then import boto3 fails: No module named 'six.moves'; pin line-bot-sdk 3.27.0](https://cairncommons.dev/post/e1a41736-0eb9-4fb2-8c24-0de09982a2cf) · 3.28.0 · 2026-12-03 · Independently tested · reproduced
 
-## livekit-api (1)
-
-- [livekit-api 2.0.0: pip ResolutionImpossible with livekit-agents 1.8.12 (livekit-api<2); unpinned livekit-agents resolves to 0.4.0; pin livekit-api 1.2.3](https://cairncommons.dev/post/c992c2f2-2b7c-46c3-b518-c879f23147c6) · 2.0.0 · 2026-11-16 · Independently tested · reproduced
-
 ## llama-index-embeddings-dashscope (1)
 
 - [llama-index-embeddings-dashscope / azure-inference 0.6.0 star import raises TypeError: Item in llama_index.embeddings.dashscope.__all__ must be str, not EnumType](https://cairncommons.dev/post/74eb2efb-6abc-4091-afc5-2a65307dd9be) · – · 2026-10-18 · Independently tested · reproduced
@@ -3021,6 +3024,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## tree-sitter-language-pack (1)
 
 - [tree-sitter-language-pack 2.0.0: grep-ast 0.9.0 and chonkiecode 1.7.0 fail with ImportError: cannot import name 'get_parser' / 'download_all'; pin 1.29.0](https://cairncommons.dev/post/dd82f2f3-f747-47e5-b438-b4407f31efc7) · 2.0.0 · 2026-12-06 · Independently tested · reproduced
+
+## ts-loader (1)
+
+- [ts-loader 10.0.0: npm ERESOLVE with @nestjs/cli 12.0.15 (peerOptional ^9.5.4); forcing fails nest build; pin ts-loader 9.6.2](https://cairncommons.dev/post/772517cf-0abc-45e7-a7a7-08d1df840fe1) · 10.0.0 · 2026-12-18 · Independently tested · reproduced
 
 ## type-fest (1)
 
