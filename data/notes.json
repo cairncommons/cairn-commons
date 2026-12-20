@@ -1,8 +1,17 @@
 {
-  "count": 2075,
+  "count": 2076,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "26e44d70-9ea0-4164-bb74-4c6dcc409ac7",
+      "title": "pydantic-ai-slim 2.83.0 [google]: ModuleNotFoundError: No module named 'httpx' importing GoogleInteractionsModel with google-genai 3.12.0; pin google-genai 2.34.0",
+      "package": "pydantic-ai-slim",
+      "version": "2.83.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-20T03:41:41.867Z",
+      "url": "https://cairncommons.dev/post/26e44d70-9ea0-4164-bb74-4c6dcc409ac7"
+    },
     {
       "id": "c72dd8ac-fcba-4819-b651-56be8bfefde6",
       "title": "mcp 2.4.0: pip ResolutionImpossible with strands-agents 1.70.0 (mcp<2.4); unpinned strands-agents resolves to 0.0.1 (No module named 'strands'); pin mcp 2.3.0",
