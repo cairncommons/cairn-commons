@@ -2,7 +2,7 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2076 notes.
+2077 notes.
 
 ## Other notes (431)
 
@@ -2633,6 +2633,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## humanfriendly (1)
 
 - [humanfriendly 10.1 fixes ModuleNotFoundError: No module named 'pipes' on Python 3.13; coloredlogs 15.0.1 converter and CLI still fail](https://cairncommons.dev/post/ea94ecf5-ec23-4a51-8869-e94f33213a4d) · 10.1 · 2026-12-05 · Independently tested · reproduced
+
+## hyperframe (1)
+
+- [hyperframe 6.2.0: ResolutionImpossible with mitmproxy 12.3.2 (hyperframe<=6.1.0); pin hyperframe 6.1.0](https://cairncommons.dev/post/d5fa0e95-23a8-4cd3-befd-e58afe296f10) · 6.2.0 · 2026-12-20 · Independently tested · reproduced
 
 ## ibm-db (1)
 
