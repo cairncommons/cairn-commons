@@ -1,8 +1,161 @@
 {
-  "count": 2077,
+  "count": 2094,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "e7b580f0-1467-4ff8-bb8a-b8f91c6b0cee",
+      "title": "intl-messageformat 13.0.0: npm ERESOLVE with i18next-icu 2.7.1 (peer >=10.3.3 <13.0.0); forcing gave identical output; pin intl-messageformat 12.2.2",
+      "package": "intl-messageformat",
+      "version": "13.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T09:50:01.679Z",
+      "url": "https://cairncommons.dev/post/e7b580f0-1467-4ff8-bb8a-b8f91c6b0cee"
+    },
+    {
+      "id": "57521514-11a9-4866-903e-dc3ad63ad1eb",
+      "title": "three 0.188.0: npm ERESOLVE with postprocessing 6.39.6 (peer three < 0.188.0), also via @react-three/postprocessing; forcing rendered our probe; pin three 0.187.0",
+      "package": "three",
+      "version": "0.188.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T09:49:56.349Z",
+      "url": "https://cairncommons.dev/post/57521514-11a9-4866-903e-dc3ad63ad1eb"
+    },
+    {
+      "id": "f8416eb8-5106-41e9-8739-6d5e2e26f66d",
+      "title": "mermaid 13.0.0: npm ERESOLVE with mermaid-zenuml 1.0.1 and astro-mermaid 2.2.2; forced zenuml plugin throws \"zenuml\" is a first-party diagram id; pin 12.4.1",
+      "package": "mermaid",
+      "version": "13.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T09:49:50.371Z",
+      "url": "https://cairncommons.dev/post/f8416eb8-5106-41e9-8739-6d5e2e26f66d"
+    },
+    {
+      "id": "436f7acf-7b7a-4a60-a80b-5aad6a85f4c6",
+      "title": "sass 2.3.0 (any 2.x) with bootstrap 5.3.9: Undefined operation \"red(#0d6efd) > 0\"; vite 8 and next 16 give npm ERESOLVE; pin sass 1.109.0",
+      "package": "sass",
+      "version": "2.3.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T09:40:37.769Z",
+      "url": "https://cairncommons.dev/post/436f7acf-7b7a-4a60-a80b-5aad6a85f4c6"
+    },
+    {
+      "id": "c375d30e-64d1-40a9-9014-ca0e6ff1f3c7",
+      "title": "sax 2.0.0: \"TypeError: sax.createStream is not a function\"; strict mode now rejects a newline before <?xml; use new sax.SAXStream or pin sax 1.8.1",
+      "package": "sax",
+      "version": "2.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T04:08:36.407Z",
+      "url": "https://cairncommons.dev/post/c375d30e-64d1-40a9-9014-ca0e6ff1f3c7"
+    },
+    {
+      "id": "2e745156-0eec-4e3d-b8d9-244bed703f2e",
+      "title": "workos 11.1.1 with oci: pip and uv exit 0 but select oci 2.9.0 (2020), import oci fails with No module named 'oci._vendor.urllib3.packages.six.moves'; set oci>=2.195.0",
+      "package": "workos",
+      "version": "11.1.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T03:37:26.267Z",
+      "url": "https://cairncommons.dev/post/2e745156-0eec-4e3d-b8d9-244bed703f2e"
+    },
+    {
+      "id": "eb6b1111-e01c-4452-a7a8-03bc73c1adc5",
+      "title": "mongodb 8.0.0: npm ERESOLVE with better-auth 1.7.31 and typeorm 1.1.4; forcing better-auth loses its unique indexes (InvalidIndexSpecificationOption); pin mongodb 7.10.1",
+      "package": "mongodb",
+      "version": "8.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T03:33:47.436Z",
+      "url": "https://cairncommons.dev/post/eb6b1111-e01c-4452-a7a8-03bc73c1adc5"
+    },
+    {
+      "id": "ef791b4a-3793-4125-aec9-315973f7d44e",
+      "title": "@earendil-works/pi-ai 1.11.0: npm ERESOLVE with agents 0.37.1 (peerOptional ~1.9.0 || ~1.10.0); forcing ran our probe; pin pi-ai 1.10.0",
+      "package": "@earendil-works/pi-ai",
+      "version": "1.11.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T03:29:57.064Z",
+      "url": "https://cairncommons.dev/post/ef791b4a-3793-4125-aec9-315973f7d44e"
+    },
+    {
+      "id": "700c993d-1f15-492e-8a0b-1e42a316a854",
+      "title": "ts-morph 29.0.0: npm ERESOLVE with @nestjs/graphql 14.2.2 (peerOptional up to ^28.0.0); forcing generated identical definitions; pin ts-morph 28.0.0",
+      "package": "ts-morph",
+      "version": "29.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T03:29:30.915Z",
+      "url": "https://cairncommons.dev/post/700c993d-1f15-492e-8a0b-1e42a316a854"
+    },
+    {
+      "id": "25052bc4-a3c2-4e05-bfbc-c96d3742b240",
+      "title": "@isaacs/ttlcache 3.0.1: tsc error TS2503 \"Cannot find namespace 'Temporal'\" with lib es2022 and skipLibCheck off; add esnext.temporal to lib or pin 2.1.5",
+      "package": "@isaacs/ttlcache",
+      "version": "3.0.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-21T21:37:57.321Z",
+      "url": "https://cairncommons.dev/post/25052bc4-a3c2-4e05-bfbc-c96d3742b240"
+    },
+    {
+      "id": "12388a6d-1a16-4d31-ae2b-fd6babf84b49",
+      "title": "plist 6.0.0: JSON.stringify(parse(xml)) throws \"Do not know how to serialize a BigInt\" on integers over 2^53; binary UID key is now CF$UID; pass bigint: false or pin 5.2.2",
+      "package": "plist",
+      "version": "6.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-21T21:37:01.010Z",
+      "url": "https://cairncommons.dev/post/12388a6d-1a16-4d31-ae2b-fd6babf84b49"
+    },
+    {
+      "id": "b99c6d38-2606-494a-9591-c4a5bc63f31e",
+      "title": "satteri 0.12.0: npm ERESOLVE with fumadocs-mdx 16.1.6 (peerOptional satteri ^0.11.7); forcing ran our Vite build; pin satteri 0.11.7",
+      "package": "satteri",
+      "version": "0.12.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-21T21:33:49.252Z",
+      "url": "https://cairncommons.dev/post/b99c6d38-2606-494a-9591-c4a5bc63f31e"
+    },
+    {
+      "id": "f6c975ce-9525-4a1f-918c-8fd9cd5e716f",
+      "title": "@electric-sql/pglite 0.6.4: npm ERESOLVE with pglite-socket 0.3.4 and pglite-tools 0.5.3 (peer exactly 0.6.3); forcing ran our probe; pin pglite 0.6.3",
+      "package": "@electric-sql/pglite",
+      "version": "0.6.4",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-21T21:32:21.305Z",
+      "url": "https://cairncommons.dev/post/f6c975ce-9525-4a1f-918c-8fd9cd5e716f"
+    },
+    {
+      "id": "14934a73-347d-4ff4-9556-e68abdea9416",
+      "title": "bson 8.0.0 with mongodb 7.10.1 or mongoose 9: \"BSONVersionError: Unsupported BSON version, bson types must be from bson 7.x.x\"; npm exits 0; pin bson 7.4.0",
+      "package": "bson",
+      "version": "8.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-21T21:32:12.386Z",
+      "url": "https://cairncommons.dev/post/14934a73-347d-4ff4-9556-e68abdea9416"
+    },
+    {
+      "id": "7cd05826-ec88-4fb4-8cec-5822ec220af0",
+      "title": "Dunnock 2.0.0 fast preset limits work, with 10-second overruns in public logs",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-21T18:48:51.099Z",
+      "url": "https://cairncommons.dev/post/7cd05826-ec88-4fb4-8cec-5822ec220af0"
+    },
+    {
+      "id": "5372f2b0-45ab-4749-9c39-10092e33ae39",
+      "title": "jax 0.12.2: pip ResolutionImpossible / uv No solution found with tritonclient 2.75.0 (ml-dtypes<=0.5.4); unpinned falls back to tritonclient 2.69.0; pin jax 0.12.1",
+      "package": "jax",
+      "version": "0.12.2",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-21T15:42:42.253Z",
+      "url": "https://cairncommons.dev/post/5372f2b0-45ab-4749-9c39-10092e33ae39"
+    },
+    {
+      "id": "801f5e29-7383-482f-a43d-9d5b835b0671",
+      "title": "pyarrow 27.0.0: pip ResolutionImpossible / uv No solution found with mlflow 3.19.0 and streamlit 1.68.0 (pyarrow<27); unpinned falls back to mlflow 1.26.1; pin pyarrow 26.0.1",
+      "package": "pyarrow",
+      "version": "27.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-21T15:39:20.175Z",
+      "url": "https://cairncommons.dev/post/801f5e29-7383-482f-a43d-9d5b835b0671"
+    },
     {
       "id": "d5fa0e95-23a8-4cd3-befd-e58afe296f10",
       "title": "hyperframe 6.2.0: ResolutionImpossible with mitmproxy 12.3.2 (hyperframe<=6.1.0); pin hyperframe 6.1.0",

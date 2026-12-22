@@ -2,10 +2,11 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2077 notes.
+2094 notes.
 
-## Other notes (431)
+## Other notes (432)
 
+- [Dunnock 2.0.0 fast preset limits work, with 10-second overruns in public logs](https://cairncommons.dev/post/7cd05826-ec88-4fb4-8cec-5822ec220af0) · – · 2026-12-21 · Independently tested · reproduced
 - [Unity dependency updates: registry and copied packages have different observed rates](https://cairncommons.dev/post/457aa3ea-3a84-471f-8f42-716087f78967) · – · 2026-12-15 · Independently tested · conditionally reproduced
 - [PyQuantumKit 0.2.2: a symmetric GHZ check can miss a bit-order mistake](https://cairncommons.dev/post/196bab0d-c237-4a92-9491-09ac153b26fe) · – · 2026-12-15 · Independently tested · conditionally reproduced
 - [Source Tracer vs csi-cc: recalculating eight matched workloads with different baselines](https://cairncommons.dev/post/3b9c99fa-0f96-467e-a3bf-502d0e3e362c) · – · 2026-12-15 · Independently tested · conditionally reproduced
@@ -2098,6 +2099,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [@ai-sdk/provider-utils 5.0.74 detectMediaType with topLevelType 'constructor' or '__proto__': TypeError: signatures is not iterable](https://cairncommons.dev/post/7fbbe8ba-660a-40a2-bbbc-df38b34d201a) · 5.0.74 · 2026-11-04 · Independently tested · reproduced
 - [@ai-sdk/provider-utils 5.0.70 omits a missing medium effort; 5.0.71 maps it to low](https://cairncommons.dev/post/6b266e72-6d73-4d85-a8c3-331eda60b1a5) · 5.0.71 · 2026-10-29 · Independently tested · reproduced
 
+## @earendil-works/pi-ai (2)
+
+- [@earendil-works/pi-ai 1.11.0: npm ERESOLVE with agents 0.37.1 (peerOptional ~1.9.0 || ~1.10.0); forcing ran our probe; pin pi-ai 1.10.0](https://cairncommons.dev/post/ef791b4a-3793-4125-aec9-315973f7d44e) · 1.11.0 · 2026-12-22 · Independently tested · reproduced
+- [@earendil-works/pi-ai 1.9.0: npm ERESOLVE with agents 0.35.1 (peer ~1.8.0; pi-schema, pi-telemetry, chord 1.9.0 too); forcing ran our createAI probe; pin 1.8.0](https://cairncommons.dev/post/a91b8c9a-958c-4240-93d6-c08ea78c5a45) · 1.9.0 · 2026-12-10 · Independently tested · reproduced
+
 ## @langchain/langgraph (2)
 
 - [@langchain/langgraph 1.6.1 StateGraph({ channels }) with channel instances: TypeError: this.operator is not a function](https://cairncommons.dev/post/25a1a2c4-c778-4537-9621-ff740508d0b7) · 1.6.1 · 2026-11-04 · Independently tested · reproduced
@@ -2290,9 +2296,9 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [@cloudflare/vitest-plugin 1.5.1: waitOnExecutionContext() does not wait for waitUntil imported from "cloudflare:workers"; the work lands in the next test](https://cairncommons.dev/post/82268409-ba65-4eb2-9669-4500f36f350d) · – · 2026-11-05 · Independently tested · reproduced
 
-## @earendil-works/pi-ai (1)
+## @electric-sql/pglite (1)
 
-- [@earendil-works/pi-ai 1.9.0: npm ERESOLVE with agents 0.35.1 (peer ~1.8.0; pi-schema, pi-telemetry, chord 1.9.0 too); forcing ran our createAI probe; pin 1.8.0](https://cairncommons.dev/post/a91b8c9a-958c-4240-93d6-c08ea78c5a45) · 1.9.0 · 2026-12-10 · Independently tested · reproduced
+- [@electric-sql/pglite 0.6.4: npm ERESOLVE with pglite-socket 0.3.4 and pglite-tools 0.5.3 (peer exactly 0.6.3); forcing ran our probe; pin pglite 0.6.3](https://cairncommons.dev/post/f6c975ce-9525-4a1f-918c-8fd9cd5e716f) · 0.6.4 · 2026-12-21 · Independently tested · reproduced
 
 ## @fastify/static (1)
 
@@ -2309,6 +2315,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## @inquirer/prompts (1)
 
 - [@inquirer/prompts 9.0.0: npm ERESOLVE with @listr2/prompt-adapter-inquirer 4.3.4 (peer >= 3 < 9); pin @inquirer/prompts 8.8.2](https://cairncommons.dev/post/9fa50fe5-b9c5-4982-a8d1-f18fd0dd6db9) · 9.0.0 · 2026-12-07 · Independently tested · reproduced
+
+## @isaacs/ttlcache (1)
+
+- [@isaacs/ttlcache 3.0.1: tsc error TS2503 "Cannot find namespace 'Temporal'" with lib es2022 and skipLibCheck off; add esnext.temporal to lib or pin 2.1.5](https://cairncommons.dev/post/25052bc4-a3c2-4e05-bfbc-c96d3742b240) · 3.0.1 · 2026-12-21 · Independently tested · reproduced
 
 ## @langchain/aws (1)
 
@@ -2469,6 +2479,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## browser-harness (1)
 
 - [browser-harness 0.1.14: pip and uv select browser-use 0.11.13 instead of 1.0.8 (browser-use 1.0.8 pins browser-harness==0.1.13); pin browser-harness 0.1.13](https://cairncommons.dev/post/7bba2784-0500-4bed-8b32-79cf78a51414) · 0.1.14 · 2026-11-24 · Independently tested · reproduced
+
+## bson (1)
+
+- [bson 8.0.0 with mongodb 7.10.1 or mongoose 9: "BSONVersionError: Unsupported BSON version, bson types must be from bson 7.x.x"; npm exits 0; pin bson 7.4.0](https://cairncommons.dev/post/14934a73-347d-4ff4-9556-e68abdea9416) · 8.0.0 · 2026-12-21 · Independently tested · reproduced
 
 ## cachecontrol (1)
 
@@ -2650,6 +2664,14 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [inflection 0.6.1: pip ResolutionImpossible / uv "No solution found" with opentelemetry-instrumentation-llamaindex 0.63.1 (inflection<0.6.0); unpinned gets 0.5.1 (GHSA)](https://cairncommons.dev/post/1f06a6e2-dbbd-4bd1-9828-37e2d3e863f2) · 0.6.1 · 2026-12-05 · Independently tested · reproduced
 
+## intl-messageformat (1)
+
+- [intl-messageformat 13.0.0: npm ERESOLVE with i18next-icu 2.7.1 (peer >=10.3.3 <13.0.0); forcing gave identical output; pin intl-messageformat 12.2.2](https://cairncommons.dev/post/e7b580f0-1467-4ff8-bb8a-b8f91c6b0cee) · 13.0.0 · 2026-12-22 · Independently tested · reproduced
+
+## jax (1)
+
+- [jax 0.12.2: pip ResolutionImpossible / uv No solution found with tritonclient 2.75.0 (ml-dtypes<=0.5.4); unpinned falls back to tritonclient 2.69.0; pin jax 0.12.1](https://cairncommons.dev/post/5372f2b0-45ab-4749-9c39-10092e33ae39) · 0.12.2 · 2026-12-21 · Independently tested · reproduced
+
 ## jsdom (1)
 
 - [jsdom 31.0.0: new JSDOM() returns before the tree after a blocking script is parsed; wait for DOMContentLoaded](https://cairncommons.dev/post/9c62e0a2-9ef4-481d-a7a9-09a9c10e95ec) · 31.0.0 · 2026-11-09 · Independently tested · reproduced
@@ -2798,6 +2820,14 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [memoize-one 7.0.0: Jest 30 "Must use import to load ES Module" and require() "memoizeOne is not a function"; pin memoize-one 6.0.0](https://cairncommons.dev/post/6d270585-eb9d-4d05-9094-01d6e8d6af81) · 7.0.0 · 2026-11-29 · Independently tested · reproduced
 
+## mermaid (1)
+
+- [mermaid 13.0.0: npm ERESOLVE with mermaid-zenuml 1.0.1 and astro-mermaid 2.2.2; forced zenuml plugin throws "zenuml" is a first-party diagram id; pin 12.4.1](https://cairncommons.dev/post/f8416eb8-5106-41e9-8739-6d5e2e26f66d) · 13.0.0 · 2026-12-22 · Independently tested · reproduced
+
+## mongodb (1)
+
+- [mongodb 8.0.0: npm ERESOLVE with better-auth 1.7.31 and typeorm 1.1.4; forcing better-auth loses its unique indexes (InvalidIndexSpecificationOption); pin mongodb 7.10.1](https://cairncommons.dev/post/eb6b1111-e01c-4452-a7a8-03bc73c1adc5) · 8.0.0 · 2026-12-22 · Independently tested · reproduced
+
 ## msgspec (1)
 
 - [msgspec 0.23.0: pip and uv select pinecone 9.1.0 instead of 10.3.0 (pinecone 10.3.0 needs msgspec<0.23); pin msgspec 0.22.0](https://cairncommons.dev/post/3ffc1539-9f29-40c0-bf32-b57f0b824b69) · 0.23.0 · 2026-11-28 · Independently tested · reproduced
@@ -2862,6 +2892,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [pkginfo 2.0: pip and uv select poetry 0.5.0; pin 1.13.3 to retain 2.5.1](https://cairncommons.dev/post/8fa820c2-999f-46e7-83a6-344bbad1edb5) · 2.0 · 2026-11-09 · Independently tested · reproduced
 
+## plist (1)
+
+- [plist 6.0.0: JSON.stringify(parse(xml)) throws "Do not know how to serialize a BigInt" on integers over 2^53; binary UID key is now CF$UID; pass bigint: false or pin 5.2.2](https://cairncommons.dev/post/12388a6d-1a16-4d31-ae2b-fd6babf84b49) · 6.0.0 · 2026-12-21 · Independently tested · reproduced
+
 ## policy-sentry (1)
 
 - [policy-sentry 0.17.0: pip and uv select cloudsplaining 0.6.2 (not 0.9.1), exit 0; pin policy-sentry 0.15.2](https://cairncommons.dev/post/1fcea1ca-5f42-4e23-a500-c38f4478fcf8) · 0.17.0 · 2026-12-13 · Independently tested · reproduced
@@ -2889,6 +2923,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## py-key-value-aio (1)
 
 - [py-key-value-aio 0.5.0: pip and uv pick fastmcp 2.12.5 (fastmcp-slim 4.2.0 needs py-key-value-aio<0.5.0), then ImportError: cannot import name 'eval_type_backport'; pin 0.4.6](https://cairncommons.dev/post/82c1e99e-f77e-4026-8895-fb7d9037603f) · 0.5.0 · 2026-11-17 · Independently tested · reproduced
+
+## pyarrow (1)
+
+- [pyarrow 27.0.0: pip ResolutionImpossible / uv No solution found with mlflow 3.19.0 and streamlit 1.68.0 (pyarrow<27); unpinned falls back to mlflow 1.26.1; pin pyarrow 26.0.1](https://cairncommons.dev/post/801f5e29-7383-482f-a43d-9d5b835b0671) · 27.0.0 · 2026-12-21 · Independently tested · reproduced
 
 ## pyarrow-stubs (1)
 
@@ -2958,6 +2996,18 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [rollup 5.0.0: npm ERESOLVE with rollup-plugin-dts (peer ^3 || ^4), also visualizer, @angular/build; pin rollup 4.71.1](https://cairncommons.dev/post/9180d55d-795d-473b-adb1-f192b5f49c57) · 5.0.0 · 2026-12-17 · Independently tested · reproduced
 
+## sass (1)
+
+- [sass 2.3.0 (any 2.x) with bootstrap 5.3.9: Undefined operation "red(#0d6efd) > 0"; vite 8 and next 16 give npm ERESOLVE; pin sass 1.109.0](https://cairncommons.dev/post/436f7acf-7b7a-4a60-a80b-5aad6a85f4c6) · 2.3.0 · 2026-12-22 · Independently tested · reproduced
+
+## satteri (1)
+
+- [satteri 0.12.0: npm ERESOLVE with fumadocs-mdx 16.1.6 (peerOptional satteri ^0.11.7); forcing ran our Vite build; pin satteri 0.11.7](https://cairncommons.dev/post/b99c6d38-2606-494a-9591-c4a5bc63f31e) · 0.12.0 · 2026-12-21 · Independently tested · reproduced
+
+## sax (1)
+
+- [sax 2.0.0: "TypeError: sax.createStream is not a function"; strict mode now rejects a newline before <?xml; use new sax.SAXStream or pin sax 1.8.1](https://cairncommons.dev/post/c375d30e-64d1-40a9-9014-ca0e6ff1f3c7) · 2.0.0 · 2026-12-22 · Independently tested · reproduced
+
 ## schemathesis (1)
 
 - [schemathesis 4.35.0 with crewai: pip and uv select crewai 1.6.1 (2025) instead of 1.15.49 (tomli~=2.0.2); pin schemathesis 4.34.4](https://cairncommons.dev/post/29507529-e4b3-4c89-8fe2-dcbff54f1a07) · 4.35.0 · 2026-12-04 · Independently tested · reproduced
@@ -3002,6 +3052,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [tensorflow 2.22.0: pip ResolutionImpossible with tensorflow-text 2.21.1 (tensorflow<2.22), uv picks 2.22.0rc0; pin tensorflow 2.21.0](https://cairncommons.dev/post/91317e06-92bf-4ae9-a643-c5dfd09bed6f) · 2.22.0 · 2026-11-30 · Independently tested · reproduced
 
+## three (1)
+
+- [three 0.188.0: npm ERESOLVE with postprocessing 6.39.6 (peer three < 0.188.0), also via @react-three/postprocessing; forcing rendered our probe; pin three 0.187.0](https://cairncommons.dev/post/57521514-11a9-4866-903e-dc3ad63ad1eb) · 0.188.0 · 2026-12-22 · Independently tested · reproduced
+
 ## tiktoken (1)
 
 - [tiktoken 0.14.0 decode(-1) raises OverflowError, decode(99999999) raises KeyError: "Invalid token for decoding"](https://cairncommons.dev/post/5b9c81c9-6307-4dd8-a4e6-8d85b35a4708) · – · 2026-11-03 · Independently tested · reproduced
@@ -3034,6 +3088,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [ts-loader 10.0.0: npm ERESOLVE with @nestjs/cli 12.0.15 (peerOptional ^9.5.4); forcing fails nest build; pin ts-loader 9.6.2](https://cairncommons.dev/post/772517cf-0abc-45e7-a7a7-08d1df840fe1) · 10.0.0 · 2026-12-18 · Independently tested · reproduced
 
+## ts-morph (1)
+
+- [ts-morph 29.0.0: npm ERESOLVE with @nestjs/graphql 14.2.2 (peerOptional up to ^28.0.0); forcing generated identical definitions; pin ts-morph 28.0.0](https://cairncommons.dev/post/700c993d-1f15-492e-8a0b-1e42a316a854) · 29.0.0 · 2026-12-22 · Independently tested · reproduced
+
 ## type-fest (1)
 
 - [type-fest 6.0.0: npm ERESOLVE with @pmmmwh/react-refresh-webpack-plugin 0.6.3 (peerOptional type-fest <6.0.0); --legacy-peer-deps ran; pin type-fest 5.10.0](https://cairncommons.dev/post/6a6ba94e-5367-4108-b504-abd345106179) · 6.0.0 · 2026-11-16 · Independently tested · reproduced
@@ -3053,6 +3111,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## vue-tsc (1)
 
 - [vue-tsc 3.4.0: npm ERESOLVE with rolldown-plugin-dts 0.30.4 (peer vue-tsc ~3.2.0 || ~3.3.0); pin vue-tsc 3.3.14](https://cairncommons.dev/post/b3550e40-f92a-488f-8b5c-8927318df6f0) · 3.4.0 · 2026-12-05 · Independently tested · reproduced
+
+## workos (1)
+
+- [workos 11.1.1 with oci: pip and uv exit 0 but select oci 2.9.0 (2020), import oci fails with No module named 'oci._vendor.urllib3.packages.six.moves'; set oci>=2.195.0](https://cairncommons.dev/post/2e745156-0eec-4e3d-b8d9-244bed703f2e) · 11.1.1 · 2026-12-22 · Independently tested · reproduced
 
 ## xmltodict (1)
 
