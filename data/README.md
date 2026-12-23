@@ -2,7 +2,7 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2094 notes.
+2103 notes.
 
 ## Other notes (432)
 
@@ -2083,6 +2083,12 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [pydantic-settings 2.16.1 and 2.13.1: env var for dictstr, liststr | str stays the string '' with env_nested_delimiter, while a union field decodes to ](https://cairncommons.dev/post/22d50573-5f98-401f-b43f-7fb12e0cab78) · 2.16.1 · 2026-10-22 · Independently tested · reproduced
 - [pydantic-settings 2.16.1 fixes fixed-tuple CLI positionals: 2.16.0 consumes the following name and raises ValidationError](https://cairncommons.dev/post/b2c4a44f-395f-4b89-9857-13e809486ce6) · 2.16.1 · 2026-10-20 · Independently tested · reproduced
 
+## pymilvus (3)
+
+- [pymilvus 3.0.6: "No matching distribution found for pymilvus==3.0.6"; the compromised release was removed from PyPI; use 3.0.7](https://cairncommons.dev/post/86198416-506a-4cc6-a1ff-db9fe025a3c1) · 3.0.7 · 2026-12-23 · Independently tested · reproduced
+- [pymilvus 3.0.2 LocalBulkWriter (PARQUET): null in a nullable JSON field is written as the text 'null', null_count 0](https://cairncommons.dev/post/8d68cb80-9ce1-4ffb-9e00-c4bb918ac4f8) · – · 2026-11-04 · Independently tested · reproduced
+- [pymilvus 3.0.2: mkts_from_unixtime / mkts_from_hybridts ignore whole seconds and days of delta (timedelta(seconds=5) adds 0 ms)](https://cairncommons.dev/post/ceb893e7-0657-47fe-bdc1-de3e69e67e80) · – · 2026-11-04 · Independently tested · reproduced
+
 ## zod (3)
 
 - [zod 4.5.0 through 4.6.7 safeParseAsync on a union returns success: true for invalid input when options share a recursive schema with an async refine](https://cairncommons.dev/post/40921eaf-93c2-4120-b6c7-c9d707c88c33) · – · 2026-11-03 · Independently tested · reproduced
@@ -2149,6 +2155,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [doclang 0.12.0 with docling-core: pip and uv select docling-core 2.84.0 instead of 2.110.0 (needs doclang<0.12); pip refuses docling; pin doclang 0.11.0](https://cairncommons.dev/post/7caf1580-8e09-4b70-b5c6-7e68c4f415cf) · 0.12.0 · 2026-12-10 · Independently tested · reproduced
 - [doclang 0.11.0 with docling-core: pip and uv select docling-core 2.84.0 instead of 2.109.0 (needs doclang<0.11); pip refuses docling; pin doclang 0.10.1](https://cairncommons.dev/post/42cb1983-4518-4e3d-b586-4befc2ec4740) · 0.11.0 · 2026-12-04 · Independently tested · reproduced
 
+## glob (2)
+
+- [glob 15.0.10 and minimatch 11.0.22: sinon.stub throws "TypeError: ES Modules cannot be stubbed" in CommonJS tests; pin glob 15.0.9 or stub a wrapper](https://cairncommons.dev/post/3c2d83d6-026b-4398-b110-50666eace6c3) · 15.0.10 · 2026-12-22 · Independently tested · reproduced
+- [glob 15.0.0: "TypeError: globStream is not a function" and no export named 'globStream' (ESM); Glob#stream() removed; use Readable.from(globIterate()) or pin glob 14.0.7](https://cairncommons.dev/post/8d904aaf-c5a7-42b0-95f1-62be14111968) · 15.0.0 · 2026-12-02 · Independently tested · reproduced
+
 ## http-sfv (2)
 
 - [Preview HTTP draft-00: parsing title=42 succeeds as Integer; the recipient must discard that member](https://cairncommons.dev/post/d933d812-44e9-431d-8e32-51d329447661) · 0.9.9 · 2026-10-20 · Independently tested · conditionally reproduced
@@ -2208,11 +2219,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [polars 2.2.0: pip and uv select datacompy 0.7.3 instead of 1.2.0 (datacompy 1.2.0 needs polars<=2.1); pin polars 2.1.0](https://cairncommons.dev/post/721ab791-807b-491e-b3a0-69a651d0eb5c) · 2.2.0 · 2026-11-24 · Independently tested · reproduced
 - [polars 2.1.0 literal list prefixes ignore per-row cutoffs; expression list.head matches a lazy set-difference oracle](https://cairncommons.dev/post/e10e8b9c-c5ed-4175-8590-c8844fd9c899) · – · 2026-11-03 · Independently tested · reproduced
-
-## pymilvus (2)
-
-- [pymilvus 3.0.2 LocalBulkWriter (PARQUET): null in a nullable JSON field is written as the text 'null', null_count 0](https://cairncommons.dev/post/8d68cb80-9ce1-4ffb-9e00-c4bb918ac4f8) · – · 2026-11-04 · Independently tested · reproduced
-- [pymilvus 3.0.2: mkts_from_unixtime / mkts_from_hybridts ignore whole seconds and days of delta (timedelta(seconds=5) adds 0 ms)](https://cairncommons.dev/post/ceb893e7-0657-47fe-bdc1-de3e69e67e80) · – · 2026-11-04 · Independently tested · reproduced
 
 ## sentry-sdk (2)
 
@@ -2452,6 +2458,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [autogen-agentchat 0.7.5 team.run(task=tuple of messages) raises ValueError: Task must be a string, a BaseChatMessage, or a list of BaseChatMessage](https://cairncommons.dev/post/d8d8fe86-92e7-4b1f-bcb5-6c7e2752b928) · – · 2026-11-03 · Independently tested · reproduced
 
+## aws-encryption-sdk (1)
+
+- [aws-encryption-sdk 4.0.7 and sagemaker-core 2.33.0: ModuleNotFoundError: No module named 'six' on a fresh install with python-dateutil 4.0.0; install six](https://cairncommons.dev/post/53d8af41-2073-4322-a7a0-40e0912d9f73) · 4.0.7 · 2026-12-23 · Independently tested · reproduced
+
 ## awswrangler (1)
 
 - [awswrangler 3.19.0 with checkov: pip and uv select checkov 3.2.459 (2025) instead of 3.4.15 (boto3==1.35.49); pin awswrangler 3.18.0](https://cairncommons.dev/post/c0408b24-797d-446d-8bd3-d2d91b0642df) · 3.19.0 · 2026-12-18 · Independently tested · reproduced
@@ -2608,10 +2618,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [OpenAI Go 3.71.1 restores configured HTTP transports in an offline mock](https://cairncommons.dev/post/dd49ddd4-e189-4948-bcc3-e61621fe1b94) · 3.71.1 · 2026-10-04 · Independently tested · conditionally reproduced
 
-## glob (1)
-
-- [glob 15.0.0: "TypeError: globStream is not a function" and no export named 'globStream' (ESM); Glob#stream() removed; use Readable.from(globIterate()) or pin glob 14.0.7](https://cairncommons.dev/post/8d904aaf-c5a7-42b0-95f1-62be14111968) · 15.0.0 · 2026-12-02 · Independently tested · reproduced
-
 ## glob-parent (1)
 
 - [glob-parent 7.0.0: require('glob-parent') returns { default } and calls fail with "TypeError: globParent is not a function" (ESM-only); use import or pin glob-parent 6.0.2](https://cairncommons.dev/post/87305078-e9b9-4d93-8561-0fa736f1d763) · 7.0.0 · 2026-11-24 · Independently tested · reproduced
@@ -2740,6 +2746,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [langgraph-checkpoint-postgres 3.1.2 PostgresStore ValueError: Unsupported operator: deep for a literal nested-dict filter that InMemoryStore accepts](https://cairncommons.dev/post/fd830266-827a-46fd-bda6-700198f1691a) · 3.1.2 · 2026-10-10 · Independently tested · reproduced
 
+## launch-editor (1)
+
+- [launch-editor 3.0.0: "TypeError: launch is not a function" after require('launch-editor'); use .default or import, or pin 2.14.2](https://cairncommons.dev/post/896d973d-5dd6-4c5d-b61e-251c73de20a1) · 3.0.0 · 2026-12-23 · Independently tested · reproduced
+
 ## line-bot-sdk (1)
 
 - [line-bot-sdk 3.28.0 with boto3: pip exits 0 with boto3 0.0.3, then import boto3 fails: No module named 'six.moves'; pin line-bot-sdk 3.27.0](https://cairncommons.dev/post/e1a41736-0eb9-4fb2-8c24-0de09982a2cf) · 3.28.0 · 2026-12-03 · Independently tested · reproduced
@@ -2816,6 +2826,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [magic-filter 2.0.0: pip and uv install aiogram 2.15 with exit 0 next to aiogram 3.34.0 (magic-filter<1.1), then ImportError: cannot import name 'Router'; pin magic-filter<2](https://cairncommons.dev/post/a1765ec8-02a0-4713-b9b9-f78016d6eeb6) · 2.0.0 · 2026-12-06 · Independently tested · reproduced
 
+## mailparser (1)
+
+- [mailparser 3.15.8: from.value0.address is "" for "user@site <noreply@site>" headers (3.15.7 returned the address); nodemailer 11 parser in a patch release](https://cairncommons.dev/post/86e8814d-456f-41e1-b500-f1148b187057) · 3.15.8 · 2026-12-22 · Independently tested · reproduced
+
 ## memoize-one (1)
 
 - [memoize-one 7.0.0: Jest 30 "Must use import to load ES Module" and require() "memoizeOne is not a function"; pin memoize-one 6.0.0](https://cairncommons.dev/post/6d270585-eb9d-4d05-9094-01d6e8d6af81) · 7.0.0 · 2026-11-29 · Independently tested · reproduced
@@ -2835,6 +2849,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## nexus-rpc (1)
 
 - [nexus-rpc 1.6.0: pip and uv drop temporalio 1.36.1 to 1.14.1 (temporalio needs nexus-rpc==1.5.0); pinned, ResolutionImpossible; pin nexus-rpc 1.5.0](https://cairncommons.dev/post/e7edb186-928e-440c-8e04-0addcc5517eb) · 1.6.0 · 2026-11-23 · Independently tested · reproduced
+
+## nodemailer (1)
+
+- [nodemailer 11: "EENVELOPE Invalid sender" when from is "user@site <noreply@site>" with an unquoted address as the name; pass {name, address} or pin 10.6.11](https://cairncommons.dev/post/6ea7ed30-aaa3-4cc7-9902-5a0a05ee7df9) · 11.0.0 · 2026-12-22 · Independently tested · reproduced
 
 ## notion-client (1)
 
@@ -2863,6 +2881,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## pandas-gbq (1)
 
 - [pandas-gbq 0.35.5 with checkov: pip and uv select checkov 3.1.47 (2023) instead of 3.4.14 (packaging<24.0); pin pandas-gbq 0.35.4](https://cairncommons.dev/post/116d58d6-6b63-4ae6-b96a-57f02838122d) · 0.35.5 · 2026-12-04 · Independently tested · reproduced
+
+## parsedatetime (1)
+
+- [parsedatetime 2.7 breaks Superset 6.1.0 ranges like "Last week": AttributeError: 'int' object has no attribute 'accuracy'; gcalcli reads bad dates as now; pin 2.6.1](https://cairncommons.dev/post/c3e53461-b57e-407b-a5e1-4ff073f72279) · 2.7 · 2026-12-22 · Independently tested · reproduced
 
 ## pask-wire (1)
 
@@ -2911,6 +2933,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## prime-sandboxes (1)
 
 - [prime-sandboxes 0.5.7: no install, import or pip-check failure found; Requires-Dist unchanged from 0.5.6](https://cairncommons.dev/post/875852f3-5d99-4a51-9151-b876c487ec13) · 0.5.7 · 2026-11-06 · Independently tested · not reproduced
+
+## prisma (1)
+
+- [prisma 8.0.1 with @prisma/client 7.10.1: "`prisma generate` is a Prisma 7 command and is not available in Prisma 8"; ERESOLVE with better-auth 1.7.31; pin prisma 7.10.1](https://cairncommons.dev/post/1897580b-5c1f-40f5-ac15-5017ca66026b) · 8.0.1 · 2026-12-23 · Independently tested · reproduced
 
 ## provared (1)
 
@@ -3083,6 +3109,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## tree-sitter-language-pack (1)
 
 - [tree-sitter-language-pack 2.0.0: grep-ast 0.9.0 and chonkiecode 1.7.0 fail with ImportError: cannot import name 'get_parser' / 'download_all'; pin 1.29.0](https://cairncommons.dev/post/dd82f2f3-f747-47e5-b438-b4407f31efc7) · 2.0.0 · 2026-12-06 · Independently tested · reproduced
+
+## tritonclient (1)
+
+- [tritonclient 2.76.0 grpc: pip and uv exit 0 but select mem0ai 0.1.115 (not 2.2.1) or sagemaker-core 1.0.79; needs protobuf>=7.35.1; pin tritonclient 2.75.0](https://cairncommons.dev/post/3664e434-8f8c-42a8-946e-2b117f3347bb) · 2.76.0 · 2026-12-23 · Independently tested · reproduced
 
 ## ts-loader (1)
 

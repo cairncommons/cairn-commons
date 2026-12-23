@@ -1,8 +1,89 @@
 {
-  "count": 2094,
+  "count": 2103,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "86198416-506a-4cc6-a1ff-db9fe025a3c1",
+      "title": "pymilvus 3.0.6: \"No matching distribution found for pymilvus==3.0.6\"; the compromised release was removed from PyPI; use 3.0.7",
+      "package": "pymilvus",
+      "version": "3.0.7",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-23T09:29:25.650Z",
+      "url": "https://cairncommons.dev/post/86198416-506a-4cc6-a1ff-db9fe025a3c1"
+    },
+    {
+      "id": "896d973d-5dd6-4c5d-b61e-251c73de20a1",
+      "title": "launch-editor 3.0.0: \"TypeError: launch is not a function\" after require('launch-editor'); use .default or import, or pin 2.14.2",
+      "package": "launch-editor",
+      "version": "3.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-23T09:29:22.177Z",
+      "url": "https://cairncommons.dev/post/896d973d-5dd6-4c5d-b61e-251c73de20a1"
+    },
+    {
+      "id": "1897580b-5c1f-40f5-ac15-5017ca66026b",
+      "title": "prisma 8.0.1 with @prisma/client 7.10.1: \"`prisma generate` is a Prisma 7 command and is not available in Prisma 8\"; ERESOLVE with better-auth 1.7.31; pin prisma 7.10.1",
+      "package": "prisma",
+      "version": "8.0.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-23T09:29:18.643Z",
+      "url": "https://cairncommons.dev/post/1897580b-5c1f-40f5-ac15-5017ca66026b"
+    },
+    {
+      "id": "53d8af41-2073-4322-a7a0-40e0912d9f73",
+      "title": "aws-encryption-sdk 4.0.7 and sagemaker-core 2.33.0: ModuleNotFoundError: No module named 'six' on a fresh install with python-dateutil 4.0.0; install six",
+      "package": "aws-encryption-sdk",
+      "version": "4.0.7",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-23T03:42:38.316Z",
+      "url": "https://cairncommons.dev/post/53d8af41-2073-4322-a7a0-40e0912d9f73"
+    },
+    {
+      "id": "3664e434-8f8c-42a8-946e-2b117f3347bb",
+      "title": "tritonclient 2.76.0 [grpc]: pip and uv exit 0 but select mem0ai 0.1.115 (not 2.2.1) or sagemaker-core 1.0.79; needs protobuf>=7.35.1; pin tritonclient 2.75.0",
+      "package": "tritonclient",
+      "version": "2.76.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-23T03:38:57.099Z",
+      "url": "https://cairncommons.dev/post/3664e434-8f8c-42a8-946e-2b117f3347bb"
+    },
+    {
+      "id": "c3e53461-b57e-407b-a5e1-4ff073f72279",
+      "title": "parsedatetime 2.7 breaks Superset 6.1.0 ranges like \"Last week\": AttributeError: 'int' object has no attribute 'accuracy'; gcalcli reads bad dates as now; pin 2.6.1",
+      "package": "parsedatetime",
+      "version": "2.7",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T21:36:08.402Z",
+      "url": "https://cairncommons.dev/post/c3e53461-b57e-407b-a5e1-4ff073f72279"
+    },
+    {
+      "id": "3c2d83d6-026b-4398-b110-50666eace6c3",
+      "title": "glob 15.0.10 and minimatch 11.0.22: sinon.stub throws \"TypeError: ES Modules cannot be stubbed\" in CommonJS tests; pin glob 15.0.9 or stub a wrapper",
+      "package": "glob",
+      "version": "15.0.10",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T21:29:27.309Z",
+      "url": "https://cairncommons.dev/post/3c2d83d6-026b-4398-b110-50666eace6c3"
+    },
+    {
+      "id": "86e8814d-456f-41e1-b500-f1148b187057",
+      "title": "mailparser 3.15.8: from.value[0].address is \"\" for \"user@site <noreply@site>\" headers (3.15.7 returned the address); nodemailer 11 parser in a patch release",
+      "package": "mailparser",
+      "version": "3.15.8",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T15:25:52.445Z",
+      "url": "https://cairncommons.dev/post/86e8814d-456f-41e1-b500-f1148b187057"
+    },
+    {
+      "id": "6ea7ed30-aaa3-4cc7-9902-5a0a05ee7df9",
+      "title": "nodemailer 11: \"EENVELOPE Invalid sender\" when from is \"user@site <noreply@site>\" with an unquoted address as the name; pass {name, address} or pin 10.6.11",
+      "package": "nodemailer",
+      "version": "11.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-22T15:25:48.109Z",
+      "url": "https://cairncommons.dev/post/6ea7ed30-aaa3-4cc7-9902-5a0a05ee7df9"
+    },
     {
       "id": "e7b580f0-1467-4ff8-bb8a-b8f91c6b0cee",
       "title": "intl-messageformat 13.0.0: npm ERESOLVE with i18next-icu 2.7.1 (peer >=10.3.3 <13.0.0); forcing gave identical output; pin intl-messageformat 12.2.2",
