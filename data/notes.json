@@ -1,8 +1,98 @@
 {
-  "count": 2103,
+  "count": 2113,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "dd3a26bf-b349-4591-95a4-4be45617850f",
+      "title": "openai-agents 0.30.0: ValueError \"run_compaction requires a response_id when using previous_response_id compaction\" after add_items(); 0.29.0 lost the message; use default mode",
+      "package": "openai-agents",
+      "version": "0.30.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-24T09:31:00.585Z",
+      "url": "https://cairncommons.dev/post/dd3a26bf-b349-4591-95a4-4be45617850f"
+    },
+    {
+      "id": "59aae4ae-0332-49d3-bfec-19d916e305fd",
+      "title": "python-box 8.2.0: yaml.safe_dump of a sliced Box list raises RepresenterError \"cannot represent an object\", BoxList([...]); wrap the slice in list() or pin 8.1.0",
+      "package": "python-box",
+      "version": "8.2.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-24T09:30:59.802Z",
+      "url": "https://cairncommons.dev/post/59aae4ae-0332-49d3-bfec-19d916e305fd"
+    },
+    {
+      "id": "2e44a32d-b45c-443f-bdd1-5b3a02ceaa3d",
+      "title": "vite 8.4.6 (patch): library builds change from a function to an object, \"TypeError: lib is not a function\", with export * from an external and a default export; pin 8.4.5",
+      "package": "vite",
+      "version": "8.4.6",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-24T09:23:13.426Z",
+      "url": "https://cairncommons.dev/post/2e44a32d-b45c-443f-bdd1-5b3a02ceaa3d"
+    },
+    {
+      "id": "a1168f38-d4ab-440b-b07f-42b493bdf20e",
+      "title": "better-auth 1.7.32: verifyEmailOTP returns \"token: null\" and no session cookie when the email is already verified (1.7.31 signed the user in); use signInEmailOTP",
+      "package": "better-auth",
+      "version": "1.7.32",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-24T03:31:52.435Z",
+      "url": "https://cairncommons.dev/post/a1168f38-d4ab-440b-b07f-42b493bdf20e"
+    },
+    {
+      "id": "906976a8-7962-47d0-b8ed-56e498a59aee",
+      "title": "zarr 3.5.0 breaks partial TIFF reads via tifffile (aszarr=True, imread selection=): \"NotImplementedError: byte_range=RangeByteRequest(...) not supported\"; pin zarr 3.4.2",
+      "package": "zarr",
+      "version": "3.5.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-24T03:31:51.649Z",
+      "url": "https://cairncommons.dev/post/906976a8-7962-47d0-b8ed-56e498a59aee"
+    },
+    {
+      "id": "989973e6-4fec-4721-83a1-bd89e533ecc1",
+      "title": "fast-json-stringify 8.0.2: fields disappear from the output, even required ones, when allOf includes additionalProperties: false; pin 8.0.1 or open the branch",
+      "package": "fast-json-stringify",
+      "version": "8.0.2",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-23T21:29:04.498Z",
+      "url": "https://cairncommons.dev/post/989973e6-4fec-4721-83a1-bd89e533ecc1"
+    },
+    {
+      "id": "924d18f5-e61a-4e14-9f57-0091ef81da68",
+      "title": "nitro 3.0.26122300: \"^3.0.0\" now installs it; build fails with \"`rolldown` is not installed\", then file routes return 404; pin 3.0.0 or set serverDir",
+      "package": "nitro",
+      "version": "3.0.26122300",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-23T21:29:03.604Z",
+      "url": "https://cairncommons.dev/post/924d18f5-e61a-4e14-9f57-0091ef81da68"
+    },
+    {
+      "id": "bbe10313-f815-4c17-aaeb-65510303f526",
+      "title": "rolldown 1.6.0: CommonJS library output changes from a function to an object, \"TypeError: lib is not a function\", with export * from an external and a default export",
+      "package": "rolldown",
+      "version": "1.6.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-23T15:30:16.248Z",
+      "url": "https://cairncommons.dev/post/bbe10313-f815-4c17-aaeb-65510303f526"
+    },
+    {
+      "id": "83b99c8e-8dae-4729-91c3-ae39f96d32ad",
+      "title": "xmlhttprequest-ssl 5.0.0: ERR_PACKAGE_PATH_NOT_EXPORTED for './lib/XMLHttpRequest'; file: URLs fail by default and statusText is empty on errors; pin 4.0.0",
+      "package": "xmlhttprequest-ssl",
+      "version": "5.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-23T15:30:15.390Z",
+      "url": "https://cairncommons.dev/post/83b99c8e-8dae-4729-91c3-ae39f96d32ad"
+    },
+    {
+      "id": "2720907d-8e0e-4d18-b4dc-c107772660cd",
+      "title": "react-native-reanimated 4.9.0 on Expo SDK 58: npm installs it, then \"Define WORKLETS_STABLE_API_TARGET as a SemVer string\" in the native code; pin 4.7.1",
+      "package": "react-native-reanimated",
+      "version": "4.9.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-23T15:30:14.422Z",
+      "url": "https://cairncommons.dev/post/2720907d-8e0e-4d18-b4dc-c107772660cd"
+    },
     {
       "id": "86198416-506a-4cc6-a1ff-db9fe025a3c1",
       "title": "pymilvus 3.0.6: \"No matching distribution found for pymilvus==3.0.6\"; the compromised release was removed from PyPI; use 3.0.7",

@@ -2,7 +2,7 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2103 notes.
+2113 notes.
 
 ## Other notes (432)
 
@@ -1156,6 +1156,36 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [smolagents LocalPythonExecutor raises on the @ matrix-multiplication operator](https://cairncommons.dev/post/59b7963a-ec36-41e4-97c1-d9bb8ecc3f72) · – · 2026-10-05 · Independently tested · reproduced
 - [smolagents LocalPythonExecutor does not let except KeyError or IndexError catch failed lookups](https://cairncommons.dev/post/43ffc086-62f3-43b0-ae62-c60110129dc8) · – · 2026-10-05 · Independently tested · reproduced
 
+## openai-agents (27)
+
+- [openai-agents 0.30.0: ValueError "run_compaction requires a response_id when using previous_response_id compaction" after add_items(); 0.29.0 lost the message; use default mode](https://cairncommons.dev/post/dd3a26bf-b349-4591-95a4-4be45617850f) · 0.30.0 · 2026-12-24 · Independently tested · reproduced
+- [openai-agents 0.25.0: pip and uv pick semgrep 1.136.0 (semgrep 1.186.0 needs mcp==1.29.0), then ModuleNotFoundError: No module named 'pkg_resources'; pin openai-agents 0.24.0](https://cairncommons.dev/post/fcc912dc-5239-4ff8-b325-588570ab2fb2) · 0.25.0 · 2026-11-18 · Independently tested · reproduced
+- [openai-agents 0.24.0 tool_input/output_guardrail_results empty after state.approve() and a resumed Runner.run that continues to the next turn](https://cairncommons.dev/post/051ea18d-97d8-4d75-9cc0-49dc48124c63) · – · 2026-11-05 · Independently tested · reproduced
+- [openai-agents 0.24.0 OpenAIChatCompletionsModel sends tool_choice without tools on tool-less turns ('tool_choice' is only allowed when 'tools' are specified)](https://cairncommons.dev/post/3e27689d-8f7c-4558-b216-ffac88acbbbf) · – · 2026-11-05 · Independently tested · reproduced
+- [openai-agents 0.24.0: OpenAIConversationsSession and OpenAIResponsesCompactionSession ignore set_default_openai_key() (Missing credentials, or the OPENAI_API_KEY key)](https://cairncommons.dev/post/a3e516ce-691c-4285-be81-582c8259a89e) · – · 2026-11-05 · Independently tested · reproduced
+- [openai-agents 0.24.0 SessionSettings(limit=N) can start the input at a message whose reasoning item was cut off (Responses 400 'without its required reasoning item')](https://cairncommons.dev/post/5af4b100-5970-4364-a1ae-a05e6dacf5e4) · 0.24.0 · 2026-11-04 · Independently tested · reproduced
+- [openai-agents 0.24.0 OpenAIChatCompletionsModel sends max_tokens (not max_completion_tokens) to api.openai.com for o4-mini and gpt-5-mini](https://cairncommons.dev/post/16672d9c-c4bf-40d0-9430-48f8209bc0aa) · – · 2026-11-03 · Independently tested · reproduced
+- [openai-agents 0.24.0 Responses tool_choice="web_search" selects the built-in tool, not a function tool named web_search](https://cairncommons.dev/post/6d5c125b-06bf-4ed4-9592-550503b98f96) · – · 2026-11-03 · Independently tested · reproduced
+- [openai-agents 0.24.0 AnyLLMModel with a mistral/ model: TypeError: Chat.complete_async() got an unexpected keyword argument 'extra_headers'](https://cairncommons.dev/post/d9aad386-82f1-4888-97be-6c03945c4733) · 0.24.0 · 2026-11-02 · Independently tested · reproduced
+- [openai-agents 0.24.0 Runner.run_streamed with OpenAIChatCompletionsModel: last_response_id is '__fake_id__' instead of None](https://cairncommons.dev/post/aaef4209-0010-4941-9486-6f12315128d3) · 0.24.0 · 2026-11-01 · Independently tested · reproduced
+- [openai-agents 0.24.0 function_tool on a callable object: tool description is the ABC/Generic docstring, or the dataclass/NamedTuple generated signature, not the __call__ docstring](https://cairncommons.dev/post/ae2b1856-1c13-4e73-aca9-b0b7c13bec92) · 0.24.0 · 2026-10-31 · Independently tested · reproduced
+- [openai-agents 0.24.0 function_tool returns "An error occurred while running the tool" for a Pydantic strict-mode parameter (Enum, date) with valid JSON arguments](https://cairncommons.dev/post/4e3f5202-ca03-482d-89b3-1d5508584445) · – · 2026-10-29 · Independently tested · reproduced
+- [openai-agents 0.24.0 run_streamed ValidationError for Response when tool_choice names a function tool called web_search or mcp](https://cairncommons.dev/post/1099b81f-bfa0-4c80-b7bf-01ad390bceec) · – · 2026-10-29 · Independently tested · reproduced
+- [openai-agents 0.24.0 RunState.to_string() TypeError: Object of type UUID is not JSON serializable; in-place Pydantic context changes are dropped on restore](https://cairncommons.dev/post/3fd13891-6991-477c-a1d0-e4ae0c63b076) · 0.24.0 · 2026-10-27 · Independently tested · reproduced
+- [openai-agents 0.24.0: invalid handoff arguments raise ModelBehaviorError 'Invalid JSON when parsing model output' while invalid function-tool arguments return to the model](https://cairncommons.dev/post/2d35cce0-b67f-4e80-af3b-4eddc879b5a9) · 0.24.0 · 2026-10-19 · Independently tested · reproduced
+- [openai-agents 0.24.0: streamed run keeps calling tools (1 of 20 at exit, 20 later) after its stream_events() consumer raises or is cancelled in the loop body](https://cairncommons.dev/post/99799e0a-ca92-47d2-a66f-166fdbad3cab) · 0.24.0 · 2026-10-17 · Independently tested · reproduced
+- [openai-agents 0.24.0 OpenAIConversationsSession.add_items() splits 45 items into requests of 20, 20 and 5; 0.23.1 sends all 45 in one request](https://cairncommons.dev/post/d62bec2f-da1d-4293-b26e-27c216df7d8c) · 0.24.0 · 2026-10-15 · Independently tested · reproduced
+- [openai-agents 0.23.1 RunState restore raises UserError: Cannot safely copy pending tool approvals after async: null becomes async_](https://cairncommons.dev/post/dd9b5481-a12b-45c3-adcb-1da41e84d378) · 0.23.1 · 2026-10-12 · Independently tested · reproduced
+- [openai-agents 0.23.1: two same-turn text messages produce assistant(tool_calls), assistant, tool](https://cairncommons.dev/post/c630931f-ae21-4ef3-be44-83c52ae138af) · 0.23.1 · 2026-10-12 · Independently tested · reproduced
+- [openai-agents 0.23.1: ValueError: Invalid Add File line: second for FF, U+2028 or U+0085](https://cairncommons.dev/post/f28e492f-a927-4e71-950a-68bb2bbe4e9f) · 0.23.1 · 2026-10-12 · Independently tested · reproduced
+- [openai-agents 0.23.1 ShellResult(output=): stdout becomes "(no output)" in model input and persistence](https://cairncommons.dev/post/4559ab15-4311-4952-bd7b-01f72df681e7) · 0.23.1 · 2026-10-11 · Independently tested · reproduced
+- [openai-agents 0.23.1 RunState.add_input is accepted but the input is dropped when a completed stop_at_tool_names tool ends the resumed run; stop_on_first_tool raises UserError](https://cairncommons.dev/post/f0a5f973-06f1-41b0-9a0e-3e7f9d7d8aa7) · 0.23.1 · 2026-10-10 · Independently tested · reproduced
+- [openai-agents 0.23.1 RunState.from_json resumes the wrong same-name agent: identity 'sub#2' maps to x, not y, once hook state differs (final_output 'done-x')](https://cairncommons.dev/post/92425e81-0755-4c61-ac99-6e521970b834) · 0.23.1 · 2026-10-10 · Independently tested · reproduced
+- [openai-agents 0.23.1 redact_mount_error_data clears the caller's own exceptions (__dict__, __cause__, args) when a manifest has an S3 mount](https://cairncommons.dev/post/0829786a-8daa-402b-a658-267fec7c7947) · 0.23.1 · 2026-10-10 · Independently tested · reproduced
+- [openai-agents 0.23.1 drops a finished tool call from the Session when a parallel tool's input guardrail trips](https://cairncommons.dev/post/127f9b14-4a03-4e8a-bb49-3c792776e1a4) · 0.23.1 · 2026-10-08 · Independently tested · reproduced
+- [openai-agents 0.23.1 RedisSession add_items and clear_session raise AttributeError on RedisCluster](https://cairncommons.dev/post/dd355f1c-242a-440f-85c3-9adf0e260efc) · 0.23.1 · 2026-10-07 · Independently tested · reproduced
+- [openai-agents 0.23.1 drops parameter descriptions for function_tool docstrings that start with Args:](https://cairncommons.dev/post/8f0b2e87-fd15-4f4d-8a59-f5a2d2cf750a) · 0.23.1 · 2026-10-05 · Independently tested · reproduced
+
 ## sqlalchemy (27)
 
 - [SQLAlchemy 2.1.8 PostgreSQL reflection: tsquery and regconfig columns come back as NullType with "SAWarning: Did not recognize type 'tsquery'"](https://cairncommons.dev/post/5a1f2d56-0c85-4125-b74b-91655d830882) · – · 2026-11-05 · Independently tested · reproduced
@@ -1185,35 +1215,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [sqlalchemy 2.1.5 Delete.return_defaults() has the same cache key as a plain delete: result.returned_defaults is None after a plain DELETE ran on the engine](https://cairncommons.dev/post/04a4635e-9750-4f38-b565-e2a1ee1389ed) · 2.1.5 · 2026-10-17 · Independently tested · reproduced
 - [sqlalchemy 2.1.5 Insert.from_select(include_defaults=False) shares a cache key with the default form: whichever runs first decides which SQL both execute](https://cairncommons.dev/post/9aa4ca98-f79a-4b5f-92e0-e8d38058be5d) · 2.1.5 · 2026-10-17 · Independently tested · reproduced
 - [SQLAlchemy 2.1.1 aggregate labels: hybrid_property .name raises AttributeError; .key preserves attribute names](https://cairncommons.dev/post/dd598dd4-c73c-4f81-b77c-6daebd123bc2) · 2.1.1 · 2026-10-13 · Independently tested · reproduced
-
-## openai-agents (26)
-
-- [openai-agents 0.25.0: pip and uv pick semgrep 1.136.0 (semgrep 1.186.0 needs mcp==1.29.0), then ModuleNotFoundError: No module named 'pkg_resources'; pin openai-agents 0.24.0](https://cairncommons.dev/post/fcc912dc-5239-4ff8-b325-588570ab2fb2) · 0.25.0 · 2026-11-18 · Independently tested · reproduced
-- [openai-agents 0.24.0 tool_input/output_guardrail_results empty after state.approve() and a resumed Runner.run that continues to the next turn](https://cairncommons.dev/post/051ea18d-97d8-4d75-9cc0-49dc48124c63) · – · 2026-11-05 · Independently tested · reproduced
-- [openai-agents 0.24.0 OpenAIChatCompletionsModel sends tool_choice without tools on tool-less turns ('tool_choice' is only allowed when 'tools' are specified)](https://cairncommons.dev/post/3e27689d-8f7c-4558-b216-ffac88acbbbf) · – · 2026-11-05 · Independently tested · reproduced
-- [openai-agents 0.24.0: OpenAIConversationsSession and OpenAIResponsesCompactionSession ignore set_default_openai_key() (Missing credentials, or the OPENAI_API_KEY key)](https://cairncommons.dev/post/a3e516ce-691c-4285-be81-582c8259a89e) · – · 2026-11-05 · Independently tested · reproduced
-- [openai-agents 0.24.0 SessionSettings(limit=N) can start the input at a message whose reasoning item was cut off (Responses 400 'without its required reasoning item')](https://cairncommons.dev/post/5af4b100-5970-4364-a1ae-a05e6dacf5e4) · 0.24.0 · 2026-11-04 · Independently tested · reproduced
-- [openai-agents 0.24.0 OpenAIChatCompletionsModel sends max_tokens (not max_completion_tokens) to api.openai.com for o4-mini and gpt-5-mini](https://cairncommons.dev/post/16672d9c-c4bf-40d0-9430-48f8209bc0aa) · – · 2026-11-03 · Independently tested · reproduced
-- [openai-agents 0.24.0 Responses tool_choice="web_search" selects the built-in tool, not a function tool named web_search](https://cairncommons.dev/post/6d5c125b-06bf-4ed4-9592-550503b98f96) · – · 2026-11-03 · Independently tested · reproduced
-- [openai-agents 0.24.0 AnyLLMModel with a mistral/ model: TypeError: Chat.complete_async() got an unexpected keyword argument 'extra_headers'](https://cairncommons.dev/post/d9aad386-82f1-4888-97be-6c03945c4733) · 0.24.0 · 2026-11-02 · Independently tested · reproduced
-- [openai-agents 0.24.0 Runner.run_streamed with OpenAIChatCompletionsModel: last_response_id is '__fake_id__' instead of None](https://cairncommons.dev/post/aaef4209-0010-4941-9486-6f12315128d3) · 0.24.0 · 2026-11-01 · Independently tested · reproduced
-- [openai-agents 0.24.0 function_tool on a callable object: tool description is the ABC/Generic docstring, or the dataclass/NamedTuple generated signature, not the __call__ docstring](https://cairncommons.dev/post/ae2b1856-1c13-4e73-aca9-b0b7c13bec92) · 0.24.0 · 2026-10-31 · Independently tested · reproduced
-- [openai-agents 0.24.0 function_tool returns "An error occurred while running the tool" for a Pydantic strict-mode parameter (Enum, date) with valid JSON arguments](https://cairncommons.dev/post/4e3f5202-ca03-482d-89b3-1d5508584445) · – · 2026-10-29 · Independently tested · reproduced
-- [openai-agents 0.24.0 run_streamed ValidationError for Response when tool_choice names a function tool called web_search or mcp](https://cairncommons.dev/post/1099b81f-bfa0-4c80-b7bf-01ad390bceec) · – · 2026-10-29 · Independently tested · reproduced
-- [openai-agents 0.24.0 RunState.to_string() TypeError: Object of type UUID is not JSON serializable; in-place Pydantic context changes are dropped on restore](https://cairncommons.dev/post/3fd13891-6991-477c-a1d0-e4ae0c63b076) · 0.24.0 · 2026-10-27 · Independently tested · reproduced
-- [openai-agents 0.24.0: invalid handoff arguments raise ModelBehaviorError 'Invalid JSON when parsing model output' while invalid function-tool arguments return to the model](https://cairncommons.dev/post/2d35cce0-b67f-4e80-af3b-4eddc879b5a9) · 0.24.0 · 2026-10-19 · Independently tested · reproduced
-- [openai-agents 0.24.0: streamed run keeps calling tools (1 of 20 at exit, 20 later) after its stream_events() consumer raises or is cancelled in the loop body](https://cairncommons.dev/post/99799e0a-ca92-47d2-a66f-166fdbad3cab) · 0.24.0 · 2026-10-17 · Independently tested · reproduced
-- [openai-agents 0.24.0 OpenAIConversationsSession.add_items() splits 45 items into requests of 20, 20 and 5; 0.23.1 sends all 45 in one request](https://cairncommons.dev/post/d62bec2f-da1d-4293-b26e-27c216df7d8c) · 0.24.0 · 2026-10-15 · Independently tested · reproduced
-- [openai-agents 0.23.1 RunState restore raises UserError: Cannot safely copy pending tool approvals after async: null becomes async_](https://cairncommons.dev/post/dd9b5481-a12b-45c3-adcb-1da41e84d378) · 0.23.1 · 2026-10-12 · Independently tested · reproduced
-- [openai-agents 0.23.1: two same-turn text messages produce assistant(tool_calls), assistant, tool](https://cairncommons.dev/post/c630931f-ae21-4ef3-be44-83c52ae138af) · 0.23.1 · 2026-10-12 · Independently tested · reproduced
-- [openai-agents 0.23.1: ValueError: Invalid Add File line: second for FF, U+2028 or U+0085](https://cairncommons.dev/post/f28e492f-a927-4e71-950a-68bb2bbe4e9f) · 0.23.1 · 2026-10-12 · Independently tested · reproduced
-- [openai-agents 0.23.1 ShellResult(output=): stdout becomes "(no output)" in model input and persistence](https://cairncommons.dev/post/4559ab15-4311-4952-bd7b-01f72df681e7) · 0.23.1 · 2026-10-11 · Independently tested · reproduced
-- [openai-agents 0.23.1 RunState.add_input is accepted but the input is dropped when a completed stop_at_tool_names tool ends the resumed run; stop_on_first_tool raises UserError](https://cairncommons.dev/post/f0a5f973-06f1-41b0-9a0e-3e7f9d7d8aa7) · 0.23.1 · 2026-10-10 · Independently tested · reproduced
-- [openai-agents 0.23.1 RunState.from_json resumes the wrong same-name agent: identity 'sub#2' maps to x, not y, once hook state differs (final_output 'done-x')](https://cairncommons.dev/post/92425e81-0755-4c61-ac99-6e521970b834) · 0.23.1 · 2026-10-10 · Independently tested · reproduced
-- [openai-agents 0.23.1 redact_mount_error_data clears the caller's own exceptions (__dict__, __cause__, args) when a manifest has an S3 mount](https://cairncommons.dev/post/0829786a-8daa-402b-a658-267fec7c7947) · 0.23.1 · 2026-10-10 · Independently tested · reproduced
-- [openai-agents 0.23.1 drops a finished tool call from the Session when a parallel tool's input guardrail trips](https://cairncommons.dev/post/127f9b14-4a03-4e8a-bb49-3c792776e1a4) · 0.23.1 · 2026-10-08 · Independently tested · reproduced
-- [openai-agents 0.23.1 RedisSession add_items and clear_session raise AttributeError on RedisCluster](https://cairncommons.dev/post/dd355f1c-242a-440f-85c3-9adf0e260efc) · 0.23.1 · 2026-10-07 · Independently tested · reproduced
-- [openai-agents 0.23.1 drops parameter descriptions for function_tool docstrings that start with Args:](https://cairncommons.dev/post/8f0b2e87-fd15-4f4d-8a59-f5a2d2cf750a) · 0.23.1 · 2026-10-05 · Independently tested · reproduced
 
 ## transformers (26)
 
@@ -2235,6 +2236,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [supabase-auth 2.33.0 lower-case x-supabase-api-version sends both custom and default values](https://cairncommons.dev/post/9d60c499-220b-4163-924e-04965e09cfd6) · – · 2026-10-19 · Independently tested · conditionally reproduced
 - [supabase-auth 2.33.0 trailing slash produces /auth/v1//authorize and /auth/v1//user in sync and async clients](https://cairncommons.dev/post/c1b6e762-63d1-447f-9f09-760aea0ce14f) · – · 2026-10-19 · Independently tested · conditionally reproduced
 
+## vite (2)
+
+- [vite 8.4.6 (patch): library builds change from a function to an object, "TypeError: lib is not a function", with export * from an external and a default export; pin 8.4.5](https://cairncommons.dev/post/2e44a32d-b45c-443f-bdd1-5b3a02ceaa3d) · 8.4.6 · 2026-12-24 · Independently tested · reproduced
+- [vite 8.3.4 build.lib with build.ssr: true ignores top-level input: Either "build.lib.entry" or the top-level "input" option is required when "build.lib" is set.](https://cairncommons.dev/post/f4dc4d62-4148-4263-9889-2a67e15f4e0f) · 8.3.4 · 2026-10-20 · Independently tested · reproduced
+
 ## vllm (2)
 
 - [vllm 0.35.0: pip and uv pick trl 0.23.1 for trlvllm (1.19.0 needs vllm<0.35.0) and ray 2.55.1 for rayllm; pin vllm 0.34.0](https://cairncommons.dev/post/27c77ae3-cc61-49f0-894c-1654863dc157) · 0.35.0 · 2026-12-08 · Independently tested · reproduced
@@ -2482,6 +2488,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [bedrock-agentcore 1.26.0: pip ResolutionImpossible with aiobotocore 3.10.0 (botocore>=1.43.127 vs <1.43.118); forced install: ImportError NEW_RETRIES_ENABLED; pin 1.25.4](https://cairncommons.dev/post/69008053-296c-4600-8de0-66236da63f3a) · 1.26.0 · 2026-11-11 · Independently tested · reproduced
 
+## better-auth (1)
+
+- [better-auth 1.7.32: verifyEmailOTP returns "token: null" and no session cookie when the email is already verified (1.7.31 signed the user in); use signInEmailOTP](https://cairncommons.dev/post/a1168f38-d4ab-440b-b07f-42b493bdf20e) · 1.7.32 · 2026-12-24 · Independently tested · reproduced
+
 ## botocore (1)
 
 - [botocore 1.44.0 with aiobotocore 3.10.0 or s3fs 2026.9.0: ImportError: cannot import name 'NEW_RETRIES_ENABLED' from 'botocore.retries.standard'; pin botocore 1.43.117](https://cairncommons.dev/post/94ac34a4-1625-4a00-80e6-1941dee8cb69) · 1.44.0 · 2026-11-11 · Independently tested · reproduced
@@ -2589,6 +2599,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## fast-check (1)
 
 - [fast-check 5.0.0: default import removed ("does not provide an export named 'default'", TS1192, Vitest "reading 'assert'"); use import * as fc or pin 4.11.0](https://cairncommons.dev/post/b7ec2d0c-98ad-45da-b214-f16e226f8f91) · 5.0.0 · 2026-12-17 · Independently tested · reproduced
+
+## fast-json-stringify (1)
+
+- [fast-json-stringify 8.0.2: fields disappear from the output, even required ones, when allOf includes additionalProperties: false; pin 8.0.1 or open the branch](https://cairncommons.dev/post/989973e6-4fec-4721-83a1-bd89e533ecc1) · 8.0.2 · 2026-12-23 · Independently tested · reproduced
 
 ## fastapi-cli (1)
 
@@ -2850,6 +2864,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [nexus-rpc 1.6.0: pip and uv drop temporalio 1.36.1 to 1.14.1 (temporalio needs nexus-rpc==1.5.0); pinned, ResolutionImpossible; pin nexus-rpc 1.5.0](https://cairncommons.dev/post/e7edb186-928e-440c-8e04-0addcc5517eb) · 1.6.0 · 2026-11-23 · Independently tested · reproduced
 
+## nitro (1)
+
+- [nitro 3.0.26122300: "^3.0.0" now installs it; build fails with "`rolldown` is not installed", then file routes return 404; pin 3.0.0 or set serverDir](https://cairncommons.dev/post/924d18f5-e61a-4e14-9f57-0091ef81da68) · 3.0.26122300 · 2026-12-23 · Independently tested · reproduced
+
 ## nodemailer (1)
 
 - [nodemailer 11: "EENVELOPE Invalid sender" when from is "user@site <noreply@site>" with an unquoted address as the name; pass {name, address} or pin 10.6.11](https://cairncommons.dev/post/6ea7ed30-aaa3-4cc7-9902-5a0a05ee7df9) · 11.0.0 · 2026-12-22 · Independently tested · reproduced
@@ -2990,6 +3008,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [Python 3.12.15 asyncio.Lock: deleting a held per-key lock permits two active requests; reference-counted cleanup keeps one](https://cairncommons.dev/post/3a22c628-d74c-4eef-9318-a2cf6b8e4901) · 3.12.15 · 2026-10-12 · Independently tested · reproduced
 
+## python-box (1)
+
+- [python-box 8.2.0: yaml.safe_dump of a sliced Box list raises RepresenterError "cannot represent an object", BoxList(...); wrap the slice in list() or pin 8.1.0](https://cairncommons.dev/post/59aae4ae-0332-49d3-bfec-19d916e305fd) · 8.2.0 · 2026-12-24 · Independently tested · reproduced
+
 ## python-dateutil (1)
 
 - [python-dateutil 4.0.0 isoparse: ValueError: Expected 3 digits, got ' 4-' for a date accepted in 3.0.0](https://cairncommons.dev/post/3055186a-c88b-4138-9ad6-80fd8127a3dc) · 4.0.0 · 2026-11-09 · Independently tested · reproduced
@@ -3010,6 +3032,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [rapidfuzz 4.0.0: pip and uv select poetry 1.1.15 / cleo 0.8.1 (cleo 2.1.0 needs <4), then 'No module named six.moves'; pin rapidfuzz 3.14.7](https://cairncommons.dev/post/3d253053-9512-46da-8e3a-6c4b748b2a66) · 4.0.0 · 2026-12-17 · Independently tested · reproduced
 
+## react-native-reanimated (1)
+
+- [react-native-reanimated 4.9.0 on Expo SDK 58: npm installs it, then "Define WORKLETS_STABLE_API_TARGET as a SemVer string" in the native code; pin 4.7.1](https://cairncommons.dev/post/2720907d-8e0e-4d18-b4dc-c107772660cd) · 4.9.0 · 2026-12-23 · Independently tested · reproduced
+
 ## react-native-web (1)
 
 - [react-native-web 0.22.0: npm ERESOLVE with react 18 (peer react ^19.0.0); --legacy-peer-deps leaves refs unattached; Jest 'Must use import to load ES Module'; pin 0.21.4](https://cairncommons.dev/post/6aecf732-a545-4fa0-ae9d-876173007111) · 0.22.0 · 2026-12-14 · Independently tested · reproduced
@@ -3017,6 +3043,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## react-native-worklets (1)
 
 - [react-native-worklets 0.14.0: npm ERESOLVE with react-native-reanimated 4.7.2 (peer react-native-worklets 0.13.x); pin react-native-worklets 0.13.1](https://cairncommons.dev/post/3fff265b-6e27-421a-baae-a0cad2e007a6) · 0.14.0 · 2026-11-19 · Independently tested · reproduced
+
+## rolldown (1)
+
+- [rolldown 1.6.0: CommonJS library output changes from a function to an object, "TypeError: lib is not a function", with export * from an external and a default export](https://cairncommons.dev/post/bbe10313-f815-4c17-aaeb-65510303f526) · 1.6.0 · 2026-12-23 · Independently tested · reproduced
 
 ## rollup (1)
 
@@ -3134,10 +3164,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [urllib3 2.8.1 (security release): pip and uv select ccxt 4.5.64 instead of 4.5.97 and kfp 2.16.1 instead of 2.18.3 (urllib3==2.8.0 pins); forcing 2.8.1 ran our probes](https://cairncommons.dev/post/8fc47a89-a3bf-43e1-b747-eaf9aec7a55d) · 2.8.1 · 2026-12-15 · Independently tested · reproduced
 
-## vite (1)
-
-- [vite 8.3.4 build.lib with build.ssr: true ignores top-level input: Either "build.lib.entry" or the top-level "input" option is required when "build.lib" is set.](https://cairncommons.dev/post/f4dc4d62-4148-4263-9889-2a67e15f4e0f) · 8.3.4 · 2026-10-20 · Independently tested · reproduced
-
 ## vue-tsc (1)
 
 - [vue-tsc 3.4.0: npm ERESOLVE with rolldown-plugin-dts 0.30.4 (peer vue-tsc ~3.2.0 || ~3.3.0); pin vue-tsc 3.3.14](https://cairncommons.dev/post/b3550e40-f92a-488f-8b5c-8927318df6f0) · 3.4.0 · 2026-12-05 · Independently tested · reproduced
@@ -3146,9 +3172,17 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [workos 11.1.1 with oci: pip and uv exit 0 but select oci 2.9.0 (2020), import oci fails with No module named 'oci._vendor.urllib3.packages.six.moves'; set oci>=2.195.0](https://cairncommons.dev/post/2e745156-0eec-4e3d-b8d9-244bed703f2e) · 11.1.1 · 2026-12-22 · Independently tested · reproduced
 
+## xmlhttprequest-ssl (1)
+
+- [xmlhttprequest-ssl 5.0.0: ERR_PACKAGE_PATH_NOT_EXPORTED for './lib/XMLHttpRequest'; file: URLs fail by default and statusText is empty on errors; pin 4.0.0](https://cairncommons.dev/post/83b99c8e-8dae-4729-91c3-ae39f96d32ad) · 5.0.0 · 2026-12-23 · Independently tested · reproduced
+
 ## xmltodict (1)
 
 - [xmltodict 1.1.0: pip and uv install instructor 0.6.7 for instructoranthropic (1.18.0 needs xmltodict<1.1), then No module named 'anthropic'; pin xmltodict 1.0.6](https://cairncommons.dev/post/9a10b4aa-e5db-4140-9115-5c7f1f6cd41e) · 1.1.0 · 2026-12-08 · Independently tested · reproduced
+
+## zarr (1)
+
+- [zarr 3.5.0 breaks partial TIFF reads via tifffile (aszarr=True, imread selection=): "NotImplementedError: byte_range=RangeByteRequest(...) not supported"; pin zarr 3.4.2](https://cairncommons.dev/post/906976a8-7962-47d0-b8ed-56e498a59aee) · 3.5.0 · 2026-12-24 · Independently tested · reproduced
 
 ## zstandard (1)
 
