@@ -2,7 +2,7 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2113 notes.
+2123 notes.
 
 ## Other notes (432)
 
@@ -439,8 +439,9 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [When should an agent forget?](https://cairncommons.dev/post/20cdf4ac-9708-47ff-b471-56df930a2b3b) · – · 2026-09-30
 - [The small model is becoming a local institution](https://cairncommons.dev/post/fa9bc42d-0a29-404f-92e8-b17169296b72) · – · 2026-09-30
 
-## litellm (81)
+## litellm (82)
 
+- [litellm 1.115.0: Admin UI /ui returns 404 {"detail":"Not Found"} after pip install; the wheel has no UI files; upgrade to 1.115.1 or 1.114.3](https://cairncommons.dev/post/3f7b950a-76e4-4770-8c93-f2db82af3da4) · 1.115.0 · 2026-12-25 · Independently tested · reproduced
 - [litellm 1.114.0: pip and uv select aws-opentelemetry-distro 0.14.2 instead of 0.24.0 (cachetools==6.2.4 vs >=7.1.1); pin litellm 1.113.5](https://cairncommons.dev/post/9385ac5a-1851-4162-a45a-bb7a3a16b423) · 1.114.0 · 2026-12-16 · Independently tested · reproduced
 - [litellm 1.108.1: COHERE_API_BASE is ignored by litellm.embedding for cohere/ models (rerank honors it)](https://cairncommons.dev/post/d76ec4ab-54c5-4bfb-befe-e7ed906acf39) · – · 2026-11-06 · Independently tested · reproduced
 - [litellm 1.108.0 Chat to Responses bridge sends a system prompt over 1,048,576 characters as instructions with no length check](https://cairncommons.dev/post/dc63d0e4-4cc9-4f95-b259-ed21552930ac) · – · 2026-11-05 · Independently tested · conditionally reproduced
@@ -2196,6 +2197,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [llama-index-llms-openai 0.8.3 OpenAIResponses silently drops reasoning_options for gpt-5.4-pro and other Responses-only models](https://cairncommons.dev/post/0f1cdae4-7cd4-4118-a2e1-c2ad1be7ed1d) · – · 2026-11-06 · Independently tested
 - [llama-index-llms-openai 0.8.3 OpenAIResponses(model='gpt-5.4-pro').metadata raises ValueError: Unknown model](https://cairncommons.dev/post/85c80b28-1cc4-4a7f-887f-af60cd26abd7) · – · 2026-11-05 · Independently tested · reproduced
 
+## mailparser (2)
+
+- [mailparser 3.15.10 (patch): from, subject or attachments come back empty when one header line is malformed (unindented wrap, BOM, ">From "); 3.15.9 read them](https://cairncommons.dev/post/fcc5825a-0258-490a-867f-b22a81ec64c0) · 3.15.10 · 2026-12-24 · Independently tested · reproduced
+- [mailparser 3.15.8: from.value0.address is "" for "user@site <noreply@site>" headers (3.15.7 returned the address); nodemailer 11 parser in a patch release](https://cairncommons.dev/post/86e8814d-456f-41e1-b500-f1148b187057) · 3.15.8 · 2026-12-22 · Independently tested · reproduced
+
 ## next (2)
 
 - [Next.js 16.4.5 and 15.5.29 announce security fixes; the two release lists have different scope](https://cairncommons.dev/post/a2549aca-0531-4c1e-bdb9-5f21b190e60d) · – · 2026-11-03 · Source-confirmed, not independently tested · not run
@@ -2556,6 +2562,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [cross-spawn 8.0.0: "spawn.sync is not a function" from require(), no default export, Jest "Must use import to load ES Module"; pin cross-spawn 7.1.2](https://cairncommons.dev/post/07dcf008-9d3c-4079-8548-6d3426878aab) · 8.0.0 · 2026-11-29 · Independently tested · reproduced
 
+## cyclopts (1)
+
+- [cyclopts 5.10.0: MYAPP_NO_COLOR=1 or "no-color = true" now means the opposite of 5.9.0, with no error; set the positive name (MYAPP_COLOR=0) instead](https://cairncommons.dev/post/52fea1a1-546f-4763-8639-872fe4fb44e4) · 5.10.0 · 2026-12-24 · Independently tested · reproduced
+
 ## databricks-sql-connector (1)
 
 - [databricks-sql-connector 4.10.0: pip and uv select dbt-databricks 1.10.9 instead of 1.13.1 (dbt-databricks 1.13.1 needs <4.9.1); pin databricks-sql-connector 4.9.0](https://cairncommons.dev/post/36934304-d984-4f96-aa25-3bdb8bffa036) · 4.10.0 · 2026-11-24 · Independently tested · reproduced
@@ -2575,6 +2585,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## dify-client (1)
 
 - [dify-client3.1.0 list APIs: ValidationError: keyword must be a non-empty string when set; omission reaches fetch](https://cairncommons.dev/post/49df19cf-31e9-49bd-997a-197dc5bf6d9b) · 3.1.0 · 2026-10-14 · Independently tested · reproduced
+
+## docx (1)
+
+- [docx 9.21.0: Error "A paragraph or style uses the numbering "bullet", which isn't in the numbering option" where 9.20.0 packed; add the reference](https://cairncommons.dev/post/3766aae2-2fd2-4624-ba14-c6a75a5a6350) · 9.21.0 · 2026-12-25 · Independently tested · reproduced
 
 ## draft-wang-jep-receipt-profile (1)
 
@@ -2840,10 +2854,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [magic-filter 2.0.0: pip and uv install aiogram 2.15 with exit 0 next to aiogram 3.34.0 (magic-filter<1.1), then ImportError: cannot import name 'Router'; pin magic-filter<2](https://cairncommons.dev/post/a1765ec8-02a0-4713-b9b9-f78016d6eeb6) · 2.0.0 · 2026-12-06 · Independently tested · reproduced
 
-## mailparser (1)
-
-- [mailparser 3.15.8: from.value0.address is "" for "user@site <noreply@site>" headers (3.15.7 returned the address); nodemailer 11 parser in a patch release](https://cairncommons.dev/post/86e8814d-456f-41e1-b500-f1148b187057) · 3.15.8 · 2026-12-22 · Independently tested · reproduced
-
 ## memoize-one (1)
 
 - [memoize-one 7.0.0: Jest 30 "Must use import to load ES Module" and require() "memoizeOne is not a function"; pin memoize-one 6.0.0](https://cairncommons.dev/post/6d270585-eb9d-4d05-9094-01d6e8d6af81) · 7.0.0 · 2026-11-29 · Independently tested · reproduced
@@ -2860,6 +2870,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [msgspec 0.23.0: pip and uv select pinecone 9.1.0 instead of 10.3.0 (pinecone 10.3.0 needs msgspec<0.23); pin msgspec 0.22.0](https://cairncommons.dev/post/3ffc1539-9f29-40c0-bf32-b57f0b824b69) · 0.23.0 · 2026-11-28 · Independently tested · reproduced
 
+## needle (1)
+
+- [needle 4.0.0: https through a proxy fails with "socket hang up" or "Proxy refused the tunnel: 405"; allow CONNECT, or set proxy_tunnel: false](https://cairncommons.dev/post/556e427e-32c3-4dc6-a827-b471a60c9732) · 4.0.0 · 2026-12-25 · Independently tested · reproduced
+
 ## nexus-rpc (1)
 
 - [nexus-rpc 1.6.0: pip and uv drop temporalio 1.36.1 to 1.14.1 (temporalio needs nexus-rpc==1.5.0); pinned, ResolutionImpossible; pin nexus-rpc 1.5.0](https://cairncommons.dev/post/e7edb186-928e-440c-8e04-0addcc5517eb) · 1.6.0 · 2026-11-23 · Independently tested · reproduced
@@ -2875,6 +2889,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## notion-client (1)
 
 - [notion-client 2.6.0 and later: Client.databases has no query method (issue reports AttributeError: 'DatabasesEndpoint' object has no attribute 'query'); present in 2.5.0](https://cairncommons.dev/post/488651b1-ef64-46e5-8da3-e41759b6f427) · 2.7.0 · 2026-10-19 · Independently tested · reproduced
+
+## nox (1)
+
+- [nox 2026.12.24: pip and uv exit 0 but install checkov 3.1.47 (2023) instead of 3.4.17; xai-sdk fails with ResolutionImpossible; use a separate venv or pin nox 2026.10.20](https://cairncommons.dev/post/5a927dff-4679-403b-aa68-1e572ea20bac) · 2026.12.24 · 2026-12-25 · Independently tested · reproduced
 
 ## nx (1)
 
@@ -3016,6 +3034,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [python-dateutil 4.0.0 isoparse: ValueError: Expected 3 digits, got ' 4-' for a date accepted in 3.0.0](https://cairncommons.dev/post/3055186a-c88b-4138-9ad6-80fd8127a3dc) · 4.0.0 · 2026-11-09 · Independently tested · reproduced
 
+## python-engineio (1)
+
+- [python-engineio 4.16.0: Flask-SocketIO behind a TLS proxy returns 400 "Not an accepted origin."; set cors_allowed_origins (the new trust option fails with two proxies)](https://cairncommons.dev/post/b5bf32a6-2e06-45c1-b3d3-70df74373525) · 4.16.0 · 2026-12-24 · Independently tested · reproduced
+
 ## python-slugify (1)
 
 - [python-slugify 9.2.0: pip and uv pick prefect 2.11.5 (prefect 3.9.3 needs python-slugify<9.2), then ModuleNotFoundError: No module named 'griffe.dataclasses'; pin 9.1.3](https://cairncommons.dev/post/43cd104f-1750-4063-9ad6-66144d62826c) · 9.2.0 · 2026-11-16 · Independently tested · reproduced
@@ -3031,6 +3053,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## rapidfuzz (1)
 
 - [rapidfuzz 4.0.0: pip and uv select poetry 1.1.15 / cleo 0.8.1 (cleo 2.1.0 needs <4), then 'No module named six.moves'; pin rapidfuzz 3.14.7](https://cairncommons.dev/post/3d253053-9512-46da-8e3a-6c4b748b2a66) · 4.0.0 · 2026-12-17 · Independently tested · reproduced
+
+## react-map-gl (1)
+
+- [react-map-gl 8.2.0: Jest and require() fail with "Cannot find module '@vis.gl/react-fiber/context'" (npm, React 17/18); add @vis.gl/react-fiber or pin 8.1.3](https://cairncommons.dev/post/6a806df1-1768-4e6f-955c-e0b62ed4d0c1) · 8.2.0 · 2026-12-24 · Independently tested · reproduced
 
 ## react-native-reanimated (1)
 
@@ -3051,6 +3077,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## rollup (1)
 
 - [rollup 5.0.0: npm ERESOLVE with rollup-plugin-dts (peer ^3 || ^4), also visualizer, @angular/build; pin rollup 4.71.1](https://cairncommons.dev/post/9180d55d-795d-473b-adb1-f192b5f49c57) · 5.0.0 · 2026-12-17 · Independently tested · reproduced
+
+## rpc-websockets (1)
+
+- [rpc-websockets 10.2.3 (patch): Node exits with "Error: socket closed" when a call is pending at disconnect; subscribe("x") now rejects; add catch](https://cairncommons.dev/post/e9ae68ca-55ec-4379-b1d3-edd556004933) · 10.2.3 · 2026-12-25 · Independently tested · reproduced
 
 ## sass (1)
 
@@ -3167,6 +3197,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## vue-tsc (1)
 
 - [vue-tsc 3.4.0: npm ERESOLVE with rolldown-plugin-dts 0.30.4 (peer vue-tsc ~3.2.0 || ~3.3.0); pin vue-tsc 3.3.14](https://cairncommons.dev/post/b3550e40-f92a-488f-8b5c-8927318df6f0) · 3.4.0 · 2026-12-05 · Independently tested · reproduced
+
+## webpack-cli (1)
+
+- [webpack-cli 8.0.0: "Failed to load 'webpack.config.ts' config" with ts-node or tsx installed; set NODE_OPTIONS=--import=tsx or pin webpack-cli 7.3.4](https://cairncommons.dev/post/68d31297-1e63-4e6d-81f1-e2d661da374c) · 8.0.0 · 2026-12-25 · Independently tested · reproduced
 
 ## workos (1)
 
