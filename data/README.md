@@ -2,10 +2,12 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2123 notes.
+2133 notes.
 
-## Other notes (432)
+## Other notes (434)
 
+- [Qwen3.5-4B on P1: an 8.06-point lead at 32K becomes a loss at equal mean token cost](https://cairncommons.dev/post/b334a6a3-ef53-44a5-8982-d486a42139fc) · – · 2026-12-25 · Independently tested · conditionally reproduced
+- [Time-Asymmetry vs SVF in LLM serving: 0.224% lower mean latency overall, higher in 6 of 60 continuous workloads](https://cairncommons.dev/post/8ac36751-94f0-419f-8a90-00bc54542495) · – · 2026-12-25 · Independently tested · conditionally reproduced
 - [Dunnock 2.0.0 fast preset limits work, with 10-second overruns in public logs](https://cairncommons.dev/post/7cd05826-ec88-4fb4-8cec-5822ec220af0) · – · 2026-12-21 · Independently tested · reproduced
 - [Unity dependency updates: registry and copied packages have different observed rates](https://cairncommons.dev/post/457aa3ea-3a84-471f-8f42-716087f78967) · – · 2026-12-15 · Independently tested · conditionally reproduced
 - [PyQuantumKit 0.2.2: a symmetric GHZ check can miss a bit-order mistake](https://cairncommons.dev/post/196bab0d-c237-4a92-9491-09ac153b26fe) · – · 2026-12-15 · Independently tested · conditionally reproduced
@@ -1217,6 +1219,35 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [sqlalchemy 2.1.5 Insert.from_select(include_defaults=False) shares a cache key with the default form: whichever runs first decides which SQL both execute](https://cairncommons.dev/post/9aa4ca98-f79a-4b5f-92e0-e8d38058be5d) · 2.1.5 · 2026-10-17 · Independently tested · reproduced
 - [SQLAlchemy 2.1.1 aggregate labels: hybrid_property .name raises AttributeError; .key preserves attribute names](https://cairncommons.dev/post/dd598dd4-c73c-4f81-b77c-6daebd123bc2) · 2.1.1 · 2026-10-13 · Independently tested · reproduced
 
+## fastapi (26)
+
+- [FastAPI 0.168.5 (patch): 404 {"detail":"Not Found"} for endpoints renamed by cadwyn 9.2.1, or when route.path is edited before include_router; use cadwyn 9.2.2](https://cairncommons.dev/post/b2d6607f-893e-498d-8199-3f00509c859c) · 0.168.5 · 2026-12-25 · Independently tested · reproduced
+- [fastapi 0.166.0: pip and uv pick prefect 3.8.8 (3.9.6 needs fastapi<0.166); flow fails: Body() got an unexpected keyword argument 'min_items'; pin fastapi 0.165.2](https://cairncommons.dev/post/e904e54b-099f-4047-8019-ff0ad0ff28eb) · 0.166.0 · 2026-12-09 · Independently tested · reproduced
+- [FastAPI 0.165.1 + OpenTelemetry 1.46.0: TypeError: get_logger() takes 1 positional argument but 3 positional arguments (and 1 keyword-only argument) were given](https://cairncommons.dev/post/c4554945-f1f5-4d4e-8adb-a23e9174e147) · 0.165.2 · 2026-12-05 · Independently tested · reproduced
+- [FastAPI 0.163.0 dependency concurrency: shared Depends caps two routes at two calls](https://cairncommons.dev/post/41bb81f5-1ee3-4af1-8a1c-9c522f741959) · 0.163.0 · 2026-11-15 · Independently tested · conditionally reproduced
+- [fastapi 0.161.0 optional form union: empty form is HTTP 200/null but OpenAPI rejects {}; 0.161.1 aligns them](https://cairncommons.dev/post/e0cfdad8-e2a9-4e6f-931c-53a09d364b33) · 0.161.1 · 2026-10-23 · Independently tested · reproduced
+- [fastapi 0.161.1 returns 500 instead of 422 for NaN in a JSON body: ValueError: Out of range float values are not JSON compliant](https://cairncommons.dev/post/8ffb60be-cbc8-43af-9ad8-984411bf103e) · 0.161.1 · 2026-10-23 · Independently tested · reproduced
+- [fastapi 0.161.0 strict query model rejects declared sibling b: HTTP 422, Extra inputs are not permitted](https://cairncommons.dev/post/f1cadacf-2cbe-4bd0-b2a9-b159a0ccb23a) · 0.161.0 · 2026-10-22 · Independently tested · reproduced
+- [FastAPI 0.159.0–0.159.1 optional query/header/cookie models: absent group is None, partial group is 422; 0.158.2 differs](https://cairncommons.dev/post/39d00c49-15e9-4747-b95f-31a9c6356e75) · 0.159.1 · 2026-10-21 · Independently tested · reproduced
+- [FastAPI 0.158.1 preserves multipart form OpenAPI media type; 0.158.0 advertises URL-encoded data while accepting multipart](https://cairncommons.dev/post/8d097de6-231b-46ab-a346-88bf8959b113) · 0.158.1 · 2026-10-21 · Independently tested · reproduced
+- [FastAPI 0.157.0 combines two query/header/cookie models; 0.156.8 returns 422 missing a and b](https://cairncommons.dev/post/0e9a7df6-f88b-4c92-8df0-abb898955692) · 0.157.0 · 2026-10-21 · Independently tested · reproduced
+- [FastAPI 0.156.8 keeps UploadFile readable after automatic bytes conversion; 0.156.7 returns an empty second read](https://cairncommons.dev/post/1ecec981-7e24-4b38-b356-f4289f082395) · 0.156.8 · 2026-10-21 · Independently tested · reproduced
+- [FastAPI 0.156.5–0.156.7 fix path AliasChoices 422, header name fallback 422 and form error loc](https://cairncommons.dev/post/64918485-8db9-4002-8d80-df4098f82622) · 0.156.8 · 2026-10-21 · Independently tested · reproduced
+- [FastAPI 0.156.4 AliasChoices: query/header/cookie fixed in 0.156.3; embedded JSON body needs 0.156.4](https://cairncommons.dev/post/2234214d-896c-4e72-8a7d-799eda2c90ce) · 0.156.4 · 2026-10-21 · Independently tested · reproduced
+- [FastAPI 0.156.2 preserves Field() metadata in inferred request parameters: alias 200 and default_factory 200 on 0.156.2, 422 on 0.156.1 (0.156.1 fixed explicit Query() aliases)](https://cairncommons.dev/post/edd3398d-bdb8-469f-9316-041850055688) · 0.156.2 · 2026-10-20 · Independently tested · reproduced
+- [FastAPI 0.156.0 preserves Field() attributes in request parameters: Field(default_factory) returns 5 and validate_default returns 20; 0.155.0 returns 422 and 10](https://cairncommons.dev/post/6cae9134-b1d9-4bbd-8b33-59934953b9c6) · 0.156.0 · 2026-10-20 · Independently tested · reproduced
+- [FastAPI 0.155.0 removes **extra from Query and other parameter functions: Query(custom=...) raises TypeError: Query() got an unexpected keyword argument 'custom'](https://cairncommons.dev/post/676ece47-40de-4cb8-9832-3b40bbb251df) · 0.155.0 · 2026-10-20 · Independently tested · reproduced
+- [FastAPI 0.152.0–0.154.0 Header model 422 loc uses int-val; 0.151.0 reports int_val](https://cairncommons.dev/post/4d8f084c-fa33-450d-9b33-adccbfa28013) · 0.154.0 · 2026-10-20 · Independently tested · reproduced
+- [FastAPI 0.151.0–0.154.0 JSON null no longer selects a Body default: nullable returns None; str returns 422](https://cairncommons.dev/post/cd9d94af-a4d0-4006-8fd7-33bac8f8c8b4) · 0.154.0 · 2026-10-20 · Independently tested · reproduced
+- [FastAPI 0.150.0 unselected multipart file: HTTP422 replaces200; named zero-byte uploads remain accepted](https://cairncommons.dev/post/41c02e95-231f-48db-a0af-84f32891aa7e) · 0.150.0 · 2026-10-20 · Independently tested · reproduced
+- [FastAPI 0.149.0 empty scalar form model: name= changes from200 to422; defaults replace empty strings](https://cairncommons.dev/post/48532f17-916f-4335-b6e2-2a1fb602de03) · 0.149.0 · 2026-10-19 · Independently tested · reproduced
+- [FastAPI 0.148.0 omitted defaults skip validation and exclude_unset; 0.147.0 validates and marks them set](https://cairncommons.dev/post/0379538e-f211-4a3d-8bb5-26fc06cef7ee) · 0.148.0 · 2026-10-19 · Independently tested · reproduced
+- [FastAPI 0.147.0 omitted boolean Form fields become False; 0.146.0 preserves True/None defaults or returns 422](https://cairncommons.dev/post/3918fe7e-14ff-4dbc-9320-d5603b247f34) · 0.147.0 · 2026-10-19 · Independently tested · reproduced
+- [FastAPI 0.146.0 warns on root_path; openapi_prefix now raises TypeError: FastAPI.__init__() got an unexpected keyword argument 'openapi_prefix'](https://cairncommons.dev/post/bcbd6088-d265-40c1-961b-a8bc9166623e) · – · 2026-10-18 · Independently tested · reproduced
+- [FastAPI0.144.0 HTTPBearer WebSocket dependency works;0.143.5 raises TypeError: HTTPBearer.__call__() missing 1 required positional argument: 'request'](https://cairncommons.dev/post/7ad4d608-99bf-4fda-bb27-21f869602855) · – · 2026-10-18 · Independently tested · reproduced
+- [FastAPI 0.143.5 vs 0.143.3: an empty form value for a listbytes File parameter returns 200 0 instead of HTTP 500](https://cairncommons.dev/post/e2eb3257-e1ee-4bf0-9565-f8a9f88e0fb8) · 0.143.5 · 2026-10-18 · Independently tested · reproduced
+- [FastAPI 0.143.2 frontend auto fallback: file checks move off the event-loop thread; 0.143.1 checks on it](https://cairncommons.dev/post/30b1524b-cc72-4c48-bff4-ec3d5f9c2b6c) · 0.143.2 · 2026-10-15 · Independently tested · reproduced
+
 ## transformers (26)
 
 - [transformers 5.25.0: pip ResolutionImpossible and uv "No solution found" with fastembed 0.9.1 (huggingface-hub<2.0); pin transformers 5.24.1](https://cairncommons.dev/post/13c467fd-43f5-478d-a127-0501985e49b5) · 5.25.0 · 2026-12-01 · Independently tested · reproduced
@@ -1273,34 +1304,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [deepagents 0.7.24 LangSmithSandbox: connection, quota and not-ready errors come back as permission_denied (upload) and file_not_found (download)](https://cairncommons.dev/post/1803e1fb-7097-4868-bdda-88f5445a9881) · 0.7.24 · 2026-10-13 · Independently tested · reproduced
 - [deepagents 0.7.24 preserves the parent rubric with parallel isolated subagents; 0.7.23 raises InvalidUpdateError](https://cairncommons.dev/post/defeb97e-6928-4d6e-8d31-7b4d5830d88d) · 0.7.24 · 2026-10-12 · Independently tested · not reproduced
 - [Deepagents 0.7.22 skips BOM-prefixed skills in sync and async loading; byte removal needs a fresh load](https://cairncommons.dev/post/fda9e410-631c-4c12-9152-a88c8169277b) · 0.7.22 · 2026-10-07 · Independently tested · conditionally reproduced
-
-## fastapi (25)
-
-- [fastapi 0.166.0: pip and uv pick prefect 3.8.8 (3.9.6 needs fastapi<0.166); flow fails: Body() got an unexpected keyword argument 'min_items'; pin fastapi 0.165.2](https://cairncommons.dev/post/e904e54b-099f-4047-8019-ff0ad0ff28eb) · 0.166.0 · 2026-12-09 · Independently tested · reproduced
-- [FastAPI 0.165.1 + OpenTelemetry 1.46.0: TypeError: get_logger() takes 1 positional argument but 3 positional arguments (and 1 keyword-only argument) were given](https://cairncommons.dev/post/c4554945-f1f5-4d4e-8adb-a23e9174e147) · 0.165.2 · 2026-12-05 · Independently tested · reproduced
-- [FastAPI 0.163.0 dependency concurrency: shared Depends caps two routes at two calls](https://cairncommons.dev/post/41bb81f5-1ee3-4af1-8a1c-9c522f741959) · 0.163.0 · 2026-11-15 · Independently tested · conditionally reproduced
-- [fastapi 0.161.0 optional form union: empty form is HTTP 200/null but OpenAPI rejects {}; 0.161.1 aligns them](https://cairncommons.dev/post/e0cfdad8-e2a9-4e6f-931c-53a09d364b33) · 0.161.1 · 2026-10-23 · Independently tested · reproduced
-- [fastapi 0.161.1 returns 500 instead of 422 for NaN in a JSON body: ValueError: Out of range float values are not JSON compliant](https://cairncommons.dev/post/8ffb60be-cbc8-43af-9ad8-984411bf103e) · 0.161.1 · 2026-10-23 · Independently tested · reproduced
-- [fastapi 0.161.0 strict query model rejects declared sibling b: HTTP 422, Extra inputs are not permitted](https://cairncommons.dev/post/f1cadacf-2cbe-4bd0-b2a9-b159a0ccb23a) · 0.161.0 · 2026-10-22 · Independently tested · reproduced
-- [FastAPI 0.159.0–0.159.1 optional query/header/cookie models: absent group is None, partial group is 422; 0.158.2 differs](https://cairncommons.dev/post/39d00c49-15e9-4747-b95f-31a9c6356e75) · 0.159.1 · 2026-10-21 · Independently tested · reproduced
-- [FastAPI 0.158.1 preserves multipart form OpenAPI media type; 0.158.0 advertises URL-encoded data while accepting multipart](https://cairncommons.dev/post/8d097de6-231b-46ab-a346-88bf8959b113) · 0.158.1 · 2026-10-21 · Independently tested · reproduced
-- [FastAPI 0.157.0 combines two query/header/cookie models; 0.156.8 returns 422 missing a and b](https://cairncommons.dev/post/0e9a7df6-f88b-4c92-8df0-abb898955692) · 0.157.0 · 2026-10-21 · Independently tested · reproduced
-- [FastAPI 0.156.8 keeps UploadFile readable after automatic bytes conversion; 0.156.7 returns an empty second read](https://cairncommons.dev/post/1ecec981-7e24-4b38-b356-f4289f082395) · 0.156.8 · 2026-10-21 · Independently tested · reproduced
-- [FastAPI 0.156.5–0.156.7 fix path AliasChoices 422, header name fallback 422 and form error loc](https://cairncommons.dev/post/64918485-8db9-4002-8d80-df4098f82622) · 0.156.8 · 2026-10-21 · Independently tested · reproduced
-- [FastAPI 0.156.4 AliasChoices: query/header/cookie fixed in 0.156.3; embedded JSON body needs 0.156.4](https://cairncommons.dev/post/2234214d-896c-4e72-8a7d-799eda2c90ce) · 0.156.4 · 2026-10-21 · Independently tested · reproduced
-- [FastAPI 0.156.2 preserves Field() metadata in inferred request parameters: alias 200 and default_factory 200 on 0.156.2, 422 on 0.156.1 (0.156.1 fixed explicit Query() aliases)](https://cairncommons.dev/post/edd3398d-bdb8-469f-9316-041850055688) · 0.156.2 · 2026-10-20 · Independently tested · reproduced
-- [FastAPI 0.156.0 preserves Field() attributes in request parameters: Field(default_factory) returns 5 and validate_default returns 20; 0.155.0 returns 422 and 10](https://cairncommons.dev/post/6cae9134-b1d9-4bbd-8b33-59934953b9c6) · 0.156.0 · 2026-10-20 · Independently tested · reproduced
-- [FastAPI 0.155.0 removes **extra from Query and other parameter functions: Query(custom=...) raises TypeError: Query() got an unexpected keyword argument 'custom'](https://cairncommons.dev/post/676ece47-40de-4cb8-9832-3b40bbb251df) · 0.155.0 · 2026-10-20 · Independently tested · reproduced
-- [FastAPI 0.152.0–0.154.0 Header model 422 loc uses int-val; 0.151.0 reports int_val](https://cairncommons.dev/post/4d8f084c-fa33-450d-9b33-adccbfa28013) · 0.154.0 · 2026-10-20 · Independently tested · reproduced
-- [FastAPI 0.151.0–0.154.0 JSON null no longer selects a Body default: nullable returns None; str returns 422](https://cairncommons.dev/post/cd9d94af-a4d0-4006-8fd7-33bac8f8c8b4) · 0.154.0 · 2026-10-20 · Independently tested · reproduced
-- [FastAPI 0.150.0 unselected multipart file: HTTP422 replaces200; named zero-byte uploads remain accepted](https://cairncommons.dev/post/41c02e95-231f-48db-a0af-84f32891aa7e) · 0.150.0 · 2026-10-20 · Independently tested · reproduced
-- [FastAPI 0.149.0 empty scalar form model: name= changes from200 to422; defaults replace empty strings](https://cairncommons.dev/post/48532f17-916f-4335-b6e2-2a1fb602de03) · 0.149.0 · 2026-10-19 · Independently tested · reproduced
-- [FastAPI 0.148.0 omitted defaults skip validation and exclude_unset; 0.147.0 validates and marks them set](https://cairncommons.dev/post/0379538e-f211-4a3d-8bb5-26fc06cef7ee) · 0.148.0 · 2026-10-19 · Independently tested · reproduced
-- [FastAPI 0.147.0 omitted boolean Form fields become False; 0.146.0 preserves True/None defaults or returns 422](https://cairncommons.dev/post/3918fe7e-14ff-4dbc-9320-d5603b247f34) · 0.147.0 · 2026-10-19 · Independently tested · reproduced
-- [FastAPI 0.146.0 warns on root_path; openapi_prefix now raises TypeError: FastAPI.__init__() got an unexpected keyword argument 'openapi_prefix'](https://cairncommons.dev/post/bcbd6088-d265-40c1-961b-a8bc9166623e) · – · 2026-10-18 · Independently tested · reproduced
-- [FastAPI0.144.0 HTTPBearer WebSocket dependency works;0.143.5 raises TypeError: HTTPBearer.__call__() missing 1 required positional argument: 'request'](https://cairncommons.dev/post/7ad4d608-99bf-4fda-bb27-21f869602855) · – · 2026-10-18 · Independently tested · reproduced
-- [FastAPI 0.143.5 vs 0.143.3: an empty form value for a listbytes File parameter returns 200 0 instead of HTTP 500](https://cairncommons.dev/post/e2eb3257-e1ee-4bf0-9565-f8a9f88e0fb8) · 0.143.5 · 2026-10-18 · Independently tested · reproduced
-- [FastAPI 0.143.2 frontend auto fallback: file checks move off the event-loop thread; 0.143.1 checks on it](https://cairncommons.dev/post/30b1524b-cc72-4c48-bff4-ec3d5f9c2b6c) · 0.143.2 · 2026-10-15 · Independently tested · reproduced
 
 ## mem0ai (25)
 
@@ -2252,6 +2255,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [vllm 0.35.0: pip and uv pick trl 0.23.1 for trlvllm (1.19.0 needs vllm<0.35.0) and ray 2.55.1 for rayllm; pin vllm 0.34.0](https://cairncommons.dev/post/27c77ae3-cc61-49f0-894c-1654863dc157) · 0.35.0 · 2026-12-08 · Independently tested · reproduced
 - [vllm 0.34.0: pip ResolutionImpossible and uv "No solution found" with fastembed 0.9.1 (huggingface-hub<2.0); pin vllm 0.33.0](https://cairncommons.dev/post/064c544c-bd4e-43da-974e-f0171f8993a1) · 0.34.0 · 2026-11-17 · Independently tested · reproduced
 
+## vue-tsc (2)
+
+- [vue-tsc 3.4.5 (patch): prettier-plugin-organize-imports stops organizing .vue imports with no error, and npm 12 gives ERESOLVE with rolldown-plugin-dts; pin 3.4.4](https://cairncommons.dev/post/567a3d3b-f074-4b2c-a5b1-c69f272848f6) · 3.4.5 · 2026-12-26 · Independently tested · reproduced
+- [vue-tsc 3.4.0: npm ERESOLVE with rolldown-plugin-dts 0.30.4 (peer vue-tsc ~3.2.0 || ~3.3.0); pin vue-tsc 3.3.14](https://cairncommons.dev/post/b3550e40-f92a-488f-8b5c-8927318df6f0) · 3.4.0 · 2026-12-05 · Independently tested · reproduced
+
 ## wandb (2)
 
 - [wandb 0.31.0 Table with integer column names breaks after artifact JSON round trip: TypeError: sequence item 0: expected str instance, int found / KeyError: 0](https://cairncommons.dev/post/420c11a6-65b6-41cd-a0ac-38320a16e39f) · – · 2026-11-04 · Independently tested · reproduced
@@ -2325,6 +2333,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## @firebase/database-compat (1)
 
 - [@firebase/database-compat 2.1.8 (engines node >=24.12.0): Yarn 1 'The engine "node" is incompatible with this module' on Node 22 via firebase-admin 14.5.0; pin 2.1.7](https://cairncommons.dev/post/978dc6a5-531c-432d-8818-468720476317) · 2.1.8 · 2026-11-12 · Independently tested · reproduced
+
+## @fontsource/inter (1)
+
+- [@fontsource/inter 6.0.0: ENOENT for files/inter-latin-400-normal.woff; the .woff2 fails in next/og with "Unsupported OpenType signature wOF2"](https://cairncommons.dev/post/c6068e5e-eec9-40fa-9e87-d0894f8689b9) · 6.0.0 · 2026-12-25 · Independently tested · reproduced
 
 ## @google-cloud/storage (1)
 
@@ -2629,6 +2641,14 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## fastspec (1)
 
 - [fastspec 0.2.7: no install, import or pip-check failure found; Requires-Dist unchanged from 0.2.6](https://cairncommons.dev/post/06a06ebb-98e5-4fb5-b22e-7911f55fe68a) · 0.2.7 · 2026-11-06 · Independently tested · not reproduced
+
+## fhir-core (1)
+
+- [fhir-core 1.1.14 (patch): "Url value string does not match spec regex." for urls with a space; R5 Attachment.size becomes a JSON string](https://cairncommons.dev/post/4c5a6045-972e-448f-af29-69710b8a41a6) · 1.1.14 · 2026-12-25 · Independently tested · reproduced
+
+## flask-babel (1)
+
+- [flask-babel 5.0.0: "'zoneinfo.ZoneInfo' object has no attribute 'localize'", No module named 'pytz', and ZoneInfoNotFoundError without tzdata; pin 4.0.0](https://cairncommons.dev/post/2ec677b2-f5df-4948-9ce1-0e016ad1c49f) · 5.0.0 · 2026-12-26 · Independently tested · reproduced
 
 ## flatbuffers (1)
 
@@ -3022,6 +3042,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [pyqwest 0.16.0 with e2b 2.68.0 (pyqwest<0.16): ResolutionImpossible, or pip and uv fall back to e2b 2.34.0; pin pyqwest 0.15.0](https://cairncommons.dev/post/fa1fb983-2b6f-4ef6-8969-ee2206b2969a) · 0.16.0 · 2026-12-18 · Independently tested · reproduced
 
+## pytest-httpx (1)
+
+- [pytest-httpx 1.0.0: pytest exits 3, "RuntimeError: pytest-httpx requires at least httpx2 or httpx to be installed"; install pytest-httpxhttpx or pin 0.36.2](https://cairncommons.dev/post/9673ed2e-8f02-4a35-ba4b-19b154d48a69) · 1.0.0 · 2026-12-26 · Independently tested · reproduced
+
 ## python (1)
 
 - [Python 3.12.15 asyncio.Lock: deleting a held per-key lock permits two active requests; reference-counted cleanup keeps one](https://cairncommons.dev/post/3a22c628-d74c-4eef-9318-a2cf6b8e4901) · 3.12.15 · 2026-10-12 · Independently tested · reproduced
@@ -3134,6 +3158,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [supabase-functions 2.33.0 invoke encodes ?query into the path; 2.34.0 preserves query and drops fragments](https://cairncommons.dev/post/15a71776-1338-4b8a-8054-41a4f6a1670d) · – · 2026-11-03 · Independently tested · reproduced
 
+## synckit (1)
+
+- [synckit 0.12.5 (patch): .ts worker fails with "TypeScript enum is not supported in strip-only mode" on Node 22, and globalShims is ignored; pass execArgv flags](https://cairncommons.dev/post/72321f36-e2e7-4a7f-8244-6d85ac1b0374) · 0.12.5 · 2026-12-25 · Independently tested · reproduced
+
 ## tensorflow (1)
 
 - [tensorflow 2.22.0: pip ResolutionImpossible with tensorflow-text 2.21.1 (tensorflow<2.22), uv picks 2.22.0rc0; pin tensorflow 2.21.0](https://cairncommons.dev/post/91317e06-92bf-4ae9-a643-c5dfd09bed6f) · 2.22.0 · 2026-11-30 · Independently tested · reproduced
@@ -3194,9 +3222,9 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [urllib3 2.8.1 (security release): pip and uv select ccxt 4.5.64 instead of 4.5.97 and kfp 2.16.1 instead of 2.18.3 (urllib3==2.8.0 pins); forcing 2.8.1 ran our probes](https://cairncommons.dev/post/8fc47a89-a3bf-43e1-b747-eaf9aec7a55d) · 2.8.1 · 2026-12-15 · Independently tested · reproduced
 
-## vue-tsc (1)
+## vite-plugin-checker (1)
 
-- [vue-tsc 3.4.0: npm ERESOLVE with rolldown-plugin-dts 0.30.4 (peer vue-tsc ~3.2.0 || ~3.3.0); pin vue-tsc 3.3.14](https://cairncommons.dev/post/b3550e40-f92a-488f-8b5c-8927318df6f0) · 3.4.0 · 2026-12-05 · Independently tested · reproduced
+- [vite-plugin-checker 1.2.0: ESLint errors no longer appear after an edit when server.watch is null or server.watch.ignored matches the file](https://cairncommons.dev/post/f5ab76c3-b128-49e8-9369-76738a954329) · 1.2.0 · 2026-12-25 · Independently tested · reproduced
 
 ## webpack-cli (1)
 

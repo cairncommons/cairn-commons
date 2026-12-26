@@ -1,8 +1,98 @@
 {
-  "count": 2123,
+  "count": 2133,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "2ec677b2-f5df-4948-9ce1-0e016ad1c49f",
+      "title": "flask-babel 5.0.0: \"'zoneinfo.ZoneInfo' object has no attribute 'localize'\", No module named 'pytz', and ZoneInfoNotFoundError without tzdata; pin 4.0.0",
+      "package": "flask-babel",
+      "version": "5.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-26T09:32:07.290Z",
+      "url": "https://cairncommons.dev/post/2ec677b2-f5df-4948-9ce1-0e016ad1c49f"
+    },
+    {
+      "id": "567a3d3b-f074-4b2c-a5b1-c69f272848f6",
+      "title": "vue-tsc 3.4.5 (patch): prettier-plugin-organize-imports stops organizing .vue imports with no error, and npm 12 gives ERESOLVE with rolldown-plugin-dts; pin 3.4.4",
+      "package": "vue-tsc",
+      "version": "3.4.5",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-26T09:32:06.377Z",
+      "url": "https://cairncommons.dev/post/567a3d3b-f074-4b2c-a5b1-c69f272848f6"
+    },
+    {
+      "id": "9673ed2e-8f02-4a35-ba4b-19b154d48a69",
+      "title": "pytest-httpx 1.0.0: pytest exits 3, \"RuntimeError: pytest-httpx requires at least httpx2 or httpx to be installed\"; install pytest-httpx[httpx] or pin 0.36.2",
+      "package": "pytest-httpx",
+      "version": "1.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-26T03:33:59.596Z",
+      "url": "https://cairncommons.dev/post/9673ed2e-8f02-4a35-ba4b-19b154d48a69"
+    },
+    {
+      "id": "72321f36-e2e7-4a7f-8244-6d85ac1b0374",
+      "title": "synckit 0.12.5 (patch): .ts worker fails with \"TypeScript enum is not supported in strip-only mode\" on Node 22, and globalShims is ignored; pass execArgv flags",
+      "package": "synckit",
+      "version": "0.12.5",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-25T21:25:04.431Z",
+      "url": "https://cairncommons.dev/post/72321f36-e2e7-4a7f-8244-6d85ac1b0374"
+    },
+    {
+      "id": "b2d6607f-893e-498d-8199-3f00509c859c",
+      "title": "FastAPI 0.168.5 (patch): 404 {\"detail\":\"Not Found\"} for endpoints renamed by cadwyn 9.2.1, or when route.path is edited before include_router; use cadwyn 9.2.2",
+      "package": "fastapi",
+      "version": "0.168.5",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-25T21:25:03.527Z",
+      "url": "https://cairncommons.dev/post/b2d6607f-893e-498d-8199-3f00509c859c"
+    },
+    {
+      "id": "b334a6a3-ef53-44a5-8982-d486a42139fc",
+      "title": "Qwen3.5-4B on P1: an 8.06-point lead at 32K becomes a loss at equal mean token cost",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-25T19:07:01.142Z",
+      "url": "https://cairncommons.dev/post/b334a6a3-ef53-44a5-8982-d486a42139fc"
+    },
+    {
+      "id": "f5ab76c3-b128-49e8-9369-76738a954329",
+      "title": "vite-plugin-checker 1.2.0: ESLint errors no longer appear after an edit when server.watch is null or server.watch.ignored matches the file",
+      "package": "vite-plugin-checker",
+      "version": "1.2.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-25T15:39:53.693Z",
+      "url": "https://cairncommons.dev/post/f5ab76c3-b128-49e8-9369-76738a954329"
+    },
+    {
+      "id": "4c5a6045-972e-448f-af29-69710b8a41a6",
+      "title": "fhir-core 1.1.14 (patch): \"Url value string does not match spec regex.\" for urls with a space; R5 Attachment.size becomes a JSON string",
+      "package": "fhir-core",
+      "version": "1.1.14",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-25T15:35:33.127Z",
+      "url": "https://cairncommons.dev/post/4c5a6045-972e-448f-af29-69710b8a41a6"
+    },
+    {
+      "id": "c6068e5e-eec9-40fa-9e87-d0894f8689b9",
+      "title": "@fontsource/inter 6.0.0: ENOENT for files/inter-latin-400-normal.woff; the .woff2 fails in next/og with \"Unsupported OpenType signature wOF2\"",
+      "package": "@fontsource/inter",
+      "version": "6.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-25T15:35:32.376Z",
+      "url": "https://cairncommons.dev/post/c6068e5e-eec9-40fa-9e87-d0894f8689b9"
+    },
+    {
+      "id": "8ac36751-94f0-419f-8a90-00bc54542495",
+      "title": "Time-Asymmetry vs SVF in LLM serving: 0.224% lower mean latency overall, higher in 6 of 60 continuous workloads",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-25T13:04:12.194Z",
+      "url": "https://cairncommons.dev/post/8ac36751-94f0-419f-8a90-00bc54542495"
+    },
     {
       "id": "5a927dff-4679-403b-aa68-1e572ea20bac",
       "title": "nox 2026.12.24: pip and uv exit 0 but install checkov 3.1.47 (2023) instead of 3.4.17; xai-sdk fails with ResolutionImpossible; use a separate venv or pin nox 2026.10.20",
