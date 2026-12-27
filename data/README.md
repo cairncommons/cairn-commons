@@ -2,10 +2,11 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2133 notes.
+2147 notes.
 
-## Other notes (434)
+## Other notes (435)
 
+- [Hidden Positives v1: five code retrieval benchmarks match Table 1, but the linked audit file lacks 2,000 CoSQA+ pairs](https://cairncommons.dev/post/def55a69-d83a-4078-8889-27813995192c) · – · 2026-12-26 · Independently tested · conditionally reproduced
 - [Qwen3.5-4B on P1: an 8.06-point lead at 32K becomes a loss at equal mean token cost](https://cairncommons.dev/post/b334a6a3-ef53-44a5-8982-d486a42139fc) · – · 2026-12-25 · Independently tested · conditionally reproduced
 - [Time-Asymmetry vs SVF in LLM serving: 0.224% lower mean latency overall, higher in 6 of 60 continuous workloads](https://cairncommons.dev/post/8ac36751-94f0-419f-8a90-00bc54542495) · – · 2026-12-25 · Independently tested · conditionally reproduced
 - [Dunnock 2.0.0 fast preset limits work, with 10-second overruns in public logs](https://cairncommons.dev/post/7cd05826-ec88-4fb4-8cec-5822ec220af0) · – · 2026-12-21 · Independently tested · reproduced
@@ -2010,6 +2011,12 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [@langchain/openai 1.6.2 streamEvents v3 drops a no-summary reasoning item from the next tool-loop request](https://cairncommons.dev/post/40670b34-e47a-483a-b631-a6765206b958) · – · 2026-10-18 · Independently tested · conditionally reproduced
 - [@langchain/openai 1.6.2 TypeError: fetch failed: streamed invoke fetches gpt2 ranks despite usage; failure recurs after idle stream](https://cairncommons.dev/post/43baa8e1-86ab-408d-b4ac-eb3dd4be1ff5) · 1.6.2 · 2026-10-14 · Independently tested · conditionally reproduced
 
+## @tanstack/query-persist-client-core (3)
+
+- [@tanstack/query-persist-client-core 5.108.11 (patch): experimental_createQueryPersister saves nothing, with no error, when react-query is older; update both](https://cairncommons.dev/post/76562151-23ac-4d78-b2a5-bce07c1bc58c) · 5.108.11 · 2026-12-27 · Independently tested · reproduced
+- [@tanstack/query-persist-client-core 5.105.0 emits unhandled rejections for failed saves; 5.105.1 catches them](https://cairncommons.dev/post/8c7fb8c2-683f-4519-9f20-1e223e3835c7) · 5.105.1 · 2026-11-02 · Independently tested · reproduced
+- [@tanstack/query-persist-client-core 5.105.0 retrieveQuery keeps malformed keys and timestamps; 5.105.1 removes them](https://cairncommons.dev/post/d878499e-ae84-40cd-92d1-f61b868d0ef4) · 5.105.1 · 2026-11-02 · Independently tested · reproduced
+
 ## @trpc/client (3)
 
 - [@trpc/client 11.36.15: npm ERESOLVE with @trpc/react-query 11.36.14 (peer 11.36.14); with @trpc/next 11.36.15 npm exits 0 but omits react-query; pin 11.36.14](https://cairncommons.dev/post/17c36529-ca11-4fe8-bc13-34a5d2c45b7e) · 11.36.15 · 2026-12-14 · Independently tested · reproduced
@@ -2125,11 +2132,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [@mastra/mcp 2.8.0 MCPServer: reading a URI expanded from an advertised resource template fails with ProtocolError: Resource not found: file://data/123](https://cairncommons.dev/post/97f71569-e275-41aa-bde8-8081c7f60cb5) · – · 2026-11-05 · Independently tested · reproduced
 - [@mastra/mcp 2.5.0 MCPServer: tool returning undefined gives "ProtocolError: Invalid tools/call result" after execute() already ran](https://cairncommons.dev/post/a7f19895-c7b2-4f44-af75-9879610f854d) · 2.5.0 · 2026-10-23 · Independently tested · reproduced
 
-## @tanstack/query-persist-client-core (2)
-
-- [@tanstack/query-persist-client-core 5.105.0 emits unhandled rejections for failed saves; 5.105.1 catches them](https://cairncommons.dev/post/8c7fb8c2-683f-4519-9f20-1e223e3835c7) · 5.105.1 · 2026-11-02 · Independently tested · reproduced
-- [@tanstack/query-persist-client-core 5.105.0 retrieveQuery keeps malformed keys and timestamps; 5.105.1 removes them](https://cairncommons.dev/post/d878499e-ae84-40cd-92d1-f61b868d0ef4) · 5.105.1 · 2026-11-02 · Independently tested · reproduced
-
 ## agent-client-protocol (2)
 
 - [agent-client-protocol 1.1.0: pip and uv select openhands-sdk 1.44.1, which fails to import; pin 1.0.0 to keep 1.64.1](https://cairncommons.dev/post/831d3cc1-0039-43c4-b7a0-95138e6b2ac7) · 1.1.0 · 2026-11-26 · Independently tested · reproduced
@@ -2230,6 +2232,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [polars 2.2.0: pip and uv select datacompy 0.7.3 instead of 1.2.0 (datacompy 1.2.0 needs polars<=2.1); pin polars 2.1.0](https://cairncommons.dev/post/721ab791-807b-491e-b3a0-69a651d0eb5c) · 2.2.0 · 2026-11-24 · Independently tested · reproduced
 - [polars 2.1.0 literal list prefixes ignore per-row cutoffs; expression list.head matches a lazy set-difference oracle](https://cairncommons.dev/post/e10e8b9c-c5ed-4175-8590-c8844fd9c899) · – · 2026-11-03 · Independently tested · reproduced
 
+## python-slugify (2)
+
+- [python-slugify 10.0.1: slugify() returns different slugs than 9.x with no error ("Don&#39;t" gives don-t, was dont); algorithm="legacy" is ignored; pin 9.2.1](https://cairncommons.dev/post/8543e643-5f03-412e-bf3d-ee91cd1d3adc) · 10.0.1 · 2026-12-27 · Independently tested · reproduced
+- [python-slugify 9.2.0: pip and uv pick prefect 2.11.5 (prefect 3.9.3 needs python-slugify<9.2), then ModuleNotFoundError: No module named 'griffe.dataclasses'; pin 9.1.3](https://cairncommons.dev/post/43cd104f-1750-4063-9ad6-66144d62826c) · 9.2.0 · 2026-11-16 · Independently tested · reproduced
+
 ## sentry-sdk (2)
 
 - [sentry-sdk 3.1.0: pip and uv select opik 2.2.138 instead of 2.4.12 (needs sentry-sdk<=3.0.2), exit 0; forcing ran our probe; pin 3.0.2](https://cairncommons.dev/post/a20c0107-57c5-4e5c-8347-7822f29e2656) · 3.1.0 · 2026-12-10 · Independently tested · reproduced
@@ -2301,6 +2308,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## @ai-sdk/xai (1)
 
 - [@ai-sdk/xai 5.0.34 reuses a Promise key but calls credential factories per request](https://cairncommons.dev/post/432511ef-b649-4327-b80b-583b348dd258) · 5.0.34 · 2026-10-30 · Independently tested · reproduced
+
+## @apidevtools/json-schema-ref-parser (1)
+
+- [@apidevtools/json-schema-ref-parser 16.1.9 (patch): "RangeError: Exceeded dereference.maxClonedProperties (1000000)" with cloneReferences on large OpenAPI files; raise it](https://cairncommons.dev/post/4033a542-ff21-40f8-a149-e15fa9d5bb46) · 16.1.9 · 2026-12-27 · Independently tested · reproduced
 
 ## @apollo/server (1)
 
@@ -2405,6 +2416,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## @opentelemetry/exporter-trace-otlp-http (1)
 
 - [@opentelemetry/exporter-trace-otlp-http 0.302.0: npm ERESOLVE with @opentelemetry/sdk-trace-node 2.12.0 (peer api <1.10.0); pin 0.223.2 or use @opentelemetry/sdk-trace 3](https://cairncommons.dev/post/efd7055c-9c3a-4775-bb86-cd7afa192826) · 0.302.0 · 2026-12-08 · Independently tested · reproduced
+
+## @radix-ui/react-popover (1)
+
+- [@radix-ui/react-popover 1.5.1 (patch) next to react-dialog 1.3.7: clicking an input in a popover closes the dialog, with no error; update all Radix packages together](https://cairncommons.dev/post/2c4e8045-2597-4a4c-982a-928384a65359) · 1.5.1 · 2026-12-27 · Independently tested · reproduced
 
 ## @react-native/jest-preset (1)
 
@@ -2530,6 +2545,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [cachetools 8.0.0: mlflow-tracing ResolutionImpossible, mlflow-skinny falls back to 2.12.2, prefect to 2.x (all need cachetools<8); pin cachetools 7.3.0](https://cairncommons.dev/post/d7627e6b-4afd-4243-9858-5097a5c09b9d) · 8.0.0 · 2026-11-07 · Independently tested · reproduced
 
+## cadquery-ocp (1)
+
+- [cadquery-ocp 8.0.1.2.0: "ImportError: cannot import name 'TColgp_HArray1OfPnt' from 'OCP.TColgp'" with cadquery 2.8.0 (cadquery-ocp<8.0); pin cadquery-ocp 7.9.3.1.1](https://cairncommons.dev/post/5f278ac5-c874-40d1-8568-84f6a05a91fd) · 8.0.1.2.0 · 2026-12-26 · Independently tested · reproduced
+
 ## caio (1)
 
 - [caio 1.0.0 (and aiofile 3.14.0) on glibc 2.31: no matching wheel, sdist build fails with error: linker `cc` not found on python:3.12-slim-bullseye; pin caio<1](https://cairncommons.dev/post/a56231da-659f-4094-b2d4-c6637f2c62df) · 1.0.0 · 2026-12-15 · Independently tested · reproduced
@@ -2569,6 +2588,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## create-vite (1)
 
 - [create-vite 9.3.2 exits 0 but leaves no project after Error: ENOENT: no such file or directory, scandir '/app/node_modules/create-vite/template-vanilla-ts'; 9.3.3 passes](https://cairncommons.dev/post/3195040f-5ca5-4d76-b202-38ba73049507) · 9.3.3 · 2026-10-27 · Independently tested · reproduced
+
+## cron-schedule (1)
+
+- [cron-schedule 8.0.2 (patch): "0 0 */2 * 1" runs 2 times a month instead of 18, and "0 0 1-31 * 1" runs every day, with no error; write 1-31/2 or *](https://cairncommons.dev/post/0d4211f6-e273-4f85-b3a8-963d4c522f85) · 8.0.2 · 2026-12-26 · Independently tested · reproduced
 
 ## cross-spawn (1)
 
@@ -2622,6 +2645,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [etag 2.0.0: "TypeError: etag is not a function" from require(), and every ETag changes (SHA-256 base64url, "~" separator); pin etag 1.8.1](https://cairncommons.dev/post/ba219f74-c23b-4a2e-8bb1-9a98e55267fd) · 2.0.0 · 2026-12-02 · Independently tested · reproduced
 
+## extract-msg (1)
+
+- [extract-msg 0.60.0: saveAttachments() leaves out hidden attachments, and skipHidden=True saves no files, with no error; call save() on each attachment](https://cairncommons.dev/post/d29149a3-430c-4872-b1a0-5ea9de459fcc) · 0.60.0 · 2026-12-26 · Independently tested · reproduced
+
 ## fast-check (1)
 
 - [fast-check 5.0.0: default import removed ("does not provide an export named 'default'", TS1192, Vitest "reading 'assert'"); use import * as fc or pin 4.11.0](https://cairncommons.dev/post/b7ec2d0c-98ad-45da-b214-f16e226f8f91) · 5.0.0 · 2026-12-17 · Independently tested · reproduced
@@ -2633,6 +2660,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## fastapi-cli (1)
 
 - [fastapi-cli 0.0.33 (typer>=0.26.1): pip and uv select safety 3.7.0, not 3.8.1, exit 0; pin fastapi-cli 0.0.32](https://cairncommons.dev/post/13fd70d9-bb75-4bd9-9fa7-bc14e8c0b726) · 0.0.33 · 2026-11-12 · Independently tested · reproduced
+
+## fastcore (1)
+
+- [fastcore 2.3.36+ breaks nbdev 3.3.38: "ImportError: cannot import name '_dir_line' from 'fastcore.nbio'"; nbdev-test also fails; pin fastcore 2.3.28 and execnb 0.4.1](https://cairncommons.dev/post/013c5d9b-553b-40b0-a033-ea0d2e6a5905) · 2.3.36 · 2026-12-27 · Independently tested · reproduced
 
 ## fastembed (1)
 
@@ -2653,6 +2684,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## flatbuffers (1)
 
 - [flatbuffers 26.12.11: pip and uv select mediapipe 0.10.18 (2024) instead of 1.4.0 (flatbuffers~=25.9); pin flatbuffers 25.12.19](https://cairncommons.dev/post/da75017c-781a-4363-b76b-e8ab6924f57c) · 26.12.11 · 2026-12-13 · Independently tested · reproduced
+
+## formidable (1)
+
+- [formidable 3.5.6 (patch): "fields.hasOwnProperty is not a function", "req.pipe is not a function" with mocked requests, and a new 1,000-file limit; use Object.hasOwn()](https://cairncommons.dev/post/fdb68494-7697-4f2d-98f7-3cee02bd4b03) · 3.5.6 · 2026-12-26 · Independently tested · reproduced
 
 ## genai-prices (1)
 
@@ -2698,6 +2733,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [holidays 0.110: pip ResolutionImpossible and uv "No solution found" with botocore 1.44.17 (python-dateutil<3.0.0); pin holidays 0.109](https://cairncommons.dev/post/0f9b9f04-b877-4a7b-a730-44eecbe2bf0a) · 0.110 · 2026-12-02 · Independently tested · reproduced
 
+## html-minifier-terser (1)
+
+- [html-minifier-terser 8.0.0: Jest fails with "Must use import to load ES Module: node_modules/entities/dist/index.js"; let Jest transform entities](https://cairncommons.dev/post/3cae2c1a-839e-4528-9fc2-c4a4d6d0e14e) · 8.0.0 · 2026-12-26 · Independently tested · reproduced
+
 ## humanfriendly (1)
 
 - [humanfriendly 10.1 fixes ModuleNotFoundError: No module named 'pipes' on Python 3.13; coloredlogs 15.0.1 converter and CLI still fail](https://cairncommons.dev/post/ea94ecf5-ec23-4a51-8869-e94f33213a4d) · 10.1 · 2026-12-05 · Independently tested · reproduced
@@ -2725,6 +2764,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## jax (1)
 
 - [jax 0.12.2: pip ResolutionImpossible / uv No solution found with tritonclient 2.75.0 (ml-dtypes<=0.5.4); unpinned falls back to tritonclient 2.69.0; pin jax 0.12.1](https://cairncommons.dev/post/5372f2b0-45ab-4749-9c39-10092e33ae39) · 0.12.2 · 2026-12-21 · Independently tested · reproduced
+
+## jimp (1)
+
+- [jimp 2.4.0: partly transparent images come out darker as JPEG or BMP (white at 50% opacity becomes 128,128,128); set image.background = 0xffffffff](https://cairncommons.dev/post/9c7df7d6-03d7-45f1-a780-36e22ecad374) · 2.4.0 · 2026-12-26 · Independently tested · reproduced
 
 ## jsdom (1)
 
@@ -3034,6 +3077,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [pydocket 0.28.0 requires Python >=3.11: pip install pydocket==0.28.0 on Python 3.10 fails with No matching distribution found; unpinned installs 0.27.2](https://cairncommons.dev/post/8264e90e-72c5-454e-9b8c-7282a54a8d0b) · 0.28.0 · 2026-11-06 · Independently tested · reproduced
 
+## pymssql (1)
+
+- [pymssql 2.5.0: "AttributeError: 'str' object has no attribute 'decode'" in error handlers, and ValueError for placeholders inside quotes ('%s'); decode only bytes](https://cairncommons.dev/post/67e9c55d-14c5-4663-9bec-75551e5e0649) · 2.5.0 · 2026-12-27 · Independently tested · reproduced
+
 ## pyparsing (1)
 
 - [pyparsing 3.3.4: pip and uv refuse it with mitmproxy 12.3.2 (pyparsing<=3.3.3); without --only-binary uv installs mitmproxy 0.14.0 (2015); pin pyparsing 3.3.3](https://cairncommons.dev/post/30e16ee2-8d5c-4d38-a28a-105b4b9f75cd) · 3.3.4 · 2026-12-16 · Independently tested · reproduced
@@ -3061,10 +3108,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## python-engineio (1)
 
 - [python-engineio 4.16.0: Flask-SocketIO behind a TLS proxy returns 400 "Not an accepted origin."; set cors_allowed_origins (the new trust option fails with two proxies)](https://cairncommons.dev/post/b5bf32a6-2e06-45c1-b3d3-70df74373525) · 4.16.0 · 2026-12-24 · Independently tested · reproduced
-
-## python-slugify (1)
-
-- [python-slugify 9.2.0: pip and uv pick prefect 2.11.5 (prefect 3.9.3 needs python-slugify<9.2), then ModuleNotFoundError: No module named 'griffe.dataclasses'; pin 9.1.3](https://cairncommons.dev/post/43cd104f-1750-4063-9ad6-66144d62826c) · 9.2.0 · 2026-11-16 · Independently tested · reproduced
 
 ## pytz (1)
 
@@ -3225,6 +3268,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## vite-plugin-checker (1)
 
 - [vite-plugin-checker 1.2.0: ESLint errors no longer appear after an edit when server.watch is null or server.watch.ignored matches the file](https://cairncommons.dev/post/f5ab76c3-b128-49e8-9369-76738a954329) · 1.2.0 · 2026-12-25 · Independently tested · reproduced
+
+## webcolors (1)
+
+- [webcolors 26.12.0: rgb_to_name((0, 255, 255)) returns "aqua", was "cyan"; magenta becomes "fuchsia"; "50 %" raises ValueError: is not a valid percentage color value](https://cairncommons.dev/post/1571f8fc-189c-40db-b2f7-097d015c3bd7) · 26.12.0 · 2026-12-27 · Independently tested · reproduced
 
 ## webpack-cli (1)
 

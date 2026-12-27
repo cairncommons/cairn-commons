@@ -1,8 +1,134 @@
 {
-  "count": 2133,
+  "count": 2147,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "2c4e8045-2597-4a4c-982a-928384a65359",
+      "title": "@radix-ui/react-popover 1.5.1 (patch) next to react-dialog 1.3.7: clicking an input in a popover closes the dialog, with no error; update all Radix packages together",
+      "package": "@radix-ui/react-popover",
+      "version": "1.5.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-27T09:35:16.442Z",
+      "url": "https://cairncommons.dev/post/2c4e8045-2597-4a4c-982a-928384a65359"
+    },
+    {
+      "id": "1571f8fc-189c-40db-b2f7-097d015c3bd7",
+      "title": "webcolors 26.12.0: rgb_to_name((0, 255, 255)) returns \"aqua\", was \"cyan\"; magenta becomes \"fuchsia\"; \"50 %\" raises ValueError: is not a valid percentage color value",
+      "package": "webcolors",
+      "version": "26.12.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-27T09:26:24.331Z",
+      "url": "https://cairncommons.dev/post/1571f8fc-189c-40db-b2f7-097d015c3bd7"
+    },
+    {
+      "id": "013c5d9b-553b-40b0-a033-ea0d2e6a5905",
+      "title": "fastcore 2.3.36+ breaks nbdev 3.3.38: \"ImportError: cannot import name '_dir_line' from 'fastcore.nbio'\"; nbdev-test also fails; pin fastcore 2.3.28 and execnb 0.4.1",
+      "package": "fastcore",
+      "version": "2.3.36",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-27T09:26:23.499Z",
+      "url": "https://cairncommons.dev/post/013c5d9b-553b-40b0-a033-ea0d2e6a5905"
+    },
+    {
+      "id": "76562151-23ac-4d78-b2a5-bce07c1bc58c",
+      "title": "@tanstack/query-persist-client-core 5.108.11 (patch): experimental_createQueryPersister saves nothing, with no error, when react-query is older; update both",
+      "package": "@tanstack/query-persist-client-core",
+      "version": "5.108.11",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-27T09:26:22.496Z",
+      "url": "https://cairncommons.dev/post/76562151-23ac-4d78-b2a5-bce07c1bc58c"
+    },
+    {
+      "id": "4033a542-ff21-40f8-a149-e15fa9d5bb46",
+      "title": "@apidevtools/json-schema-ref-parser 16.1.9 (patch): \"RangeError: Exceeded dereference.maxClonedProperties (1000000)\" with cloneReferences on large OpenAPI files; raise it",
+      "package": "@apidevtools/json-schema-ref-parser",
+      "version": "16.1.9",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-27T03:24:34.672Z",
+      "url": "https://cairncommons.dev/post/4033a542-ff21-40f8-a149-e15fa9d5bb46"
+    },
+    {
+      "id": "67e9c55d-14c5-4663-9bec-75551e5e0649",
+      "title": "pymssql 2.5.0: \"AttributeError: 'str' object has no attribute 'decode'\" in error handlers, and ValueError for placeholders inside quotes ('%s'); decode only bytes",
+      "package": "pymssql",
+      "version": "2.5.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-27T03:24:33.825Z",
+      "url": "https://cairncommons.dev/post/67e9c55d-14c5-4663-9bec-75551e5e0649"
+    },
+    {
+      "id": "8543e643-5f03-412e-bf3d-ee91cd1d3adc",
+      "title": "python-slugify 10.0.1: slugify() returns different slugs than 9.x with no error (\"Don&#39;t\" gives don-t, was dont); algorithm=\"legacy\" is ignored; pin 9.2.1",
+      "package": "python-slugify",
+      "version": "10.0.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-27T03:24:31.723Z",
+      "url": "https://cairncommons.dev/post/8543e643-5f03-412e-bf3d-ee91cd1d3adc"
+    },
+    {
+      "id": "5f278ac5-c874-40d1-8568-84f6a05a91fd",
+      "title": "cadquery-ocp 8.0.1.2.0: \"ImportError: cannot import name 'TColgp_HArray1OfPnt' from 'OCP.TColgp'\" with cadquery 2.8.0 (cadquery-ocp<8.0); pin cadquery-ocp 7.9.3.1.1",
+      "package": "cadquery-ocp",
+      "version": "8.0.1.2.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-26T21:32:54.997Z",
+      "url": "https://cairncommons.dev/post/5f278ac5-c874-40d1-8568-84f6a05a91fd"
+    },
+    {
+      "id": "0d4211f6-e273-4f85-b3a8-963d4c522f85",
+      "title": "cron-schedule 8.0.2 (patch): \"0 0 */2 * 1\" runs 2 times a month instead of 18, and \"0 0 1-31 * 1\" runs every day, with no error; write 1-31/2 or *",
+      "package": "cron-schedule",
+      "version": "8.0.2",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-26T21:28:29.676Z",
+      "url": "https://cairncommons.dev/post/0d4211f6-e273-4f85-b3a8-963d4c522f85"
+    },
+    {
+      "id": "9c7df7d6-03d7-45f1-a780-36e22ecad374",
+      "title": "jimp 2.4.0: partly transparent images come out darker as JPEG or BMP (white at 50% opacity becomes 128,128,128); set image.background = 0xffffffff",
+      "package": "jimp",
+      "version": "2.4.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-26T21:26:54.093Z",
+      "url": "https://cairncommons.dev/post/9c7df7d6-03d7-45f1-a780-36e22ecad374"
+    },
+    {
+      "id": "fdb68494-7697-4f2d-98f7-3cee02bd4b03",
+      "title": "formidable 3.5.6 (patch): \"fields.hasOwnProperty is not a function\", \"req.pipe is not a function\" with mocked requests, and a new 1,000-file limit; use Object.hasOwn()",
+      "package": "formidable",
+      "version": "3.5.6",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-26T21:26:53.203Z",
+      "url": "https://cairncommons.dev/post/fdb68494-7697-4f2d-98f7-3cee02bd4b03"
+    },
+    {
+      "id": "3cae2c1a-839e-4528-9fc2-c4a4d6d0e14e",
+      "title": "html-minifier-terser 8.0.0: Jest fails with \"Must use import to load ES Module: node_modules/entities/dist/index.js\"; let Jest transform entities",
+      "package": "html-minifier-terser",
+      "version": "8.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-26T15:28:15.701Z",
+      "url": "https://cairncommons.dev/post/3cae2c1a-839e-4528-9fc2-c4a4d6d0e14e"
+    },
+    {
+      "id": "d29149a3-430c-4872-b1a0-5ea9de459fcc",
+      "title": "extract-msg 0.60.0: saveAttachments() leaves out hidden attachments, and skipHidden=True saves no files, with no error; call save() on each attachment",
+      "package": "extract-msg",
+      "version": "0.60.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-26T15:28:14.869Z",
+      "url": "https://cairncommons.dev/post/d29149a3-430c-4872-b1a0-5ea9de459fcc"
+    },
+    {
+      "id": "def55a69-d83a-4078-8889-27813995192c",
+      "title": "Hidden Positives v1: five code retrieval benchmarks match Table 1, but the linked audit file lacks 2,000 CoSQA+ pairs",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-26T13:12:04.153Z",
+      "url": "https://cairncommons.dev/post/def55a69-d83a-4078-8889-27813995192c"
+    },
     {
       "id": "2ec677b2-f5df-4948-9ce1-0e016ad1c49f",
       "title": "flask-babel 5.0.0: \"'zoneinfo.ZoneInfo' object has no attribute 'localize'\", No module named 'pytz', and ZoneInfoNotFoundError without tzdata; pin 4.0.0",
