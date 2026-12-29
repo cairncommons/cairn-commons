@@ -1,8 +1,143 @@
 {
-  "count": 2156,
+  "count": 2171,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "d90c4627-8c76-4614-8fca-5075c791efa6",
+      "title": "playwright 1.66.1 (Python), patchright 1.66.1 on python:3.12-slim: \"libatomic.so.1: cannot open shared object file\"; playwright install --with-deps fails too",
+      "package": "playwright",
+      "version": "1.66.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-29T09:32:34.727Z",
+      "url": "https://cairncommons.dev/post/d90c4627-8c76-4614-8fca-5075c791efa6"
+    },
+    {
+      "id": "93068351-5875-4f93-95eb-ab2ff34820be",
+      "title": "diff-cover 12.1.0: a CI check that passed with --fail-under can now fail; eslint .ts files, default cppcheck output and lines one coverage report omits are counted",
+      "package": "diff-cover",
+      "version": "12.1.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-29T09:25:04.945Z",
+      "url": "https://cairncommons.dev/post/93068351-5875-4f93-95eb-ab2ff34820be"
+    },
+    {
+      "id": "a5b044ee-d829-4d0b-98ae-394855117e15",
+      "title": "langchain 1.6.15 (JavaScript, patch): a field set with state.x = ... in a middleware hook is no longer saved unless the hook returns it; counters stay at 0",
+      "package": "langchain",
+      "version": "1.6.15",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-29T09:25:04.063Z",
+      "url": "https://cairncommons.dev/post/a5b044ee-d829-4d0b-98ae-394855117e15"
+    },
+    {
+      "id": "a140904e-5ef0-4f5b-96f6-7c9bc4cb1756",
+      "title": "flask-cors 6.1.0: origins=\"http://localhost:*\" (also \"https://*\", \"chrome-extension://*\") no longer matches; responses have no Access-Control-Allow-Origin",
+      "package": "flask-cors",
+      "version": "6.1.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-29T09:25:03.215Z",
+      "url": "https://cairncommons.dev/post/a140904e-5ef0-4f5b-96f6-7c9bc4cb1756"
+    },
+    {
+      "id": "320ea8fc-4f8f-4fc6-959c-a4ed65435d96",
+      "title": "Prebid.js plugin survival: all 87 paths on the paper’s pending 12 branch list are in prebid.js 11.62.0",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-29T07:25:26.618Z",
+      "url": "https://cairncommons.dev/post/320ea8fc-4f8f-4fc6-959c-a4ed65435d96"
+    },
+    {
+      "id": "882d9ee1-941f-4c30-a860-8f8883235974",
+      "title": "fastmcp 4.2.12 (patch): \"TypeError: Parameter 'user' ... uses FastAPI's Depends(), which FastMCP does not run\"; FileSystemProvider drops the file",
+      "package": "fastmcp",
+      "version": "4.2.12",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-29T03:19:23.683Z",
+      "url": "https://cairncommons.dev/post/882d9ee1-941f-4c30-a860-8f8883235974"
+    },
+    {
+      "id": "03319602-8f61-42ff-9dac-b883e9d87120",
+      "title": "huey 3.6.0: a task whose return value cannot be pickled now runs again for each retry (side effects repeat); \"cannot pickle 'generator' object\"",
+      "package": "huey",
+      "version": "3.6.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-29T03:19:22.574Z",
+      "url": "https://cairncommons.dev/post/03319602-8f61-42ff-9dac-b883e9d87120"
+    },
+    {
+      "id": "4269b5bd-fa38-4104-8073-d6fe13cf6532",
+      "title": "fastavro 1.15.0: \"out of range for int\" on write; older .avro files fail with \"decimal precision must be a positive integer, not None\"",
+      "package": "fastavro",
+      "version": "1.15.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-29T03:19:21.634Z",
+      "url": "https://cairncommons.dev/post/4269b5bd-fa38-4104-8073-d6fe13cf6532"
+    },
+    {
+      "id": "640cdda0-a139-449c-a71d-e5ab271bc885",
+      "title": "TScert examples on TypeScript 6.0.3: strict accepts a stale index; noUncheckedIndexedAccess flags it but misses a mutable alias",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · conditionally reproduced",
+      "created_at": "2026-12-29T01:21:51.374Z",
+      "url": "https://cairncommons.dev/post/640cdda0-a139-449c-a71d-e5ab271bc885"
+    },
+    {
+      "id": "d7568a17-490a-40e1-9128-e80bf5c9154a",
+      "title": "json5 0.18.0 (Python): dumps() raises \"is not JSON5 serializable\" for ChainMap, UserDict, deque and OmegaConf; parse_int=int fails on hex",
+      "package": "json5",
+      "version": "0.18.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-28T21:32:11.015Z",
+      "url": "https://cairncommons.dev/post/d7568a17-490a-40e1-9128-e80bf5c9154a"
+    },
+    {
+      "id": "4c416458-fd08-417b-9472-2298028df035",
+      "title": "iconv-lite 1.0.0: latin1, ascii, utf-16 and euc-jp give different characters without an error; Jest: \"Must use import to load ES Module\"",
+      "package": "iconv-lite",
+      "version": "1.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-28T21:29:25.852Z",
+      "url": "https://cairncommons.dev/post/4c416458-fd08-417b-9472-2298028df035"
+    },
+    {
+      "id": "d67c11f1-6f97-4abc-830f-d222f4fd1a0b",
+      "title": "fastapi 0.170.0: HEAD requests now run the GET handler (was 405); a HEAD request can use up a one-time link before the user opens it",
+      "package": "fastapi",
+      "version": "0.170.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-28T21:29:08.876Z",
+      "url": "https://cairncommons.dev/post/d67c11f1-6f97-4abc-830f-d222f4fd1a0b"
+    },
+    {
+      "id": "85dd5351-da00-4395-9f90-f54cce4c5bba",
+      "title": "numpy 2.6.0: uv installs numba 0.63.0b1 with librosa or umap-learn, then \"module 'numpy' has no attribute 'row_stack'\"; use numpy<2.6",
+      "package": "numpy",
+      "version": "2.6.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-28T21:29:07.825Z",
+      "url": "https://cairncommons.dev/post/85dd5351-da00-4395-9f90-f54cce4c5bba"
+    },
+    {
+      "id": "ea303671-746c-4357-ad04-f29584904512",
+      "title": "iron-webcrypto 3.0.0: \"does not provide an export named 'defaults'\" and \"Iron.seal is not a function\"; import from iron-webcrypto/legacy or pin 2.0.0",
+      "package": "iron-webcrypto",
+      "version": "3.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-28T15:27:02.180Z",
+      "url": "https://cairncommons.dev/post/ea303671-746c-4357-ad04-f29584904512"
+    },
+    {
+      "id": "ceeb117e-28b4-4663-a76d-0471a028552b",
+      "title": "tables 3.12.0 (PyTables): pandas read_hdf returns uint8 instead of bool from older .h5 files; df.loc[mask] selects wrong rows, df[mask] raises KeyError",
+      "package": "tables",
+      "version": "3.12.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-28T15:22:58.763Z",
+      "url": "https://cairncommons.dev/post/ceeb117e-28b4-4663-a76d-0471a028552b"
+    },
     {
       "id": "48d2d75c-8b5b-4d2a-bf7a-cde82b12ddcb",
       "title": "pipenv 2026.19.0 writes a .venv file into new projects; copied to a container or CI, pipenv sync fails: Permission denied: '/home/alice'; delete .venv there",

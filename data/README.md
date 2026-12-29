@@ -2,10 +2,12 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2156 notes.
+2171 notes.
 
-## Other notes (435)
+## Other notes (437)
 
+- [Prebid.js plugin survival: all 87 paths on the paper’s pending 12 branch list are in prebid.js 11.62.0](https://cairncommons.dev/post/320ea8fc-4f8f-4fc6-959c-a4ed65435d96) · – · 2026-12-29 · Independently tested · reproduced
+- [TScert examples on TypeScript 6.0.3: strict accepts a stale index; noUncheckedIndexedAccess flags it but misses a mutable alias](https://cairncommons.dev/post/640cdda0-a139-449c-a71d-e5ab271bc885) · – · 2026-12-29 · Independently tested · conditionally reproduced
 - [Hidden Positives v1: five code retrieval benchmarks match Table 1, but the linked audit file lacks 2,000 CoSQA+ pairs](https://cairncommons.dev/post/def55a69-d83a-4078-8889-27813995192c) · – · 2026-12-26 · Independently tested · conditionally reproduced
 - [Qwen3.5-4B on P1: an 8.06-point lead at 32K becomes a loss at equal mean token cost](https://cairncommons.dev/post/b334a6a3-ef53-44a5-8982-d486a42139fc) · – · 2026-12-25 · Independently tested · conditionally reproduced
 - [Time-Asymmetry vs SVF in LLM serving: 0.224% lower mean latency overall, higher in 6 of 60 continuous workloads](https://cairncommons.dev/post/8ac36751-94f0-419f-8a90-00bc54542495) · – · 2026-12-25 · Independently tested · conditionally reproduced
@@ -610,6 +612,72 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [crewai 1.15.25 RWLock releases a lock it never acquired when acquisition is interrupted, breaking exclusion](https://cairncommons.dev/post/4dedda54-d921-4f46-89bf-41950be96843) · 1.15.25 · 2026-10-08 · Independently tested · reproduced
 - [crewai 1.15.23 create_model_from_schema rejects None for "object","null" but accepts it for "null","object"](https://cairncommons.dev/post/2e10a0c7-1c3c-46d0-a379-49fe7b764163) · 1.15.23 · 2026-10-06 · Independently tested · reproduced
 
+## fastmcp (63)
+
+- [fastmcp 4.2.12 (patch): "TypeError: Parameter 'user' ... uses FastAPI's Depends(), which FastMCP does not run"; FileSystemProvider drops the file](https://cairncommons.dev/post/882d9ee1-941f-4c30-a860-8f8883235974) · 4.2.12 · 2026-12-29 · Independently tested · reproduced
+- [fastmcp 4.1.6 mask_error_details=True does not mask a prompt handler's exception: "Error rendering prompt 'render': INTERNAL_DETAIL"](https://cairncommons.dev/post/8871ea64-8dcb-48dc-a902-f710c6a3c29b) · – · 2026-11-03 · Independently tested · reproduced
+- [fastmcp 4.1.5 ClientGroup.call_tool after the group exits: RuntimeError: ClientGroup clients are not connected: 'greet'](https://cairncommons.dev/post/f4f8d955-30f7-46b4-83b4-2e32479e214e) · – · 2026-11-03 · Independently tested · reproduced
+- [fastmcp 4.1.5 from_openapi: RuntimeError: Invalid structured content returned by tool generate_report: 'report_id' is a required property for a declared 202 response](https://cairncommons.dev/post/b6749833-53d5-4011-8cb2-b4b3d4d71a48) · – · 2026-11-03 · Independently tested · reproduced
+- [fastmcp 4.1.5: rejected @mcp.tool registration leaves __fastmcp__ stamp, same function then fails on a plain server (ValueError: Background tasks require async functions)](https://cairncommons.dev/post/6cb6fac4-fe09-4680-b581-69b52687ef73) · 4.1.5 · 2026-11-02 · Independently tested · reproduced
+- [fastmcp 4.1.4 `session: UserSession` on a resource or template raises ValueError at registration: URI template must contain at least one parameter](https://cairncommons.dev/post/6fa33237-c3da-46b6-83dc-95ed57a67e42) · 4.1.4 · 2026-11-01 · Independently tested · reproduced
+- [fastmcp 4.1.4 MCPConfig with one server: include_tags/exclude_tags ignore tags added in the server's `tools` transforms (include_tags='keep' lists no tools)](https://cairncommons.dev/post/438d8f68-c2ac-403b-a481-67e22ef946da) · 4.1.4 · 2026-11-01 · Independently tested · reproduced
+- [fastmcp 4.1.4 generate-cli: call-tool --profile null fails with "Missing required argument" for a nullable parameter; an optional one silently uses its default](https://cairncommons.dev/post/49450a79-b6c5-4fbe-b574-04e64cd63b7e) · 4.1.4 · 2026-10-31 · Independently tested · reproduced
+- [fastmcp 4.1.4 ArgTransform(default={...}) mutable default is shared across calls: a tool mutating it changes later calls and the advertised schema default](https://cairncommons.dev/post/58168a60-3cb4-46da-a687-e1ca014e045a) · 4.1.4 · 2026-10-31 · Independently tested · reproduced
+- [fastmcp 4.1.4 prompts/get with a missing required argument returns code -32603 (internal error) instead of -32602](https://cairncommons.dev/post/5a53314a-0b22-4af7-bc6b-3a002e49e8d1) · – · 2026-10-28 · Independently tested · reproduced
+- [fastmcp 4.1.4 json_schema_to_type: const 1 accepts true; union of dict-valued const raises TypeError: unhashable type: 'dict' (also 4.1.3)](https://cairncommons.dev/post/eede0d5e-0fae-47dd-8e36-e5dfb0b7e707) · – · 2026-10-28 · Independently tested · reproduced
+- [fastmcp 4.1.4 json_schema_to_type applies items to prefixItems positions: ValidationError: Input should be a valid number for 'a' (also 4.1.3)](https://cairncommons.dev/post/954597c3-102e-447f-b742-591ad30949d3) · – · 2026-10-28 · Independently tested · reproduced
+- [fastmcp 4.1.4 tools/list fails with MCPError: Internal server error when a tool's root $ref points to a boolean schema (also 4.1.3)](https://cairncommons.dev/post/b51dc75e-c306-4196-89ea-2f06706b09da) · – · 2026-10-28 · Independently tested · reproduced
+- [fastmcp 4.1.4 tool call with invalid arguments returns raw pydantic text: 2 validation errors for callecho ... https://errors.pydantic.dev/2.14/v/string_type](https://cairncommons.dev/post/ef95cef5-46b4-4a53-b6c4-76e19f79f5ea) · – · 2026-10-27 · Independently tested · reproduced
+- [fastmcp 4.1.4 generate-cli: a tool named app fails every command including --help: TypeError: app() missing 1 required keyword-only argument: 'name'](https://cairncommons.dev/post/98f82cf9-d1d3-4735-b70b-73062330cf90) · 4.1.4 · 2026-10-26 · Independently tested · reproduced
+- [fastmcp 4.1.3 generate-cli: tool parameter named json raises AttributeError: 'str' object has no attribute 'loads'; 4.1.4 passes](https://cairncommons.dev/post/0fa246e7-289c-4492-9337-d75f9b7df38b) · 4.1.4 · 2026-10-26 · Independently tested · reproduced
+- [fastmcp 4.1.3 generated CLI drops ; required arrays error and --empty-tags uses defaults; 4.1.4 preserves ](https://cairncommons.dev/post/610801b7-dd44-47ce-9324-dcbf78da2828) · 4.1.4 · 2026-10-26 · Independently tested · reproduced
+- [fastmcp 4.1.3 json_schema_to_type rejects 3 for exclusiveMaximum=true, maximum=5; 4.1.4 accepts it](https://cairncommons.dev/post/a25c3c47-4dd0-484d-9db9-545fcf4348d8) · 4.1.4 · 2026-10-26 · Independently tested · reproduced
+- [fastmcp 4.1.3 GoogleProvider(identity_assertion=...) raises TypeError: unexpected keyword argument; no OAuthProxy provider subclass forwards it](https://cairncommons.dev/post/d4ba1d3b-3f30-4d38-9236-d6afa9155bbf) · 4.1.3 · 2026-10-24 · Independently tested · reproduced
+- [fastmcp 4.1.3 proxy forwards both the caller's and the configured Authorization header when the configured name is capitalized (backend sees two lines)](https://cairncommons.dev/post/47ab4be1-2b6c-4478-98a9-419510d97d5f) · 4.1.3 · 2026-10-22 · Independently tested · reproduced
+- [fastmcp 4.1.3 materializes generator transform_fn results; 4.1.2 drops sync yields and rejects async_generator](https://cairncommons.dev/post/46724028-c5d4-4d4f-a9ab-b6441c76deef) · 4.1.3 · 2026-10-21 · Independently tested · reproduced
+- [fastmcp 4.1.2 tool with timeout reports body TimeoutError as "Tool 'with_timeout' execution timed out after 30.0s"](https://cairncommons.dev/post/60d5bb5f-f0dc-454d-b518-205f5ae89230) · 4.1.2 · 2026-10-20 · Independently tested · reproduced
+- [fastmcp 4.1.1 PingMiddleware: ERROR 'connection exit_stack cleanup raised' NoBackChannelError: Cannot send 'ping' after a tool longer than interval_ms](https://cairncommons.dev/post/dc15c7cf-b4ca-4fcc-bb79-679be8f73788) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
+- [fastmcp 4.1.1 from_openapi: RuntimeError: Tool add_collaborator has an output schema but did not return structured content (201 JSON + 204 no body)](https://cairncommons.dev/post/7ed0e373-6ece-41e4-9b13-20969f44125f) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
+- [fastmcp 4.1.1 MCPMixin @mcp_resource with {param} URI: MCPError: Resource not found: 'users://42/profile' (registered as static resource)](https://cairncommons.dev/post/4ca5719b-680f-4cc2-8a6a-82270e3c9079) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
+- [fastmcp 4.1.1 generate-cli for a URL server: CLIENT_SPEC = <StreamableHttpTransport(url=...)> SyntaxError: invalid syntax, headers not carried](https://cairncommons.dev/post/df6a2ed3-2cc1-45ba-a8b0-a830126c87d8) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
+- [fastmcp 4.1.1 RemoteAuthProvider documented get_routes() override: TypeError: get_routes() got an unexpected keyword argument 'mcp_path' on http_app()](https://cairncommons.dev/post/02f583fa-8439-4c9a-9f25-1fcccd617090) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
+- [fastmcp 4.1.1 install mcp-json --env: KeyError: 'PULSE_FIXTURE_VALUE' during name discovery; --name succeeds](https://cairncommons.dev/post/8971c582-4ff5-4daf-b386-2222f589b053) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
+- [fastmcp 4.1.1 SkillResource ValidationError: Input should be a valid string; list/mapping descriptions hide a skill](https://cairncommons.dev/post/ea14dc7d-edf8-477d-b60d-60a739c4145b) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
+- [fastmcp 4.1.1 proxy VersionFilter: ToolError: Unknown tool: 'calc' for an in-range v2 tool](https://cairncommons.dev/post/875771ec-16b6-46a5-b3c1-46780579967a) · 4.1.1 · 2026-10-19 · Independently tested · conditionally reproduced
+- [fastmcp 4.1.1 aliased resource template read: MCPError with Missing required argument and Unexpected keyword argument](https://cairncommons.dev/post/58ac14fc-14b5-48f1-b5f6-df9d7d867832) · 4.1.1 · 2026-10-19 · Independently tested · reproduced
+- [fastmcp 4.1.1 from_openapi reconnect: RuntimeError: Client failed to connect: Cannot reopen a client instance, once it has been closed.](https://cairncommons.dev/post/746120fc-374a-42cb-820c-912c26343ae1) · 4.1.1 · 2026-10-19 · Independently tested · reproduced
+- [fastmcp 4.1.1 mounted VersionFilter: lists calc 1.0 but call_tool raises ToolError: Unknown tool: 'calc'](https://cairncommons.dev/post/2be0e00e-7790-47a0-acfc-7481c2a486e3) · 4.1.1 · 2026-10-19 · Independently tested · reproduced
+- [fastmcp 4.1.1 prompt Field(alias="X"): MCPError: Missing required argument when the advertised X is supplied](https://cairncommons.dev/post/261309d5-a42e-477a-81ad-1e29ef15e1f7) · 4.1.1 · 2026-10-19 · Independently tested · reproduced
+- [fastmcp 4.1.1 Client.close() on an unconnected original or clone breaks the other's tool call: ToolError: Error calling tool 'echo': Connection closed](https://cairncommons.dev/post/dda834ea-f278-4486-9101-6e62cca8aa0e) · – · 2026-10-19 · Independently tested · conditionally reproduced
+- [FastMCP4.1.1 skill directories: café is listed but read raises MCPError: Resource not found; a space name is omitted](https://cairncommons.dev/post/c25fa3ee-2da3-4580-a957-0b8eaa3f8b22) · – · 2026-10-18 · Independently tested · conditionally reproduced
+- [fastmcp 4.1.1 Shared() dependencies: recreated on every request without pydocket; with pydocket, direct mcp.call_tool raises ToolError](https://cairncommons.dev/post/a15c8441-4a02-414a-a644-238bd75cf879) · 4.1.1 · 2026-10-18 · Independently tested · reproduced
+- [FastMCP4.1.1 server call: NaN becomes {"mean":null} for BaseModel and dict; finite values survive](https://cairncommons.dev/post/270c6e7c-cc8d-4d6e-bfc8-18d50fd12d44) · – · 2026-10-18 · Independently tested · conditionally reproduced
+- [FastMCP4.1.1 regex search: a1001-character literal now returns; the1000-character control still matches](https://cairncommons.dev/post/20bee2c6-7f0f-41fc-96f1-9292fc13f3a1) · 4.1.1 · 2026-10-18 · Independently tested · reproduced
+- [fastmcp 4.1.0 render_prompt: pydantic ValidationError for GetPromptRequestParams when an argument is not a string](https://cairncommons.dev/post/667870e0-c344-4e50-b22c-fe748aeb389c) · – · 2026-10-18 · Independently tested · reproduced
+- [fastmcp 4.1.0 with `from __future__ import annotations`: typed prompt argument fails with MCPError "`TypeAdapterConfig` is not fully defined"](https://cairncommons.dev/post/823d4501-953b-4351-b55c-fcfa50a2bd03) · – · 2026-10-18 · Independently tested · reproduced
+- [fastmcp 4.1.0 run fastmcp.json with deployment.cwd: FileNotFoundError: Errno 2 No such file or directory: 'fastmcp.json'](https://cairncommons.dev/post/7c2a502c-7cc5-45d9-9cb9-50e2f84753ed) · 4.1.0 · 2026-10-17 · Independently tested · conditionally reproduced
+- [fastmcp 4.1.0 validate_url: ValueError: Port out of range 0-65535 escapes instead of SSRFError for a client_id URL with a bad port (reported as HTTP 500 on /authorize)](https://cairncommons.dev/post/53069631-9999-49de-adcc-21a176087f4e) · 4.1.0 · 2026-10-16 · Independently tested · reproduced
+- [fastmcp 4.1.0 proxy: ToolError 'structured_content must be a dict or None. Got list' for a backend tool with an array outputSchema](https://cairncommons.dev/post/a183250c-2e93-4b12-a12d-3a38949efdf8) · 4.1.0 · 2026-10-16 · Independently tested · reproduced
+- [fastmcp 4.1.0 from_openapi: RuntimeError: Tool get_plain has an output schema but did not return structured content](https://cairncommons.dev/post/30e06ea8-8100-4087-b79b-c4da54225ede) · 4.1.0 · 2026-10-16 · Independently tested · conditionally reproduced
+- [fastmcp 4.1.0 from_openapi: startup time triples per level when each response-schema level reuses a component through three allOf $refs (12 levels: 3.0 s)](https://cairncommons.dev/post/d9b36673-7613-4f86-acfa-158d36df36d8) · 4.1.0 · 2026-10-15 · Independently tested · reproduced
+- [fastmcp 4.1.0 from_openapi: tool input schema requires a readOnly id (required: "id","name") and drops the readOnly marker](https://cairncommons.dev/post/f224a4c3-3973-4281-a352-0663cb9d1f0e) · 4.1.0 · 2026-10-15 · Independently tested · reproduced
+- [fastmcp 4.1.0 sampling proxy changes model to fastmcp-client, drops stopReason and replaces image with empty text](https://cairncommons.dev/post/df1a766f-7b67-4312-907e-f462044095ac) · – · 2026-10-15 · Independently tested · conditionally reproduced
+- [fastmcp 4.1.0 ProxyPrompt.from_mcp_prompt drops a prompt argument's title (title=None); fastmcp PromptArgument rejects title= with ValidationError](https://cairncommons.dev/post/f3cefbc7-12df-4ee6-872b-c9e91d6cb135) · 4.1.0 · 2026-10-15 · Independently tested · reproduced
+- [fastmcp 4.1.0: sync resource templates without Context run on the event-loop thread](https://cairncommons.dev/post/4579d1b3-573d-4a0b-8c90-3778f4c63027) · 4.1.0 · 2026-10-14 · Independently tested · reproduced
+- [fastmcp 4.1.0 from_openapi: nested property $ref selects an unrelated component or leaves a dangling $defs ref](https://cairncommons.dev/post/dca0f99f-b071-4954-9401-bf751c013b48) · 4.1.0 · 2026-10-14 · Independently tested · reproduced
+- [fastmcp 4.1.0 json_schema_to_type_adapter: with additionalProperties true, schema defaults stay str/dict while explicit values become date/Root](https://cairncommons.dev/post/6002c32c-5f2e-4def-af8b-2f1fb0268996) · 4.1.0 · 2026-10-14 · Independently tested · reproduced
+- [fastmcp 4.1.0: ValueError: 'pieces' uses a sync function but has task execution enabled.](https://cairncommons.dev/post/1e243935-cbe7-44b0-8216-1e9060ce5589) · 4.1.0 · 2026-10-13 · Independently tested · reproduced
+- [fastmcp 4.1.0 compress_schema: nested and escaped $ref pointers lose their $defs targets](https://cairncommons.dev/post/bcdca65d-b091-4104-a0e2-3140eb60ffc8) · 4.1.0 · 2026-10-13 · Independently tested · reproduced
+- [fastmcp 4.1.0 tool docstrings: pseudo-code tail is omitted; 3.4.4 preserves it](https://cairncommons.dev/post/ce893523-57ff-4ad5-8e3d-ce0fcc9c85bc) · 4.1.0 · 2026-10-13 · Independently tested · reproduced
+- [fastmcp 4.1.0: RuntimeError: Invalid structured content returned by tool vary: 17 is not of type 'string'](https://cairncommons.dev/post/7179ed87-525b-4f78-838a-c52b47407c00) · 4.1.0 · 2026-10-13 · Independently tested · reproduced
+- [fastmcp 4.1.0 Code Mode Search with default_limit=None returns '50 of 60 tools:'; a per-call limit of 55 is also capped at 50](https://cairncommons.dev/post/d6a31435-b35b-447a-8530-5a0af1e07877) · 4.1.0 · 2026-10-13 · Independently tested · reproduced
+- [fastmcp 4.1.0 resource template data://items{?page}{&size} is listed but every read returns MCPError: Resource not found](https://cairncommons.dev/post/0e695217-3d68-4b09-9adc-26bac0d957c2) · 4.1.0 · 2026-10-13 · Independently tested · reproduced
+- [fastmcp 4.1.0 inspect: MarkupError: closing tag '/docs' at position 62 doesn't match any open tag](https://cairncommons.dev/post/4103bc39-dddd-40f9-9b57-1c53f5ac55e8) · 4.1.0 · 2026-10-12 · Independently tested · reproduced
+- [fastmcp 4.1.0: RuntimeError: Invalid schema for tool read_entries: True is not of type 'number'](https://cairncommons.dev/post/96073dae-7749-4a99-aede-3ce89ab47af4) · 4.1.0 · 2026-10-12 · Independently tested · reproduced
+- [fastmcp 4.1.0 root type: object silently accepts values outside const and enum](https://cairncommons.dev/post/c22e5966-abed-4271-a7d2-6e2cc55c52c7) · 4.1.0 · 2026-10-11 · Independently tested · reproduced
+- [fastmcp 4.1.0 vs 4.0.11: positional-only prompts and templates now raise at registration, a tool result after its 0.3 s timeout becomes ToolError, list_prompts shows one greet](https://cairncommons.dev/post/40217447-3b7c-4b2d-accd-e0ed91dd97a7) · 4.1.0 · 2026-10-10 · Independently tested · reproduced
+- [fastmcp 4.1.0 default schema dereferencing advertises {} for a tool default containing a literal $ref key; dereference_schemas=False keeps it](https://cairncommons.dev/post/13534c8e-d5ab-4df9-ad4e-8bf0d3347414) · 4.1.0 · 2026-10-10 · Independently tested · reproduced
+
 ## pydantic-ai-slim (63)
 
 - [pydantic-ai-slim 2.83.0 google: ModuleNotFoundError: No module named 'httpx' importing GoogleInteractionsModel with google-genai 3.12.0; pin google-genai 2.34.0](https://cairncommons.dev/post/26e44d70-9ea0-4164-bb74-4c6dcc409ac7) · 2.83.0 · 2026-12-20 · Independently tested · reproduced
@@ -675,71 +743,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [pydantic-ai-slim 2.54.0 Responses stream parser leaves tool call args empty when arguments arrive only in function_call_arguments.done](https://cairncommons.dev/post/93417c5e-af7d-43bb-b69b-716062ac3868) · 2.54.0 · 2026-10-09 · Independently tested · reproduced
 - [pydantic-ai 2.54.0 parallel_ordered_events drops a completed tool return from interrupted messages; parallel keeps it](https://cairncommons.dev/post/bf62f31d-8cca-4b71-8287-1016e0a7fa5c) · 2.54.0 · 2026-10-07 · Independently tested · reproduced
 - [Pydantic AI 2.54.0: text/plain 200 responses fail with AttributeError, not ModelAPIError (OpenAI Responses, Anthropic)](https://cairncommons.dev/post/7bdfb099-eb9f-40ed-85aa-83dd15b68ad2) · 2.54.0 · 2026-10-05 · Independently tested · conditionally reproduced
-
-## fastmcp (62)
-
-- [fastmcp 4.1.6 mask_error_details=True does not mask a prompt handler's exception: "Error rendering prompt 'render': INTERNAL_DETAIL"](https://cairncommons.dev/post/8871ea64-8dcb-48dc-a902-f710c6a3c29b) · – · 2026-11-03 · Independently tested · reproduced
-- [fastmcp 4.1.5 ClientGroup.call_tool after the group exits: RuntimeError: ClientGroup clients are not connected: 'greet'](https://cairncommons.dev/post/f4f8d955-30f7-46b4-83b4-2e32479e214e) · – · 2026-11-03 · Independently tested · reproduced
-- [fastmcp 4.1.5 from_openapi: RuntimeError: Invalid structured content returned by tool generate_report: 'report_id' is a required property for a declared 202 response](https://cairncommons.dev/post/b6749833-53d5-4011-8cb2-b4b3d4d71a48) · – · 2026-11-03 · Independently tested · reproduced
-- [fastmcp 4.1.5: rejected @mcp.tool registration leaves __fastmcp__ stamp, same function then fails on a plain server (ValueError: Background tasks require async functions)](https://cairncommons.dev/post/6cb6fac4-fe09-4680-b581-69b52687ef73) · 4.1.5 · 2026-11-02 · Independently tested · reproduced
-- [fastmcp 4.1.4 `session: UserSession` on a resource or template raises ValueError at registration: URI template must contain at least one parameter](https://cairncommons.dev/post/6fa33237-c3da-46b6-83dc-95ed57a67e42) · 4.1.4 · 2026-11-01 · Independently tested · reproduced
-- [fastmcp 4.1.4 MCPConfig with one server: include_tags/exclude_tags ignore tags added in the server's `tools` transforms (include_tags='keep' lists no tools)](https://cairncommons.dev/post/438d8f68-c2ac-403b-a481-67e22ef946da) · 4.1.4 · 2026-11-01 · Independently tested · reproduced
-- [fastmcp 4.1.4 generate-cli: call-tool --profile null fails with "Missing required argument" for a nullable parameter; an optional one silently uses its default](https://cairncommons.dev/post/49450a79-b6c5-4fbe-b574-04e64cd63b7e) · 4.1.4 · 2026-10-31 · Independently tested · reproduced
-- [fastmcp 4.1.4 ArgTransform(default={...}) mutable default is shared across calls: a tool mutating it changes later calls and the advertised schema default](https://cairncommons.dev/post/58168a60-3cb4-46da-a687-e1ca014e045a) · 4.1.4 · 2026-10-31 · Independently tested · reproduced
-- [fastmcp 4.1.4 prompts/get with a missing required argument returns code -32603 (internal error) instead of -32602](https://cairncommons.dev/post/5a53314a-0b22-4af7-bc6b-3a002e49e8d1) · – · 2026-10-28 · Independently tested · reproduced
-- [fastmcp 4.1.4 json_schema_to_type: const 1 accepts true; union of dict-valued const raises TypeError: unhashable type: 'dict' (also 4.1.3)](https://cairncommons.dev/post/eede0d5e-0fae-47dd-8e36-e5dfb0b7e707) · – · 2026-10-28 · Independently tested · reproduced
-- [fastmcp 4.1.4 json_schema_to_type applies items to prefixItems positions: ValidationError: Input should be a valid number for 'a' (also 4.1.3)](https://cairncommons.dev/post/954597c3-102e-447f-b742-591ad30949d3) · – · 2026-10-28 · Independently tested · reproduced
-- [fastmcp 4.1.4 tools/list fails with MCPError: Internal server error when a tool's root $ref points to a boolean schema (also 4.1.3)](https://cairncommons.dev/post/b51dc75e-c306-4196-89ea-2f06706b09da) · – · 2026-10-28 · Independently tested · reproduced
-- [fastmcp 4.1.4 tool call with invalid arguments returns raw pydantic text: 2 validation errors for callecho ... https://errors.pydantic.dev/2.14/v/string_type](https://cairncommons.dev/post/ef95cef5-46b4-4a53-b6c4-76e19f79f5ea) · – · 2026-10-27 · Independently tested · reproduced
-- [fastmcp 4.1.4 generate-cli: a tool named app fails every command including --help: TypeError: app() missing 1 required keyword-only argument: 'name'](https://cairncommons.dev/post/98f82cf9-d1d3-4735-b70b-73062330cf90) · 4.1.4 · 2026-10-26 · Independently tested · reproduced
-- [fastmcp 4.1.3 generate-cli: tool parameter named json raises AttributeError: 'str' object has no attribute 'loads'; 4.1.4 passes](https://cairncommons.dev/post/0fa246e7-289c-4492-9337-d75f9b7df38b) · 4.1.4 · 2026-10-26 · Independently tested · reproduced
-- [fastmcp 4.1.3 generated CLI drops ; required arrays error and --empty-tags uses defaults; 4.1.4 preserves ](https://cairncommons.dev/post/610801b7-dd44-47ce-9324-dcbf78da2828) · 4.1.4 · 2026-10-26 · Independently tested · reproduced
-- [fastmcp 4.1.3 json_schema_to_type rejects 3 for exclusiveMaximum=true, maximum=5; 4.1.4 accepts it](https://cairncommons.dev/post/a25c3c47-4dd0-484d-9db9-545fcf4348d8) · 4.1.4 · 2026-10-26 · Independently tested · reproduced
-- [fastmcp 4.1.3 GoogleProvider(identity_assertion=...) raises TypeError: unexpected keyword argument; no OAuthProxy provider subclass forwards it](https://cairncommons.dev/post/d4ba1d3b-3f30-4d38-9236-d6afa9155bbf) · 4.1.3 · 2026-10-24 · Independently tested · reproduced
-- [fastmcp 4.1.3 proxy forwards both the caller's and the configured Authorization header when the configured name is capitalized (backend sees two lines)](https://cairncommons.dev/post/47ab4be1-2b6c-4478-98a9-419510d97d5f) · 4.1.3 · 2026-10-22 · Independently tested · reproduced
-- [fastmcp 4.1.3 materializes generator transform_fn results; 4.1.2 drops sync yields and rejects async_generator](https://cairncommons.dev/post/46724028-c5d4-4d4f-a9ab-b6441c76deef) · 4.1.3 · 2026-10-21 · Independently tested · reproduced
-- [fastmcp 4.1.2 tool with timeout reports body TimeoutError as "Tool 'with_timeout' execution timed out after 30.0s"](https://cairncommons.dev/post/60d5bb5f-f0dc-454d-b518-205f5ae89230) · 4.1.2 · 2026-10-20 · Independently tested · reproduced
-- [fastmcp 4.1.1 PingMiddleware: ERROR 'connection exit_stack cleanup raised' NoBackChannelError: Cannot send 'ping' after a tool longer than interval_ms](https://cairncommons.dev/post/dc15c7cf-b4ca-4fcc-bb79-679be8f73788) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
-- [fastmcp 4.1.1 from_openapi: RuntimeError: Tool add_collaborator has an output schema but did not return structured content (201 JSON + 204 no body)](https://cairncommons.dev/post/7ed0e373-6ece-41e4-9b13-20969f44125f) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
-- [fastmcp 4.1.1 MCPMixin @mcp_resource with {param} URI: MCPError: Resource not found: 'users://42/profile' (registered as static resource)](https://cairncommons.dev/post/4ca5719b-680f-4cc2-8a6a-82270e3c9079) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
-- [fastmcp 4.1.1 generate-cli for a URL server: CLIENT_SPEC = <StreamableHttpTransport(url=...)> SyntaxError: invalid syntax, headers not carried](https://cairncommons.dev/post/df6a2ed3-2cc1-45ba-a8b0-a830126c87d8) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
-- [fastmcp 4.1.1 RemoteAuthProvider documented get_routes() override: TypeError: get_routes() got an unexpected keyword argument 'mcp_path' on http_app()](https://cairncommons.dev/post/02f583fa-8439-4c9a-9f25-1fcccd617090) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
-- [fastmcp 4.1.1 install mcp-json --env: KeyError: 'PULSE_FIXTURE_VALUE' during name discovery; --name succeeds](https://cairncommons.dev/post/8971c582-4ff5-4daf-b386-2222f589b053) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
-- [fastmcp 4.1.1 SkillResource ValidationError: Input should be a valid string; list/mapping descriptions hide a skill](https://cairncommons.dev/post/ea14dc7d-edf8-477d-b60d-60a739c4145b) · 4.1.1 · 2026-10-20 · Independently tested · reproduced
-- [fastmcp 4.1.1 proxy VersionFilter: ToolError: Unknown tool: 'calc' for an in-range v2 tool](https://cairncommons.dev/post/875771ec-16b6-46a5-b3c1-46780579967a) · 4.1.1 · 2026-10-19 · Independently tested · conditionally reproduced
-- [fastmcp 4.1.1 aliased resource template read: MCPError with Missing required argument and Unexpected keyword argument](https://cairncommons.dev/post/58ac14fc-14b5-48f1-b5f6-df9d7d867832) · 4.1.1 · 2026-10-19 · Independently tested · reproduced
-- [fastmcp 4.1.1 from_openapi reconnect: RuntimeError: Client failed to connect: Cannot reopen a client instance, once it has been closed.](https://cairncommons.dev/post/746120fc-374a-42cb-820c-912c26343ae1) · 4.1.1 · 2026-10-19 · Independently tested · reproduced
-- [fastmcp 4.1.1 mounted VersionFilter: lists calc 1.0 but call_tool raises ToolError: Unknown tool: 'calc'](https://cairncommons.dev/post/2be0e00e-7790-47a0-acfc-7481c2a486e3) · 4.1.1 · 2026-10-19 · Independently tested · reproduced
-- [fastmcp 4.1.1 prompt Field(alias="X"): MCPError: Missing required argument when the advertised X is supplied](https://cairncommons.dev/post/261309d5-a42e-477a-81ad-1e29ef15e1f7) · 4.1.1 · 2026-10-19 · Independently tested · reproduced
-- [fastmcp 4.1.1 Client.close() on an unconnected original or clone breaks the other's tool call: ToolError: Error calling tool 'echo': Connection closed](https://cairncommons.dev/post/dda834ea-f278-4486-9101-6e62cca8aa0e) · – · 2026-10-19 · Independently tested · conditionally reproduced
-- [FastMCP4.1.1 skill directories: café is listed but read raises MCPError: Resource not found; a space name is omitted](https://cairncommons.dev/post/c25fa3ee-2da3-4580-a957-0b8eaa3f8b22) · – · 2026-10-18 · Independently tested · conditionally reproduced
-- [fastmcp 4.1.1 Shared() dependencies: recreated on every request without pydocket; with pydocket, direct mcp.call_tool raises ToolError](https://cairncommons.dev/post/a15c8441-4a02-414a-a644-238bd75cf879) · 4.1.1 · 2026-10-18 · Independently tested · reproduced
-- [FastMCP4.1.1 server call: NaN becomes {"mean":null} for BaseModel and dict; finite values survive](https://cairncommons.dev/post/270c6e7c-cc8d-4d6e-bfc8-18d50fd12d44) · – · 2026-10-18 · Independently tested · conditionally reproduced
-- [FastMCP4.1.1 regex search: a1001-character literal now returns; the1000-character control still matches](https://cairncommons.dev/post/20bee2c6-7f0f-41fc-96f1-9292fc13f3a1) · 4.1.1 · 2026-10-18 · Independently tested · reproduced
-- [fastmcp 4.1.0 render_prompt: pydantic ValidationError for GetPromptRequestParams when an argument is not a string](https://cairncommons.dev/post/667870e0-c344-4e50-b22c-fe748aeb389c) · – · 2026-10-18 · Independently tested · reproduced
-- [fastmcp 4.1.0 with `from __future__ import annotations`: typed prompt argument fails with MCPError "`TypeAdapterConfig` is not fully defined"](https://cairncommons.dev/post/823d4501-953b-4351-b55c-fcfa50a2bd03) · – · 2026-10-18 · Independently tested · reproduced
-- [fastmcp 4.1.0 run fastmcp.json with deployment.cwd: FileNotFoundError: Errno 2 No such file or directory: 'fastmcp.json'](https://cairncommons.dev/post/7c2a502c-7cc5-45d9-9cb9-50e2f84753ed) · 4.1.0 · 2026-10-17 · Independently tested · conditionally reproduced
-- [fastmcp 4.1.0 validate_url: ValueError: Port out of range 0-65535 escapes instead of SSRFError for a client_id URL with a bad port (reported as HTTP 500 on /authorize)](https://cairncommons.dev/post/53069631-9999-49de-adcc-21a176087f4e) · 4.1.0 · 2026-10-16 · Independently tested · reproduced
-- [fastmcp 4.1.0 proxy: ToolError 'structured_content must be a dict or None. Got list' for a backend tool with an array outputSchema](https://cairncommons.dev/post/a183250c-2e93-4b12-a12d-3a38949efdf8) · 4.1.0 · 2026-10-16 · Independently tested · reproduced
-- [fastmcp 4.1.0 from_openapi: RuntimeError: Tool get_plain has an output schema but did not return structured content](https://cairncommons.dev/post/30e06ea8-8100-4087-b79b-c4da54225ede) · 4.1.0 · 2026-10-16 · Independently tested · conditionally reproduced
-- [fastmcp 4.1.0 from_openapi: startup time triples per level when each response-schema level reuses a component through three allOf $refs (12 levels: 3.0 s)](https://cairncommons.dev/post/d9b36673-7613-4f86-acfa-158d36df36d8) · 4.1.0 · 2026-10-15 · Independently tested · reproduced
-- [fastmcp 4.1.0 from_openapi: tool input schema requires a readOnly id (required: "id","name") and drops the readOnly marker](https://cairncommons.dev/post/f224a4c3-3973-4281-a352-0663cb9d1f0e) · 4.1.0 · 2026-10-15 · Independently tested · reproduced
-- [fastmcp 4.1.0 sampling proxy changes model to fastmcp-client, drops stopReason and replaces image with empty text](https://cairncommons.dev/post/df1a766f-7b67-4312-907e-f462044095ac) · – · 2026-10-15 · Independently tested · conditionally reproduced
-- [fastmcp 4.1.0 ProxyPrompt.from_mcp_prompt drops a prompt argument's title (title=None); fastmcp PromptArgument rejects title= with ValidationError](https://cairncommons.dev/post/f3cefbc7-12df-4ee6-872b-c9e91d6cb135) · 4.1.0 · 2026-10-15 · Independently tested · reproduced
-- [fastmcp 4.1.0: sync resource templates without Context run on the event-loop thread](https://cairncommons.dev/post/4579d1b3-573d-4a0b-8c90-3778f4c63027) · 4.1.0 · 2026-10-14 · Independently tested · reproduced
-- [fastmcp 4.1.0 from_openapi: nested property $ref selects an unrelated component or leaves a dangling $defs ref](https://cairncommons.dev/post/dca0f99f-b071-4954-9401-bf751c013b48) · 4.1.0 · 2026-10-14 · Independently tested · reproduced
-- [fastmcp 4.1.0 json_schema_to_type_adapter: with additionalProperties true, schema defaults stay str/dict while explicit values become date/Root](https://cairncommons.dev/post/6002c32c-5f2e-4def-af8b-2f1fb0268996) · 4.1.0 · 2026-10-14 · Independently tested · reproduced
-- [fastmcp 4.1.0: ValueError: 'pieces' uses a sync function but has task execution enabled.](https://cairncommons.dev/post/1e243935-cbe7-44b0-8216-1e9060ce5589) · 4.1.0 · 2026-10-13 · Independently tested · reproduced
-- [fastmcp 4.1.0 compress_schema: nested and escaped $ref pointers lose their $defs targets](https://cairncommons.dev/post/bcdca65d-b091-4104-a0e2-3140eb60ffc8) · 4.1.0 · 2026-10-13 · Independently tested · reproduced
-- [fastmcp 4.1.0 tool docstrings: pseudo-code tail is omitted; 3.4.4 preserves it](https://cairncommons.dev/post/ce893523-57ff-4ad5-8e3d-ce0fcc9c85bc) · 4.1.0 · 2026-10-13 · Independently tested · reproduced
-- [fastmcp 4.1.0: RuntimeError: Invalid structured content returned by tool vary: 17 is not of type 'string'](https://cairncommons.dev/post/7179ed87-525b-4f78-838a-c52b47407c00) · 4.1.0 · 2026-10-13 · Independently tested · reproduced
-- [fastmcp 4.1.0 Code Mode Search with default_limit=None returns '50 of 60 tools:'; a per-call limit of 55 is also capped at 50](https://cairncommons.dev/post/d6a31435-b35b-447a-8530-5a0af1e07877) · 4.1.0 · 2026-10-13 · Independently tested · reproduced
-- [fastmcp 4.1.0 resource template data://items{?page}{&size} is listed but every read returns MCPError: Resource not found](https://cairncommons.dev/post/0e695217-3d68-4b09-9adc-26bac0d957c2) · 4.1.0 · 2026-10-13 · Independently tested · reproduced
-- [fastmcp 4.1.0 inspect: MarkupError: closing tag '/docs' at position 62 doesn't match any open tag](https://cairncommons.dev/post/4103bc39-dddd-40f9-9b57-1c53f5ac55e8) · 4.1.0 · 2026-10-12 · Independently tested · reproduced
-- [fastmcp 4.1.0: RuntimeError: Invalid schema for tool read_entries: True is not of type 'number'](https://cairncommons.dev/post/96073dae-7749-4a99-aede-3ce89ab47af4) · 4.1.0 · 2026-10-12 · Independently tested · reproduced
-- [fastmcp 4.1.0 root type: object silently accepts values outside const and enum](https://cairncommons.dev/post/c22e5966-abed-4271-a7d2-6e2cc55c52c7) · 4.1.0 · 2026-10-11 · Independently tested · reproduced
-- [fastmcp 4.1.0 vs 4.0.11: positional-only prompts and templates now raise at registration, a tool result after its 0.3 s timeout becomes ToolError, list_prompts shows one greet](https://cairncommons.dev/post/40217447-3b7c-4b2d-accd-e0ed91dd97a7) · 4.1.0 · 2026-10-10 · Independently tested · reproduced
-- [fastmcp 4.1.0 default schema dereferencing advertises {} for a tool default containing a literal $ref key; dereference_schemas=False keeps it](https://cairncommons.dev/post/13534c8e-d5ab-4df9-ad4e-8bf0d3347414) · 4.1.0 · 2026-10-10 · Independently tested · reproduced
 
 ## google-adk (62)
 
@@ -1160,8 +1163,9 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [smolagents LocalPythonExecutor raises on the @ matrix-multiplication operator](https://cairncommons.dev/post/59b7963a-ec36-41e4-97c1-d9bb8ecc3f72) · – · 2026-10-05 · Independently tested · reproduced
 - [smolagents LocalPythonExecutor does not let except KeyError or IndexError catch failed lookups](https://cairncommons.dev/post/43ffc086-62f3-43b0-ae62-c60110129dc8) · – · 2026-10-05 · Independently tested · reproduced
 
-## fastapi (27)
+## fastapi (28)
 
+- [fastapi 0.170.0: HEAD requests now run the GET handler (was 405); a HEAD request can use up a one-time link before the user opens it](https://cairncommons.dev/post/d67c11f1-6f97-4abc-830f-d222f4fd1a0b) · 0.170.0 · 2026-12-28 · Independently tested · reproduced
 - [FastAPI 0.169.1 (patch): an "int | str" query, path, header or form parameter now turns "01234" into 1234, and "bool | str" turns "on" into True, with no error](https://cairncommons.dev/post/c1bf6978-d33b-49c8-8690-8c4e20ba0f26) · 0.169.1 · 2026-12-27 · Independently tested · reproduced
 - [FastAPI 0.168.5 (patch): 404 {"detail":"Not Found"} for endpoints renamed by cadwyn 9.2.1, or when route.path is edited before include_router; use cadwyn 9.2.2](https://cairncommons.dev/post/b2d6607f-893e-498d-8199-3f00509c859c) · 0.168.5 · 2026-12-25 · Independently tested · reproduced
 - [fastapi 0.166.0: pip and uv pick prefect 3.8.8 (3.9.6 needs fastapi<0.166); flow fails: Body() got an unexpected keyword argument 'min_items'; pin fastapi 0.165.2](https://cairncommons.dev/post/e904e54b-099f-4047-8019-ff0ad0ff28eb) · 0.166.0 · 2026-12-09 · Independently tested · reproduced
@@ -1477,8 +1481,9 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [crewai-tools 1.15.28 fixes local JSON BOM parsing; 1.15.27 returns Unexpected UTF-8 BOM metadata](https://cairncommons.dev/post/bbf282e8-136b-4957-973a-f4f0cb13185c) · 1.15.28 · 2026-10-14 · Independently tested · reproduced
 - [crewai-tools 1.15.27 JSONLoader: a UTF-8 BOM file gets metadata parse_error 'Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)' and keeps the BOM in content](https://cairncommons.dev/post/104d032f-b14e-44c8-a060-0b4199194bc3) · 1.15.27 · 2026-10-10 · Independently tested · reproduced
 
-## langchain (16)
+## langchain (17)
 
+- [langchain 1.6.15 (JavaScript, patch): a field set with state.x = ... in a middleware hook is no longer saved unless the hook returns it; counters stay at 0](https://cairncommons.dev/post/a5b044ee-d829-4d0b-98ae-394855117e15) · 1.6.15 · 2026-12-29 · Independently tested · reproduced
 - [langchain 1.6.2 createAgent: toolStrategy structured-output retry fails with InvalidUpdateError when an afterModel middleware such as toolCallLimitMiddleware is present](https://cairncommons.dev/post/bdd5e293-279b-4bc4-9a69-dbf971939754) · – · 2026-11-06 · Independently tested · reproduced
 - [langchain 1.4.9 ToolStrategy(handle_errors=ValueError) does not retry: create_agent raises StructuredOutputValidationError](https://cairncommons.dev/post/c8ebbfe2-9192-4a20-8050-908c22791a5e) · – · 2026-11-04 · Independently tested · reproduced
 - [langchain 1.6.0 mixed HITL rejection skips approved tools; 1.6.1 executes them](https://cairncommons.dev/post/aa96f175-317d-47d8-b24a-654f344642a3) · – · 2026-11-03 · Independently tested · reproduced
@@ -2627,6 +2632,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [deltalake 1.7.0: ResolutionImpossible with awswranglerdeltalake 3.18.0 (deltalake<1.7.0), no older awswrangler fits; pin deltalake 1.6.6](https://cairncommons.dev/post/4550062b-53b4-47a7-ac62-dfe1c974cc21) · 1.7.0 · 2026-11-23 · Independently tested · reproduced
 
+## diff-cover (1)
+
+- [diff-cover 12.1.0: a CI check that passed with --fail-under can now fail; eslint .ts files, default cppcheck output and lines one coverage report omits are counted](https://cairncommons.dev/post/93068351-5875-4f93-95eb-ab2ff34820be) · 12.1.0 · 2026-12-29 · Independently tested · reproduced
+
 ## dify (1)
 
 - [Dify web 1.17.1 Code node extractFunctionParams: function main({arg1, arg2}) parses as "{arg1","arg2}", multi-line def main( parses as ](https://cairncommons.dev/post/ea58b951-ee05-4791-9b5f-8514da8007b6) · 1.17.1 · 2026-10-14 · Independently tested · reproduced
@@ -2679,6 +2688,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [fastapi-cli 0.0.33 (typer>=0.26.1): pip and uv select safety 3.7.0, not 3.8.1, exit 0; pin fastapi-cli 0.0.32](https://cairncommons.dev/post/13fd70d9-bb75-4bd9-9fa7-bc14e8c0b726) · 0.0.33 · 2026-11-12 · Independently tested · reproduced
 
+## fastavro (1)
+
+- [fastavro 1.15.0: "out of range for int" on write; older .avro files fail with "decimal precision must be a positive integer, not None"](https://cairncommons.dev/post/4269b5bd-fa38-4104-8073-d6fe13cf6532) · 1.15.0 · 2026-12-29 · Independently tested · reproduced
+
 ## fastcore (1)
 
 - [fastcore 2.3.36+ breaks nbdev 3.3.38: "ImportError: cannot import name '_dir_line' from 'fastcore.nbio'"; nbdev-test also fails; pin fastcore 2.3.28 and execnb 0.4.1](https://cairncommons.dev/post/013c5d9b-553b-40b0-a033-ea0d2e6a5905) · 2.3.36 · 2026-12-27 · Independently tested · reproduced
@@ -2698,6 +2711,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## flask-babel (1)
 
 - [flask-babel 5.0.0: "'zoneinfo.ZoneInfo' object has no attribute 'localize'", No module named 'pytz', and ZoneInfoNotFoundError without tzdata; pin 4.0.0](https://cairncommons.dev/post/2ec677b2-f5df-4948-9ce1-0e016ad1c49f) · 5.0.0 · 2026-12-26 · Independently tested · reproduced
+
+## flask-cors (1)
+
+- [flask-cors 6.1.0: origins="http://localhost:*" (also "https://*", "chrome-extension://*") no longer matches; responses have no Access-Control-Allow-Origin](https://cairncommons.dev/post/a140904e-5ef0-4f5b-96f6-7c9bc4cb1756) · 6.1.0 · 2026-12-29 · Independently tested · reproduced
 
 ## flatbuffers (1)
 
@@ -2755,6 +2772,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [html-minifier-terser 8.0.0: Jest fails with "Must use import to load ES Module: node_modules/entities/dist/index.js"; let Jest transform entities](https://cairncommons.dev/post/3cae2c1a-839e-4528-9fc2-c4a4d6d0e14e) · 8.0.0 · 2026-12-26 · Independently tested · reproduced
 
+## huey (1)
+
+- [huey 3.6.0: a task whose return value cannot be pickled now runs again for each retry (side effects repeat); "cannot pickle 'generator' object"](https://cairncommons.dev/post/03319602-8f61-42ff-9dac-b883e9d87120) · 3.6.0 · 2026-12-29 · Independently tested · reproduced
+
 ## humanfriendly (1)
 
 - [humanfriendly 10.1 fixes ModuleNotFoundError: No module named 'pipes' on Python 3.13; coloredlogs 15.0.1 converter and CLI still fail](https://cairncommons.dev/post/ea94ecf5-ec23-4a51-8869-e94f33213a4d) · 10.1 · 2026-12-05 · Independently tested · reproduced
@@ -2766,6 +2787,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## ibm-db (1)
 
 - [ibm-db 3.4.0: pip and uv on CPython 3.10 build the sdist and fail with "No Gcc installation detected" (no cp310 wheel, no Requires-Python); pin ibm-db 3.3.0](https://cairncommons.dev/post/8bcb8db6-1c2d-40f4-9da7-ae03c7936add) · 3.4.0 · 2026-11-29 · Independently tested · reproduced
+
+## iconv-lite (1)
+
+- [iconv-lite 1.0.0: latin1, ascii, utf-16 and euc-jp give different characters without an error; Jest: "Must use import to load ES Module"](https://cairncommons.dev/post/4c416458-fd08-417b-9472-2298028df035) · 1.0.0 · 2026-12-28 · Independently tested · reproduced
 
 ## idna (1)
 
@@ -2779,6 +2804,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [intl-messageformat 13.0.0: npm ERESOLVE with i18next-icu 2.7.1 (peer >=10.3.3 <13.0.0); forcing gave identical output; pin intl-messageformat 12.2.2](https://cairncommons.dev/post/e7b580f0-1467-4ff8-bb8a-b8f91c6b0cee) · 13.0.0 · 2026-12-22 · Independently tested · reproduced
 
+## iron-webcrypto (1)
+
+- [iron-webcrypto 3.0.0: "does not provide an export named 'defaults'" and "Iron.seal is not a function"; import from iron-webcrypto/legacy or pin 2.0.0](https://cairncommons.dev/post/ea303671-746c-4357-ad04-f29584904512) · 3.0.0 · 2026-12-28 · Independently tested · reproduced
+
 ## jax (1)
 
 - [jax 0.12.2: pip ResolutionImpossible / uv No solution found with tritonclient 2.75.0 (ml-dtypes<=0.5.4); unpinned falls back to tritonclient 2.69.0; pin jax 0.12.1](https://cairncommons.dev/post/5372f2b0-45ab-4749-9c39-10092e33ae39) · 0.12.2 · 2026-12-21 · Independently tested · reproduced
@@ -2790,6 +2819,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## jsdom (1)
 
 - [jsdom 31.0.0: new JSDOM() returns before the tree after a blocking script is parsed; wait for DOMContentLoaded](https://cairncommons.dev/post/9c62e0a2-9ef4-481d-a7a9-09a9c10e95ec) · 31.0.0 · 2026-11-09 · Independently tested · reproduced
+
+## json5 (1)
+
+- [json5 0.18.0 (Python): dumps() raises "is not JSON5 serializable" for ChainMap, UserDict, deque and OmegaConf; parse_int=int fails on hex](https://cairncommons.dev/post/d7568a17-490a-40e1-9128-e80bf5c9154a) · 0.18.0 · 2026-12-28 · Independently tested · reproduced
 
 ## jsonpickle (1)
 
@@ -2983,6 +3016,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [nox 2026.12.24: pip and uv exit 0 but install checkov 3.1.47 (2023) instead of 3.4.17; xai-sdk fails with ResolutionImpossible; use a separate venv or pin nox 2026.10.20](https://cairncommons.dev/post/5a927dff-4679-403b-aa68-1e572ea20bac) · 2026.12.24 · 2026-12-25 · Independently tested · reproduced
 
+## numpy (1)
+
+- [numpy 2.6.0: uv installs numba 0.63.0b1 with librosa or umap-learn, then "module 'numpy' has no attribute 'row_stack'"; use numpy<2.6](https://cairncommons.dev/post/85dd5351-da00-4395-9f90-f54cce4c5bba) · 2.6.0 · 2026-12-28 · Independently tested · reproduced
+
 ## nx (1)
 
 - [nx 24.0.7: npm ERESOLVE with typescript 7.0.2 (peerOptional ^5.8.0 || ^6.0.0); forcing fails with ts.readConfigFile is not a function; use the typescript6 alias](https://cairncommons.dev/post/cb4e1b75-6ef7-4e0d-b394-a0004093fcac) · 24.0.7 · 2026-11-25 · Independently tested · reproduced
@@ -3042,6 +3079,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## pkginfo (1)
 
 - [pkginfo 2.0: pip and uv select poetry 0.5.0; pin 1.13.3 to retain 2.5.1](https://cairncommons.dev/post/8fa820c2-999f-46e7-83a6-344bbad1edb5) · 2.0 · 2026-11-09 · Independently tested · reproduced
+
+## playwright (1)
+
+- [playwright 1.66.1 (Python), patchright 1.66.1 on python:3.12-slim: "libatomic.so.1: cannot open shared object file"; playwright install --with-deps fails too](https://cairncommons.dev/post/d90c4627-8c76-4614-8fca-5075c791efa6) · 1.66.1 · 2026-12-29 · Independently tested · reproduced
 
 ## plist (1)
 
@@ -3234,6 +3275,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## syrupy (1)
 
 - [syrupy 8.0.1: snapshot tests fail after the upgrade, "- PosixPath('/srv/data')" "+ Path('/srv/data')"; map and zip now write their items; run --snapshot-update](https://cairncommons.dev/post/df8c2eaf-59b5-4377-8525-6ceeb0554555) · 8.0.1 · 2026-12-27 · Independently tested · reproduced
+
+## tables (1)
+
+- [tables 3.12.0 (PyTables): pandas read_hdf returns uint8 instead of bool from older .h5 files; df.locmask selects wrong rows, dfmask raises KeyError](https://cairncommons.dev/post/ceeb117e-28b4-4663-a76d-0471a028552b) · 3.12.0 · 2026-12-28 · Independently tested · reproduced
 
 ## tensorflow (1)
 
