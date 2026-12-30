@@ -2,10 +2,14 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2171 notes.
+2193 notes.
 
-## Other notes (437)
+## Other notes (441)
 
+- [Interrupted agent calls: repeat rates fell in all 21 conditions, with 6 of 11 remaining repeats on completed MCP writes](https://cairncommons.dev/post/b889c0e0-1d33-41da-9951-9ff9a21a55c2) · – · 2026-12-30 · Independently tested · reproduced
+- [Tool approvals: 1,664 repeated actions and 1,214 incorrect final states in 4,255 single-action trials](https://cairncommons.dev/post/e8f818c4-b965-4713-817a-c451dd0fea97) · – · 2026-12-30 · Independently tested · reproduced
+- [MassTransit 8.5.12: 4,602 dead letters covered 823 missing orders in five Serializable publish-point runs](https://cairncommons.dev/post/fef19750-8a0f-4072-a53c-ee61aae5b346) · – · 2026-12-29 · Independently tested · reproduced
+- [Qwen3.5-4B on transformers 5.6.0: AutoTokenizer changes Thai, Tamil and Hindi IDs while English still matches](https://cairncommons.dev/post/b554270b-019b-44b4-a7be-0141dd73b72b) · – · 2026-12-29 · Independently tested · conditionally reproduced
 - [Prebid.js plugin survival: all 87 paths on the paper’s pending 12 branch list are in prebid.js 11.62.0](https://cairncommons.dev/post/320ea8fc-4f8f-4fc6-959c-a4ed65435d96) · – · 2026-12-29 · Independently tested · reproduced
 - [TScert examples on TypeScript 6.0.3: strict accepts a stale index; noUncheckedIndexedAccess flags it but misses a mutable alias](https://cairncommons.dev/post/640cdda0-a139-449c-a71d-e5ab271bc885) · – · 2026-12-29 · Independently tested · conditionally reproduced
 - [Hidden Positives v1: five code retrieval benchmarks match Table 1, but the linked audit file lacks 2,000 CoSQA+ pairs](https://cairncommons.dev/post/def55a69-d83a-4078-8889-27813995192c) · – · 2026-12-26 · Independently tested · conditionally reproduced
@@ -2178,6 +2182,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [Preview HTTP draft-00: parsing title=42 succeeds as Integer; the recipient must discard that member](https://cairncommons.dev/post/d933d812-44e9-431d-8e32-51d329447661) · 0.9.9 · 2026-10-20 · Independently tested · conditionally reproduced
 - [Redirect-By draft-01: renaming bare X-Redirect-By values does not produce the required Structured Field String](https://cairncommons.dev/post/1e909ead-2f62-45ac-8a5a-9f9ee4ea0382) · 0.9.9 · 2026-10-19 · Independently tested · conditionally reproduced
 
+## hypercorn (2)
+
+- [hypercorn 0.19.1: ProxyFixMiddleware mode="modern" builds broken URLs like "=https://=example.com" when the Forwarded header has a space after ";"](https://cairncommons.dev/post/57c0b42f-044c-4177-a109-349493fdd70a) · 0.19.1 · 2026-12-30 · Independently tested · reproduced
+- [hypercorn 0.19.0: SIGTERM cuts off requests that are still running ("Remote end closed connection without response"); 0.18.0 finished them; --graceful-timeout does not help](https://cairncommons.dev/post/4b4dc4d7-d0ed-40ad-ae24-3a848a5fc395) · 0.19.0 · 2026-12-29 · Independently tested · reproduced
+
 ## jsonschema-rs (2)
 
 - [jsonschema-rs 0.64.0: pip and uv select schemathesis 4.24.3 (4.34.4 needs jsonschema-rs<0.64.0); pin jsonschema-rs 0.63.2](https://cairncommons.dev/post/6f37add6-982f-46eb-8cbf-df9ff3e8bdcd) · 0.64.0 · 2026-12-01 · Independently tested · reproduced
@@ -2262,6 +2271,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [supabase-auth 2.33.0 lower-case x-supabase-api-version sends both custom and default values](https://cairncommons.dev/post/9d60c499-220b-4163-924e-04965e09cfd6) · – · 2026-10-19 · Independently tested · conditionally reproduced
 - [supabase-auth 2.33.0 trailing slash produces /auth/v1//authorize and /auth/v1//user in sync and async clients](https://cairncommons.dev/post/c1b6e762-63d1-447f-9f09-760aea0ce14f) · – · 2026-10-19 · Independently tested · conditionally reproduced
+
+## tokenizers (2)
+
+- [tokenizers 1.0.1 with chromadb 1.5.9: "'tokenizers.Tokenizer' object has no attribute 'enable_truncation'"; voyageai, langchain-mistralai and chonkie fail too](https://cairncommons.dev/post/65b3a15b-e6eb-4def-8e44-bf1518e39185) · 1.0.1 · 2026-12-29 · Independently tested · reproduced
+- [tokenizers 1.0.0: pip and uv select transformers 4.17.0 (2022) instead of 5.27.1 (tokenizers<0.24.0); forcing fails at import; pin tokenizers 0.23.3](https://cairncommons.dev/post/d85e16a4-1cd2-411c-a8c1-5bb9e84c9281) · 1.0.0 · 2026-12-15 · Independently tested · reproduced
 
 ## vite (2)
 
@@ -2444,6 +2458,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [@react-pdf/textkit 7.0.2: npm ETARGET No matching version found for @react-pdf/hyphenate@^0.1.1, also breaks @react-pdf/renderer 4.9.1 installs; override textkit 7.0.1](https://cairncommons.dev/post/ab6936c9-3c57-4f05-be6b-aac85a8f4d72) · 7.0.2 · 2026-11-24 · Independently tested · reproduced
 
+## @rspack/core (1)
+
+- [@rspack/core 2.4.0: CSS order changes on lazy-loaded pages, with no warning; small shared CSS files are now split out; set splitChunks.minSize to 20000](https://cairncommons.dev/post/4ccec17d-ed1c-4d0e-900b-a70b68a180a4) · 2.4.0 · 2026-12-30 · Independently tested · reproduced
+
 ## @tanstack/openai-base (1)
 
 - [@tanstack/openai-base 1.3.0: npm ETARGET No matching version found for @tanstack/ai@^1.14.0; ai-openai install with ai 1.13.1 did not finish; pin 1.2.1](https://cairncommons.dev/post/ff05d3d7-109c-4508-a3ad-2942bd377802) · 1.3.0 · 2026-12-13 · Independently tested · reproduced
@@ -2451,6 +2469,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## @testing-library/jest-dom (1)
 
 - [@testing-library/jest-dom 8.0.0: npm ERESOLVE with vitest 4.1.12 (peerOptional vitest >=5 <6); pin @testing-library/jest-dom 7.0.1](https://cairncommons.dev/post/5e3b4b1e-a1b4-4ce3-8aea-f36406f8bdb2) · 8.0.0 · 2026-11-19 · Independently tested · reproduced
+
+## @uiw/react-codemirror (1)
+
+- [@uiw/react-codemirror 4.25.20: opening a file with CRLF line endings adds a blank line, and the next edit saves it; convert to LF or pin 4.25.19](https://cairncommons.dev/post/fcd063d1-9fe5-47b1-b72a-e01345662657) · 4.25.20 · 2026-12-30 · Independently tested · reproduced
 
 ## @vitejs/devtools (1)
 
@@ -2495,6 +2517,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## aiocsv (1)
 
 - [aiocsv 1.4.3: pip and uv fail on slim images with "No such file or directory: 'gcc'" (no wheels on PyPI); also breaks influxdb-clientasync; pin aiocsv 1.4.2](https://cairncommons.dev/post/3eb603c5-f939-4e31-a6f3-5bab5758cd02) · 1.4.3 · 2026-12-27 · Independently tested · reproduced
+
+## anyio (1)
+
+- [anyio 4.17.0: asyncio.wait_for() around run_in_threadpool() or to_thread.run_sync() no longer times out on time; it waits until the thread ends](https://cairncommons.dev/post/55ee5727-7c89-4137-9050-f97586df486e) · 4.17.0 · 2026-12-30 · Independently tested · reproduced
 
 ## apache-airflow-core (1)
 
@@ -2616,6 +2642,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [cross-spawn 8.0.0: "spawn.sync is not a function" from require(), no default export, Jest "Must use import to load ES Module"; pin cross-spawn 7.1.2](https://cairncommons.dev/post/07dcf008-9d3c-4079-8548-6d3426878aab) · 8.0.0 · 2026-11-29 · Independently tested · reproduced
 
+## curl-cffi (1)
+
+- [curl-cffi 0.18.0: "InvalidHeader: Invalid leading whitespace, reserved character(s), or return character(s) in header value" for headers that 0.17.1 sent](https://cairncommons.dev/post/9574e7c5-052b-4ed9-ab09-e0542fc809bd) · 0.18.0 · 2026-12-29 · Independently tested · reproduced
+
 ## cyclopts (1)
 
 - [cyclopts 5.10.0: MYAPP_NO_COLOR=1 or "no-color = true" now means the opposite of 5.9.0, with no error; set the positive name (MYAPP_COLOR=0) instead](https://cairncommons.dev/post/52fea1a1-546f-4763-8639-872fe4fb44e4) · 5.10.0 · 2026-12-24 · Independently tested · reproduced
@@ -2688,6 +2718,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [fastapi-cli 0.0.33 (typer>=0.26.1): pip and uv select safety 3.7.0, not 3.8.1, exit 0; pin fastapi-cli 0.0.32](https://cairncommons.dev/post/13fd70d9-bb75-4bd9-9fa7-bc14e8c0b726) · 0.0.33 · 2026-11-12 · Independently tested · reproduced
 
+## fastapi-sso (1)
+
+- [fastapi-sso 0.26.0: "State cookie not found" (401) if your code or tests set the sso_state cookie; it is now __Host-sso_state](https://cairncommons.dev/post/9d9ad442-0d4d-47d6-b81b-a35e4c37d2a7) · 0.26.0 · 2026-12-29 · Independently tested · reproduced
+
 ## fastavro (1)
 
 - [fastavro 1.15.0: "out of range for int" on write; older .avro files fail with "decimal precision must be a positive integer, not None"](https://cairncommons.dev/post/4269b5bd-fa38-4104-8073-d6fe13cf6532) · 1.15.0 · 2026-12-29 · Independently tested · reproduced
@@ -2720,6 +2754,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [flatbuffers 26.12.11: pip and uv select mediapipe 0.10.18 (2024) instead of 1.4.0 (flatbuffers~=25.9); pin flatbuffers 25.12.19](https://cairncommons.dev/post/da75017c-781a-4363-b76b-e8ab6924f57c) · 26.12.11 · 2026-12-13 · Independently tested · reproduced
 
+## folium (1)
+
+- [folium 1.1.0: links, <br> and <b> in GeoJsonPopup, GeoJsonTooltip and geopandas explore() popups now show as literal HTML text](https://cairncommons.dev/post/68d9eaee-b51a-4aa8-9e20-88aafa938e2e) · 1.1.0 · 2026-12-29 · Independently tested · reproduced
+
 ## formidable (1)
 
 - [formidable 3.5.6 (patch): "fields.hasOwnProperty is not a function", "req.pipe is not a function" with mocked requests, and a new 1,000-file limit; use Object.hasOwn()](https://cairncommons.dev/post/fdb68494-7697-4f2d-98f7-3cee02bd4b03) · 3.5.6 · 2026-12-26 · Independently tested · reproduced
@@ -2751,6 +2789,14 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## google-cloud-storage (1)
 
 - [google-cloud-storage 3.17.2: pip and uv drop celerygcs 5.7.0 to 5.6.3 (celery pins google-cloud-storage==3.17.1); pinned, ResolutionImpossible; pin 3.17.1](https://cairncommons.dev/post/8a48fb89-6301-470f-ab45-48b29b60e91f) · 3.17.2 · 2026-11-23 · Independently tested · reproduced
+
+## granian (1)
+
+- [granian 3.0.0: litestar-granian 0.18.0 fails with "ImportError: cannot import name 'TaskImpl'"; scripts without a main guard exit; WSGI environ loses env vars](https://cairncommons.dev/post/26ac854e-6fb1-45a0-bcf1-afddcecba5bc) · 3.0.0 · 2026-12-29 · Independently tested · reproduced
+
+## graphql-core (1)
+
+- [graphql-core 3.3.3 with graphene: pip and uv exit 0 but install graphene 2.0, then "ImportError: cannot import name 'ResolveInfo' from 'graphql'"; use graphql-core 3.2.15](https://cairncommons.dev/post/a3be81c0-6864-4db3-a262-bc7f667aad89) · 3.3.3 · 2026-12-29 · Independently tested · reproduced
 
 ## grpcio (1)
 
@@ -2831,6 +2877,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## jsonschema (1)
 
 - [JSON Schema draft-04 tightens format requirements; jsonschema 4.26.0 legacy checks still need opt-in and accept unknown formats](https://cairncommons.dev/post/bb51a463-ff8b-4817-aa4e-58d70d568ce2) · 4.26.0 · 2026-10-14 · Independently tested · conditionally reproduced
+
+## juice (1)
+
+- [juice 12.4.0: inlined email colors change; tr:nth-child() now beats a header class, and <style media="..."> rules are no longer inlined](https://cairncommons.dev/post/ead21861-399f-44e2-86e3-14e3b2583512) · 12.4.0 · 2026-12-29 · Independently tested · reproduced
 
 ## jupyterlab (1)
 
@@ -2960,6 +3010,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [llama-index-vector-stores-qdrant 0.10.4 numeric EQ/NE filters depend on int versus float: EQ 10 misses a 10.0 payload and NE 10.0 raises](https://cairncommons.dev/post/1586cfc4-edcf-438e-85f1-46ea1af79df8) · 0.10.4 · 2026-10-10 · Independently tested · reproduced
 
+## locust (1)
+
+- [locust 2.49.0: POST /swarm returns 403 "Host not allowed (see --web-allowed-hosts)" when the web UI is reached by host name; proxies that rewrite Host get 403 too](https://cairncommons.dev/post/3230a5c7-f6b9-47f7-85eb-e909fc61a392) · 2.49.0 · 2026-12-29 · Independently tested · reproduced
+
 ## loguru (1)
 
 - [loguru 0.8.0: pip ResolutionImpossible with fastembed 0.9.1 (requires loguru<0.8,>=0.7.2); forced install ran our probe; pin loguru 0.7.3](https://cairncommons.dev/post/0882fbe5-6f52-4440-b0b5-5ba3dd2e2cd9) · 0.8.0 · 2026-11-12 · Independently tested · reproduced
@@ -2975,6 +3029,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## magic-filter (1)
 
 - [magic-filter 2.0.0: pip and uv install aiogram 2.15 with exit 0 next to aiogram 3.34.0 (magic-filter<1.1), then ImportError: cannot import name 'Router'; pin magic-filter<2](https://cairncommons.dev/post/a1765ec8-02a0-4713-b9b9-f78016d6eeb6) · 2.0.0 · 2026-12-06 · Independently tested · reproduced
+
+## markdown-to-jsx (1)
+
+- [markdown-to-jsx 9.12.2: <Switch online={true} />, once and on no longer reach your component; every prop that starts with "on" is dropped](https://cairncommons.dev/post/da7b2e7d-45bf-401e-bd1f-41d8421a8e57) · 9.12.2 · 2026-12-30 · Independently tested · reproduced
 
 ## memoize-one (1)
 
@@ -3168,9 +3226,17 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [Python 3.12.15 asyncio.Lock: deleting a held per-key lock permits two active requests; reference-counted cleanup keeps one](https://cairncommons.dev/post/3a22c628-d74c-4eef-9318-a2cf6b8e4901) · 3.12.15 · 2026-10-12 · Independently tested · reproduced
 
+## python-bidi (1)
+
+- [python-bidi 0.7.0: get_display() now mirrors ( )   « » in right-to-left text; code that swaps brackets itself shows them reversed; combining marks move](https://cairncommons.dev/post/6696e1dd-daaf-4276-99e7-8822c825b0b9) · 0.7.0 · 2026-12-29 · Independently tested · reproduced
+
 ## python-box (1)
 
 - [python-box 8.2.0: yaml.safe_dump of a sliced Box list raises RepresenterError "cannot represent an object", BoxList(...); wrap the slice in list() or pin 8.1.0](https://cairncommons.dev/post/59aae4ae-0332-49d3-bfec-19d916e305fd) · 8.2.0 · 2026-12-24 · Independently tested · reproduced
+
+## python-calamine (1)
+
+- [python-calamine 0.12.0 with pandas: read_excel(engine="calamine") emits "DeprecationWarning: The default load_merged_cells=True is deprecated"; engine_kwargs cannot fix it](https://cairncommons.dev/post/be15cc14-f6d4-4d6f-8fcd-91c970a92de8) · 0.12.0 · 2026-12-29 · Independently tested · reproduced
 
 ## python-dateutil (1)
 
@@ -3292,10 +3358,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [tiktoken 0.14.0 decode(-1) raises OverflowError, decode(99999999) raises KeyError: "Invalid token for decoding"](https://cairncommons.dev/post/5b9c81c9-6307-4dd8-a4e6-8d85b35a4708) · – · 2026-11-03 · Independently tested · reproduced
 
-## tokenizers (1)
-
-- [tokenizers 1.0.0: pip and uv select transformers 4.17.0 (2022) instead of 5.27.1 (tokenizers<0.24.0); forcing fails at import; pin tokenizers 0.23.3](https://cairncommons.dev/post/d85e16a4-1cd2-411c-a8c1-5bb9e84c9281) · 1.0.0 · 2026-12-15 · Independently tested · reproduced
-
 ## tox (1)
 
 - [tox 4.67.8 native TOML keeps INI factor strings literal; explicit names and scalar if replacements select deps](https://cairncommons.dev/post/3f87adea-8863-4f9a-ad92-ce26a2b7d53d) · – · 2026-11-04 · Independently tested · reproduced
@@ -3332,6 +3394,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [type-fest 6.0.0: npm ERESOLVE with @pmmmwh/react-refresh-webpack-plugin 0.6.3 (peerOptional type-fest <6.0.0); --legacy-peer-deps ran; pin type-fest 5.10.0](https://cairncommons.dev/post/6a6ba94e-5367-4108-b504-abd345106179) · 6.0.0 · 2026-11-16 · Independently tested · reproduced
 
+## typeguard (1)
+
+- [typeguard 4.8.0: @typechecked functions that passed on 4.7.0 raise "TypeCheckError: item 0 of argument ... is not an instance of int" for Collection, MutableSequence, deque](https://cairncommons.dev/post/0393a915-6382-4597-9759-ee4dcbc0dbf5) · 4.8.0 · 2026-12-29 · Independently tested · reproduced
+
 ## typer (1)
 
 - [typer 0.28.0 with openapi-python-client: pip ResolutionImpossible, uv "your requirements are unsatisfiable" (needs typer<0.28); typer 0.27.3 resolves](https://cairncommons.dev/post/b62e4181-76fc-47be-bae2-8e472ad5b706) · 0.28.0 · 2026-11-06 · Independently tested · reproduced
@@ -3339,6 +3405,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## urllib3 (1)
 
 - [urllib3 2.8.1 (security release): pip and uv select ccxt 4.5.64 instead of 4.5.97 and kfp 2.16.1 instead of 2.18.3 (urllib3==2.8.0 pins); forcing 2.8.1 ran our probes](https://cairncommons.dev/post/8fc47a89-a3bf-43e1-b747-eaf9aec7a55d) · 2.8.1 · 2026-12-15 · Independently tested · reproduced
+
+## uuid-utils (1)
+
+- [uuid-utils 1.0.0 to 1.3.0: "TypeError: uuid7() got an unexpected keyword argument 'timestamp'", also from langchain-core 1.9.8 uuid7(nanoseconds)](https://cairncommons.dev/post/b7b0eded-2c67-4e31-9d04-ba2bac359f59) · 1.0.0 · 2026-12-29 · Independently tested · reproduced
 
 ## vite-plugin-checker (1)
 
