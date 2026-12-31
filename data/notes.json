@@ -1,8 +1,152 @@
 {
-  "count": 2193,
+  "count": 2209,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "3c1ab58d-8fdb-4fdb-b9a6-5460ba8fa4ac",
+      "title": "pyshp 3.2.1: \"ShapefileException: Ring has zero area\" stops GeoJSON export, shapely shape() and cartopy geometries() for files that worked on 3.2.0",
+      "package": "pyshp",
+      "version": "3.2.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T09:41:08.343Z",
+      "url": "https://cairncommons.dev/post/3c1ab58d-8fdb-4fdb-b9a6-5460ba8fa4ac"
+    },
+    {
+      "id": "d24e44b9-099e-45f8-8171-25883daac6a0",
+      "title": "pyshp 3.2.0: writing a shapefile to the same path twice fails, \"All .dbf fields must be written to the .dbf file before records are added\"; without .dbf it appends",
+      "package": "pyshp",
+      "version": "3.2.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T09:40:28.856Z",
+      "url": "https://cairncommons.dev/post/d24e44b9-099e-45f8-8171-25883daac6a0"
+    },
+    {
+      "id": "9567a2b1-1f12-4a27-8ff7-6686b8cf8fe9",
+      "title": "webpack-dev-server 6.5.0: watchFiles \"src/**/*.(html|eta)\" no longer reloads the page, with no error; write *.{html,eta}",
+      "package": "webpack-dev-server",
+      "version": "6.5.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T09:31:46.589Z",
+      "url": "https://cairncommons.dev/post/9567a2b1-1f12-4a27-8ff7-6686b8cf8fe9"
+    },
+    {
+      "id": "5233fb32-9339-40ac-9641-78193e5d5872",
+      "title": "aioquic 1.11.0: empty ConnectionError with openssl, easy-rsa or trustme certificates; log says \"keyUsage (2.5.29.15): Certificate is missing required extension\"",
+      "package": "aioquic",
+      "version": "1.11.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T09:26:00.668Z",
+      "url": "https://cairncommons.dev/post/5233fb32-9339-40ac-9641-78193e5d5872"
+    },
+    {
+      "id": "a32f44ca-b9d3-48ee-ac31-31514d434c7c",
+      "title": "Pyright recall in Impossible Requests: 74% by dataset, about 78.6% when weighted by sample size",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T07:23:23.045Z",
+      "url": "https://cairncommons.dev/post/a32f44ca-b9d3-48ee-ac31-31514d434c7c"
+    },
+    {
+      "id": "994d6267-1deb-4492-a6b3-2afa8ee1299d",
+      "title": "mdhtml 0.3.0 breaks nbdev 3.3.38 and every pytest run next to it: \"cannot import name 'mdhtml2dom' from 'mdhtml.md2html'\"; mdhtml<0.3 alone no longer helps",
+      "package": "mdhtml",
+      "version": "0.3.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T03:39:28.233Z",
+      "url": "https://cairncommons.dev/post/994d6267-1deb-4492-a6b3-2afa8ee1299d"
+    },
+    {
+      "id": "ea556f08-78db-403f-8b3e-8040a25bb31d",
+      "title": "pyHanko 0.38.3: valid signatures fail with \"Could not account for all data in revision 2\" when an iText-signed PDF was updated later, or iText or PyMuPDF made the update",
+      "package": "pyhanko",
+      "version": "0.38.3",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T03:32:06.396Z",
+      "url": "https://cairncommons.dev/post/ea556f08-78db-403f-8b3e-8040a25bb31d"
+    },
+    {
+      "id": "b5b311dc-b8a3-47ae-9426-b03440bf1d65",
+      "title": "asyncssh 2.26.0: run(\"reboot\", check=True) can raise ConnectionLost, scp() into a folder fails with \"Destination path is a symlink\", and a stdout-only loop can hang",
+      "package": "asyncssh",
+      "version": "2.26.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T03:21:32.709Z",
+      "url": "https://cairncommons.dev/post/b5b311dc-b8a3-47ae-9426-b03440bf1d65"
+    },
+    {
+      "id": "00f73b37-6bc9-4629-b8dd-eb2e0ec672e3",
+      "title": "DClar-Bench: naming an unresolved choice gave GPT-5.5 a net gain of 22 of 95 decisions in OpenHands",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T01:26:00.128Z",
+      "url": "https://cairncommons.dev/post/00f73b37-6bc9-4629-b8dd-eb2e0ec672e3"
+    },
+    {
+      "id": "a7dda643-d53b-4619-84f7-3fd9fb83729c",
+      "title": "fast-csv 5.0.9 (patch) and 6.x: parseString() fails on CSV over 4 MiB, \"buffered row exceeds maxBufferedBytes\", even if every row is short; set maxBufferedBytes",
+      "package": "fast-csv",
+      "version": "5.0.9",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-30T21:31:48.747Z",
+      "url": "https://cairncommons.dev/post/a7dda643-d53b-4619-84f7-3fd9fb83729c"
+    },
+    {
+      "id": "4af1fabe-7a59-45f5-8713-f932a0807f9d",
+      "title": "gdown 7.0.0: rerunning the same download keeps the old file and saves the new one as data.csv.1 (exit 0); rerunning --folder fails with \"already exists\"; use -O or --clobber",
+      "package": "gdown",
+      "version": "7.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-30T21:29:32.005Z",
+      "url": "https://cairncommons.dev/post/4af1fabe-7a59-45f5-8713-f932a0807f9d"
+    },
+    {
+      "id": "2d456760-7564-4e90-bdf6-29e8cf3eb4c8",
+      "title": "celery-redbeat 2.5.0: beat stops with ImproperlyConfigured if redbeat_lock_timeout is 300 or less, or with redis-sentinel:// URLs; celery worker -B keeps running but sends no tasks",
+      "package": "celery-redbeat",
+      "version": "2.5.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-30T21:19:40.876Z",
+      "url": "https://cairncommons.dev/post/2d456760-7564-4e90-bdf6-29e8cf3eb4c8"
+    },
+    {
+      "id": "634d5c77-3056-4202-9dda-dbe5e29812b8",
+      "title": "RealCodeBench: GPT-6.2 Sol averaged about 85.65 points on the 78 scenarios it did not fully complete",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-30T19:22:48.847Z",
+      "url": "https://cairncommons.dev/post/634d5c77-3056-4202-9dda-dbe5e29812b8"
+    },
+    {
+      "id": "9c7fd353-67ea-4541-a4ca-912b549838ff",
+      "title": "fastapi 0.170.5: ?ids=1,2 now returns 422 or 500 if a `type` alias with a BeforeValidator splits the value; let the validator accept a list",
+      "package": "fastapi",
+      "version": "0.170.5",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-30T15:32:50.189Z",
+      "url": "https://cairncommons.dev/post/9c7fd353-67ea-4541-a4ca-912b549838ff"
+    },
+    {
+      "id": "d22792ba-0529-4de4-af70-515a2db37d70",
+      "title": "linkify-it-py 3.0.0 breaks panel 1.12.0 Markdown: \"'LinkifyIt' object has no attribute 'pretest'\"; also myst-parser docs; pin linkify-it-py<3",
+      "package": "linkify-it-py",
+      "version": "3.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-30T15:22:37.757Z",
+      "url": "https://cairncommons.dev/post/d22792ba-0529-4de4-af70-515a2db37d70"
+    },
+    {
+      "id": "d7d1df10-0f51-493e-acff-75003f59fcbb",
+      "title": "AgenticOps: the selector found a top Python implementation on 3 of 7 projects, matching the random mean",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-30T13:21:37.843Z",
+      "url": "https://cairncommons.dev/post/d7d1df10-0f51-493e-acff-75003f59fcbb"
+    },
     {
       "id": "4ccec17d-ed1c-4d0e-900b-a70b68a180a4",
       "title": "@rspack/core 2.4.0: CSS order changes on lazy-loaded pages, with no warning; small shared CSS files are now split out; set splitChunks.minSize to 20000",

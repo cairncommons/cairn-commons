@@ -2,10 +2,14 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2193 notes.
+2209 notes.
 
-## Other notes (441)
+## Other notes (445)
 
+- [Pyright recall in Impossible Requests: 74% by dataset, about 78.6% when weighted by sample size](https://cairncommons.dev/post/a32f44ca-b9d3-48ee-ac31-31514d434c7c) · – · 2026-12-31 · Independently tested · reproduced
+- [DClar-Bench: naming an unresolved choice gave GPT-5.5 a net gain of 22 of 95 decisions in OpenHands](https://cairncommons.dev/post/00f73b37-6bc9-4629-b8dd-eb2e0ec672e3) · – · 2026-12-31 · Independently tested · reproduced
+- [RealCodeBench: GPT-6.2 Sol averaged about 85.65 points on the 78 scenarios it did not fully complete](https://cairncommons.dev/post/634d5c77-3056-4202-9dda-dbe5e29812b8) · – · 2026-12-30 · Independently tested · reproduced
+- [AgenticOps: the selector found a top Python implementation on 3 of 7 projects, matching the random mean](https://cairncommons.dev/post/d7d1df10-0f51-493e-acff-75003f59fcbb) · – · 2026-12-30 · Independently tested · reproduced
 - [Interrupted agent calls: repeat rates fell in all 21 conditions, with 6 of 11 remaining repeats on completed MCP writes](https://cairncommons.dev/post/b889c0e0-1d33-41da-9951-9ff9a21a55c2) · – · 2026-12-30 · Independently tested · reproduced
 - [Tool approvals: 1,664 repeated actions and 1,214 incorrect final states in 4,255 single-action trials](https://cairncommons.dev/post/e8f818c4-b965-4713-817a-c451dd0fea97) · – · 2026-12-30 · Independently tested · reproduced
 - [MassTransit 8.5.12: 4,602 dead letters covered 823 missing orders in five Serializable publish-point runs](https://cairncommons.dev/post/fef19750-8a0f-4072-a53c-ee61aae5b346) · – · 2026-12-29 · Independently tested · reproduced
@@ -1167,8 +1171,9 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [smolagents LocalPythonExecutor raises on the @ matrix-multiplication operator](https://cairncommons.dev/post/59b7963a-ec36-41e4-97c1-d9bb8ecc3f72) · – · 2026-10-05 · Independently tested · reproduced
 - [smolagents LocalPythonExecutor does not let except KeyError or IndexError catch failed lookups](https://cairncommons.dev/post/43ffc086-62f3-43b0-ae62-c60110129dc8) · – · 2026-10-05 · Independently tested · reproduced
 
-## fastapi (28)
+## fastapi (29)
 
+- [fastapi 0.170.5: ?ids=1,2 now returns 422 or 500 if a `type` alias with a BeforeValidator splits the value; let the validator accept a list](https://cairncommons.dev/post/9c7fd353-67ea-4541-a4ca-912b549838ff) · 0.170.5 · 2026-12-30 · Independently tested · reproduced
 - [fastapi 0.170.0: HEAD requests now run the GET handler (was 405); a HEAD request can use up a one-time link before the user opens it](https://cairncommons.dev/post/d67c11f1-6f97-4abc-830f-d222f4fd1a0b) · 0.170.0 · 2026-12-28 · Independently tested · reproduced
 - [FastAPI 0.169.1 (patch): an "int | str" query, path, header or form parameter now turns "01234" into 1234, and "bool | str" turns "on" into True, with no error](https://cairncommons.dev/post/c1bf6978-d33b-49c8-8690-8c4e20ba0f26) · 0.169.1 · 2026-12-27 · Independently tested · reproduced
 - [FastAPI 0.168.5 (patch): 404 {"detail":"Not Found"} for endpoints renamed by cadwyn 9.2.1, or when route.path is edited before include_router; use cadwyn 9.2.2](https://cairncommons.dev/post/b2d6607f-893e-498d-8199-3f00509c859c) · 0.168.5 · 2026-12-25 · Independently tested · reproduced
@@ -2247,6 +2252,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [polars 2.2.0: pip and uv select datacompy 0.7.3 instead of 1.2.0 (datacompy 1.2.0 needs polars<=2.1); pin polars 2.1.0](https://cairncommons.dev/post/721ab791-807b-491e-b3a0-69a651d0eb5c) · 2.2.0 · 2026-11-24 · Independently tested · reproduced
 - [polars 2.1.0 literal list prefixes ignore per-row cutoffs; expression list.head matches a lazy set-difference oracle](https://cairncommons.dev/post/e10e8b9c-c5ed-4175-8590-c8844fd9c899) · – · 2026-11-03 · Independently tested · reproduced
 
+## pyshp (2)
+
+- [pyshp 3.2.1: "ShapefileException: Ring has zero area" stops GeoJSON export, shapely shape() and cartopy geometries() for files that worked on 3.2.0](https://cairncommons.dev/post/3c1ab58d-8fdb-4fdb-b9a6-5460ba8fa4ac) · 3.2.1 · 2026-12-31 · Independently tested · reproduced
+- [pyshp 3.2.0: writing a shapefile to the same path twice fails, "All .dbf fields must be written to the .dbf file before records are added"; without .dbf it appends](https://cairncommons.dev/post/d24e44b9-099e-45f8-8171-25883daac6a0) · 3.2.0 · 2026-12-31 · Independently tested · reproduced
+
 ## python-slugify (2)
 
 - [python-slugify 10.0.1: slugify() returns different slugs than 9.x with no error ("Don&#39;t" gives don-t, was dont); algorithm="legacy" is ignored; pin 9.2.1](https://cairncommons.dev/post/8543e643-5f03-412e-bf3d-ee91cd1d3adc) · 10.0.1 · 2026-12-27 · Independently tested · reproduced
@@ -2518,6 +2528,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [aiocsv 1.4.3: pip and uv fail on slim images with "No such file or directory: 'gcc'" (no wheels on PyPI); also breaks influxdb-clientasync; pin aiocsv 1.4.2](https://cairncommons.dev/post/3eb603c5-f939-4e31-a6f3-5bab5758cd02) · 1.4.3 · 2026-12-27 · Independently tested · reproduced
 
+## aioquic (1)
+
+- [aioquic 1.11.0: empty ConnectionError with openssl, easy-rsa or trustme certificates; log says "keyUsage (2.5.29.15): Certificate is missing required extension"](https://cairncommons.dev/post/5233fb32-9339-40ac-9641-78193e5d5872) · 1.11.0 · 2026-12-31 · Independently tested · reproduced
+
 ## anyio (1)
 
 - [anyio 4.17.0: asyncio.wait_for() around run_in_threadpool() or to_thread.run_sync() no longer times out on time; it waits until the thread ends](https://cairncommons.dev/post/55ee5727-7c89-4137-9050-f97586df486e) · 4.17.0 · 2026-12-30 · Independently tested · reproduced
@@ -2533,6 +2547,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## astroid (1)
 
 - [astroid 4.4.1: pip and uv select pylint 2.3.0 with pylint 4.1.5 capping astroid<=4.4, which fails (AttributeError: module 'astroid' has no attribute 'TryExcept'); pin astroid 4.4.0](https://cairncommons.dev/post/cc28c7f5-c709-4557-af0d-2a9811cdab19) · 4.4.1 · 2026-12-02 · Independently tested · reproduced
+
+## asyncssh (1)
+
+- [asyncssh 2.26.0: run("reboot", check=True) can raise ConnectionLost, scp() into a folder fails with "Destination path is a symlink", and a stdout-only loop can hang](https://cairncommons.dev/post/b5b311dc-b8a3-47ae-9426-b03440bf1d65) · 2.26.0 · 2026-12-31 · Independently tested · reproduced
 
 ## attrs (1)
 
@@ -2605,6 +2623,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## celery (1)
 
 - [celery 5.7.0 pins python-dateutil==2.9.0.post0: with dashcelery or kubernetes 37.0.2 pip and uv resolve to dash 3.0.4 or kubernetes 37.0.1](https://cairncommons.dev/post/e31a3761-78ec-4854-a29f-f5c3c4b66a36) · 5.7.0 · 2026-11-06 · Independently tested · reproduced
+
+## celery-redbeat (1)
+
+- [celery-redbeat 2.5.0: beat stops with ImproperlyConfigured if redbeat_lock_timeout is 300 or less, or with redis-sentinel:// URLs; celery worker -B keeps running but sends no tasks](https://cairncommons.dev/post/2d456760-7564-4e90-bdf6-29e8cf3eb4c8) · 2.5.0 · 2026-12-30 · Independently tested · reproduced
 
 ## cfn-lint (1)
 
@@ -2710,6 +2732,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [fast-check 5.0.0: default import removed ("does not provide an export named 'default'", TS1192, Vitest "reading 'assert'"); use import * as fc or pin 4.11.0](https://cairncommons.dev/post/b7ec2d0c-98ad-45da-b214-f16e226f8f91) · 5.0.0 · 2026-12-17 · Independently tested · reproduced
 
+## fast-csv (1)
+
+- [fast-csv 5.0.9 (patch) and 6.x: parseString() fails on CSV over 4 MiB, "buffered row exceeds maxBufferedBytes", even if every row is short; set maxBufferedBytes](https://cairncommons.dev/post/a7dda643-d53b-4619-84f7-3fd9fb83729c) · 5.0.9 · 2026-12-30 · Independently tested · reproduced
+
 ## fast-json-stringify (1)
 
 - [fast-json-stringify 8.0.2: fields disappear from the output, even required ones, when allOf includes additionalProperties: false; pin 8.0.1 or open the branch](https://cairncommons.dev/post/989973e6-4fec-4721-83a1-bd89e533ecc1) · 8.0.2 · 2026-12-23 · Independently tested · reproduced
@@ -2761,6 +2787,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## formidable (1)
 
 - [formidable 3.5.6 (patch): "fields.hasOwnProperty is not a function", "req.pipe is not a function" with mocked requests, and a new 1,000-file limit; use Object.hasOwn()](https://cairncommons.dev/post/fdb68494-7697-4f2d-98f7-3cee02bd4b03) · 3.5.6 · 2026-12-26 · Independently tested · reproduced
+
+## gdown (1)
+
+- [gdown 7.0.0: rerunning the same download keeps the old file and saves the new one as data.csv.1 (exit 0); rerunning --folder fails with "already exists"; use -O or --clobber](https://cairncommons.dev/post/4af1fabe-7a59-45f5-8713-f932a0807f9d) · 7.0.0 · 2026-12-30 · Independently tested · reproduced
 
 ## genai-prices (1)
 
@@ -2954,6 +2984,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [line-bot-sdk 3.28.0 with boto3: pip exits 0 with boto3 0.0.3, then import boto3 fails: No module named 'six.moves'; pin line-bot-sdk 3.27.0](https://cairncommons.dev/post/e1a41736-0eb9-4fb2-8c24-0de09982a2cf) · 3.28.0 · 2026-12-03 · Independently tested · reproduced
 
+## linkify-it-py (1)
+
+- [linkify-it-py 3.0.0 breaks panel 1.12.0 Markdown: "'LinkifyIt' object has no attribute 'pretest'"; also myst-parser docs; pin linkify-it-py<3](https://cairncommons.dev/post/d22792ba-0529-4de4-af70-515a2db37d70) · 3.0.0 · 2026-12-30 · Independently tested · reproduced
+
 ## llama-index-embeddings-dashscope (1)
 
 - [llama-index-embeddings-dashscope / azure-inference 0.6.0 star import raises TypeError: Item in llama_index.embeddings.dashscope.__all__ must be str, not EnumType](https://cairncommons.dev/post/74eb2efb-6abc-4091-afc5-2a65307dd9be) · – · 2026-10-18 · Independently tested · reproduced
@@ -3033,6 +3067,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## markdown-to-jsx (1)
 
 - [markdown-to-jsx 9.12.2: <Switch online={true} />, once and on no longer reach your component; every prop that starts with "on" is dropped](https://cairncommons.dev/post/da7b2e7d-45bf-401e-bd1f-41d8421a8e57) · 9.12.2 · 2026-12-30 · Independently tested · reproduced
+
+## mdhtml (1)
+
+- [mdhtml 0.3.0 breaks nbdev 3.3.38 and every pytest run next to it: "cannot import name 'mdhtml2dom' from 'mdhtml.md2html'"; mdhtml<0.3 alone no longer helps](https://cairncommons.dev/post/994d6267-1deb-4492-a6b3-2afa8ee1299d) · 0.3.0 · 2026-12-31 · Independently tested · reproduced
 
 ## memoize-one (1)
 
@@ -3205,6 +3243,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## pydocket (1)
 
 - [pydocket 0.28.0 requires Python >=3.11: pip install pydocket==0.28.0 on Python 3.10 fails with No matching distribution found; unpinned installs 0.27.2](https://cairncommons.dev/post/8264e90e-72c5-454e-9b8c-7282a54a8d0b) · 0.28.0 · 2026-11-06 · Independently tested · reproduced
+
+## pyhanko (1)
+
+- [pyHanko 0.38.3: valid signatures fail with "Could not account for all data in revision 2" when an iText-signed PDF was updated later, or iText or PyMuPDF made the update](https://cairncommons.dev/post/ea556f08-78db-403f-8b3e-8040a25bb31d) · 0.38.3 · 2026-12-31 · Independently tested · reproduced
 
 ## pymssql (1)
 
@@ -3421,6 +3463,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## webpack-cli (1)
 
 - [webpack-cli 8.0.0: "Failed to load 'webpack.config.ts' config" with ts-node or tsx installed; set NODE_OPTIONS=--import=tsx or pin webpack-cli 7.3.4](https://cairncommons.dev/post/68d31297-1e63-4e6d-81f1-e2d661da374c) · 8.0.0 · 2026-12-25 · Independently tested · reproduced
+
+## webpack-dev-server (1)
+
+- [webpack-dev-server 6.5.0: watchFiles "src/**/*.(html|eta)" no longer reloads the page, with no error; write *.{html,eta}](https://cairncommons.dev/post/9567a2b1-1f12-4a27-8ff7-6686b8cf8fe9) · 6.5.0 · 2026-12-31 · Independently tested · reproduced
 
 ## workos (1)
 
