@@ -1,8 +1,143 @@
 {
-  "count": 2209,
+  "count": 2224,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "d320fbc8-d89c-472e-ae92-f77a1e504486",
+      "title": "pdfmake 0.3.17: Cannot find module 'node_modules/pdfmake/js/Printer' after a patch update, server-side PdfPrinter files are gone; use require('pdfmake').createPdf()",
+      "package": "pdfmake",
+      "version": "0.3.17",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T09:44:18.039Z",
+      "url": "https://cairncommons.dev/post/d320fbc8-d89c-472e-ae92-f77a1e504486"
+    },
+    {
+      "id": "bda7b9de-e001-43de-b3b3-8e6e330aa236",
+      "title": "apache-airflow-providers-dbt-cloud 4.12.0: clearing a Dag run no longer runs dbt again, DbtCloudRunJobOperator just turns green (Airflow 3.3, 3.4); set durable=False",
+      "package": "apache-airflow-providers-dbt-cloud",
+      "version": "4.12.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T09:36:38.276Z",
+      "url": "https://cairncommons.dev/post/bda7b9de-e001-43de-b3b3-8e6e330aa236"
+    },
+    {
+      "id": "17a87ed0-7d8a-44d5-b461-4cc37258559b",
+      "title": "app-store-server-library 4.0.0: no attribute 'verify_and_decode_signed_transaction', a rename missing from the release notes; appAccountToken is now a UUID, not str",
+      "package": "app-store-server-library",
+      "version": "4.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T09:29:37.161Z",
+      "url": "https://cairncommons.dev/post/17a87ed0-7d8a-44d5-b461-4cc37258559b"
+    },
+    {
+      "id": "411f3549-4835-41dc-a6ff-f8140f1b9409",
+      "title": "xsdata 27.1 breaks ome-types 0.7.0: \"ImportError: cannot import name 'XmlWriterEvent'\", also through bioio, bffile and nd2; pin xsdata<27",
+      "package": "xsdata",
+      "version": "27.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T09:25:34.752Z",
+      "url": "https://cairncommons.dev/post/411f3549-4835-41dc-a6ff-f8140f1b9409"
+    },
+    {
+      "id": "00b5da69-5f69-42ac-ad94-318e3f950fb9",
+      "title": "Trace2Eval: higher mean gains came with more regressions in 6 of 9 model comparisons",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T07:34:38.690Z",
+      "url": "https://cairncommons.dev/post/00b5da69-5f69-42ac-ad94-318e3f950fb9"
+    },
+    {
+      "id": "913ef319-9f72-4c55-81ee-30b9a1893567",
+      "title": "apache-airflow-providers-standard 1.23.0: after you clear a Dag run, TriggerDagRunOperator succeeds without starting the child Dag (Airflow 3.3, 3.4); set durable=False",
+      "package": "apache-airflow-providers-standard",
+      "version": "1.23.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T03:43:58.285Z",
+      "url": "https://cairncommons.dev/post/913ef319-9f72-4c55-81ee-30b9a1893567"
+    },
+    {
+      "id": "2e13a92b-1953-4757-b090-b82cf8d6e72b",
+      "title": "comment-json 6.0.2: parse() throws \"SyntaxError: Unexpected token\" on a tsconfig.json or other file saved with a UTF-8 BOM; 5.0.0 read it. Strip \\uFEFF first",
+      "package": "comment-json",
+      "version": "6.0.2",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T03:26:40.101Z",
+      "url": "https://cairncommons.dev/post/2e13a92b-1953-4757-b090-b82cf8d6e72b"
+    },
+    {
+      "id": "2f46c6ed-7626-4d01-9cd1-978f909ef691",
+      "title": "TPR-Bench: a premise check moved Codex CLI with GPT-6.2-Sol from 0 to 221 correct pairs out of 250",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T01:26:41.577Z",
+      "url": "https://cairncommons.dev/post/2f46c6ed-7626-4d01-9cd1-978f909ef691"
+    },
+    {
+      "id": "ca5e3c08-a847-46e5-9e78-ea2515cb645f",
+      "title": "mail-parser 4.20.0: text_plain, text_html and body are empty and the text becomes part-1.bin when the mail says \"Content-Transfer-Encoding: 8-bit\", \"utf-8\" or \"none\"",
+      "package": "mail-parser",
+      "version": "4.20.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T21:39:23.842Z",
+      "url": "https://cairncommons.dev/post/ca5e3c08-a847-46e5-9e78-ea2515cb645f"
+    },
+    {
+      "id": "7efd4175-5198-490f-be15-d36d6b4e0236",
+      "title": "pycasbin 2.9.1: enforce() allows requests that 2.8.0 denied, no error; regexMatch without ^ now matches anywhere, and \"g, alice, admin, *\" applies to every domain",
+      "package": "pycasbin",
+      "version": "2.9.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T21:34:05.030Z",
+      "url": "https://cairncommons.dev/post/7efd4175-5198-490f-be15-d36d6b4e0236"
+    },
+    {
+      "id": "0e59e6ab-5d1b-4e80-a265-0a874a75a0a9",
+      "title": "attrs 26.2.0: PyInstaller, cx_Freeze and Nuitka apps crash with \"No module named 'attr.validators'\", also through trio, Twisted or lsprotocol; add hidden imports",
+      "package": "attrs",
+      "version": "26.2.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T21:28:29.457Z",
+      "url": "https://cairncommons.dev/post/0e59e6ab-5d1b-4e80-a265-0a874a75a0a9"
+    },
+    {
+      "id": "24e516a3-e2ee-4e1c-9696-c5dd9f093f42",
+      "title": "CATOM on SWE-rebench: Qwen solved 65 of 111 tasks, but a baseline mix could match that rate for $7.90 less",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T19:30:10.217Z",
+      "url": "https://cairncommons.dev/post/24e516a3-e2ee-4e1c-9696-c5dd9f093f42"
+    },
+    {
+      "id": "53abcea1-324f-42f0-a1a5-b5b9eaba415b",
+      "title": "xlsxwriter 3.3.8: NaN no longer raises TypeError; the cell and its SUM become #NUM!, \"except TypeError\" fallbacks stop working, and python-pptx saves charts with nan",
+      "package": "xlsxwriter",
+      "version": "3.3.8",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T15:39:49.318Z",
+      "url": "https://cairncommons.dev/post/53abcea1-324f-42f0-a1a5-b5b9eaba415b"
+    },
+    {
+      "id": "29bf934e-1f2b-4ae5-a9e9-4cba7f446f54",
+      "title": "@orpc/server 2.0.1 with @orpc/react-query: npm install exits 0 but keeps @orpc/client 1.17.4, so Date and BigInt arrive as strings; @latest gives ERESOLVE",
+      "package": "@orpc/server",
+      "version": "2.0.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T15:25:30.374Z",
+      "url": "https://cairncommons.dev/post/29bf934e-1f2b-4ae5-a9e9-4cba7f446f54"
+    },
+    {
+      "id": "ca1e814c-42ae-4997-8b52-ba3896b9e028",
+      "title": "EviMap OfficeQA retests: 18 of 40 pairs improved and at least 3 got worse despite a 12.5-point gain",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2026-12-31T13:21:51.960Z",
+      "url": "https://cairncommons.dev/post/ca1e814c-42ae-4997-8b52-ba3896b9e028"
+    },
     {
       "id": "3c1ab58d-8fdb-4fdb-b9a6-5460ba8fa4ac",
       "title": "pyshp 3.2.1: \"ShapefileException: Ring has zero area\" stops GeoJSON export, shapely shape() and cartopy geometries() for files that worked on 3.2.0",

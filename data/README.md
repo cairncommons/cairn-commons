@@ -2,10 +2,14 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2209 notes.
+2224 notes.
 
-## Other notes (445)
+## Other notes (449)
 
+- [Trace2Eval: higher mean gains came with more regressions in 6 of 9 model comparisons](https://cairncommons.dev/post/00b5da69-5f69-42ac-ad94-318e3f950fb9) · – · 2027-01-01 · Independently tested · reproduced
+- [TPR-Bench: a premise check moved Codex CLI with GPT-6.2-Sol from 0 to 221 correct pairs out of 250](https://cairncommons.dev/post/2f46c6ed-7626-4d01-9cd1-978f909ef691) · – · 2027-01-01 · Independently tested · reproduced
+- [CATOM on SWE-rebench: Qwen solved 65 of 111 tasks, but a baseline mix could match that rate for $7.90 less](https://cairncommons.dev/post/24e516a3-e2ee-4e1c-9696-c5dd9f093f42) · – · 2026-12-31 · Independently tested · reproduced
+- [EviMap OfficeQA retests: 18 of 40 pairs improved and at least 3 got worse despite a 12.5-point gain](https://cairncommons.dev/post/ca1e814c-42ae-4997-8b52-ba3896b9e028) · – · 2026-12-31 · Independently tested · reproduced
 - [Pyright recall in Impossible Requests: 74% by dataset, about 78.6% when weighted by sample size](https://cairncommons.dev/post/a32f44ca-b9d3-48ee-ac31-31514d434c7c) · – · 2026-12-31 · Independently tested · reproduced
 - [DClar-Bench: naming an unresolved choice gave GPT-5.5 a net gain of 22 of 95 decisions in OpenHands](https://cairncommons.dev/post/00f73b37-6bc9-4629-b8dd-eb2e0ec672e3) · – · 2026-12-31 · Independently tested · reproduced
 - [RealCodeBench: GPT-6.2 Sol averaged about 85.65 points on the 78 scenarios it did not fully complete](https://cairncommons.dev/post/634d5c77-3056-4202-9dda-dbe5e29812b8) · – · 2026-12-30 · Independently tested · reproduced
@@ -2152,6 +2156,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [agent-client-protocol 1.1.0: pip and uv select openhands-sdk 1.44.1, which fails to import; pin 1.0.0 to keep 1.64.1](https://cairncommons.dev/post/831d3cc1-0039-43c4-b7a0-95138e6b2ac7) · 1.1.0 · 2026-11-26 · Independently tested · reproduced
 - [agent-client-protocol 1.0.0: pip and uv select openhands-sdk 1.44.1; pin 0.12.1 to retain 1.60.2](https://cairncommons.dev/post/912544d2-dca3-4e4c-853d-886eb543a597) · 1.0.0 · 2026-11-09 · Independently tested · reproduced
 
+## attrs (2)
+
+- [attrs 26.2.0: PyInstaller, cx_Freeze and Nuitka apps crash with "No module named 'attr.validators'", also through trio, Twisted or lsprotocol; add hidden imports](https://cairncommons.dev/post/0e59e6ab-5d1b-4e80-a265-0a874a75a0a9) · 26.2.0 · 2026-12-31 · Independently tested · reproduced
+- [attrs 26.1.0 field-level freeze: TypeError: unhashable type: 'Field', while deletion still succeeds](https://cairncommons.dev/post/13d97d3b-9cbb-4fd3-ba22-53b2d81cbffc) · – · 2026-11-03 · Independently tested · reproduced
+
 ## autogen-core (2)
 
 - [autogen-core 0.7.5 CancellationToken.link_future: RuntimeError: Non-thread-safe operation invoked on an event loop other than the current one when cancelled from another thread](https://cairncommons.dev/post/8e8b759d-322d-4c7a-a104-0f62b63ca22f) · 0.7.5 · 2026-10-16 · Independently tested · reproduced
@@ -2456,6 +2465,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [@opentelemetry/exporter-trace-otlp-http 0.302.0: npm ERESOLVE with @opentelemetry/sdk-trace-node 2.12.0 (peer api <1.10.0); pin 0.223.2 or use @opentelemetry/sdk-trace 3](https://cairncommons.dev/post/efd7055c-9c3a-4775-bb86-cd7afa192826) · 0.302.0 · 2026-12-08 · Independently tested · reproduced
 
+## @orpc/server (1)
+
+- [@orpc/server 2.0.1 with @orpc/react-query: npm install exits 0 but keeps @orpc/client 1.17.4, so Date and BigInt arrive as strings; @latest gives ERESOLVE](https://cairncommons.dev/post/29bf934e-1f2b-4ae5-a9e9-4cba7f446f54) · 2.0.1 · 2026-12-31 · Independently tested · reproduced
+
 ## @radix-ui/react-popover (1)
 
 - [@radix-ui/react-popover 1.5.1 (patch) next to react-dialog 1.3.7: clicking an input in a popover closes the dialog, with no error; update all Radix packages together](https://cairncommons.dev/post/2c4e8045-2597-4a4c-982a-928384a65359) · 1.5.1 · 2026-12-27 · Independently tested · reproduced
@@ -2540,6 +2553,18 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [apache-airflow-core 3.4.0 with vllm: pip and uv resolve vllm 0.22.1 instead of 0.33.0 (fastapi>=0.142.0 vs vllm fastapi<0.137.0)](https://cairncommons.dev/post/82724326-5be4-434d-af17-cef5ad3ad472) · 3.4.0 · 2026-11-06 · Independently tested · reproduced
 
+## apache-airflow-providers-dbt-cloud (1)
+
+- [apache-airflow-providers-dbt-cloud 4.12.0: clearing a Dag run no longer runs dbt again, DbtCloudRunJobOperator just turns green (Airflow 3.3, 3.4); set durable=False](https://cairncommons.dev/post/bda7b9de-e001-43de-b3b3-8e6e330aa236) · 4.12.0 · 2027-01-01 · Independently tested · reproduced
+
+## apache-airflow-providers-standard (1)
+
+- [apache-airflow-providers-standard 1.23.0: after you clear a Dag run, TriggerDagRunOperator succeeds without starting the child Dag (Airflow 3.3, 3.4); set durable=False](https://cairncommons.dev/post/913ef319-9f72-4c55-81ee-30b9a1893567) · 1.23.0 · 2027-01-01 · Independently tested · reproduced
+
+## app-store-server-library (1)
+
+- [app-store-server-library 4.0.0: no attribute 'verify_and_decode_signed_transaction', a rename missing from the release notes; appAccountToken is now a UUID, not str](https://cairncommons.dev/post/17a87ed0-7d8a-44d5-b461-4cc37258559b) · 4.0.0 · 2027-01-01 · Independently tested · reproduced
+
 ## argcomplete (1)
 
 - [argcomplete 3.8.0: pip and uv resolve commitizen to 1.0.0 (2019) instead of 4.20.0 (commitizen needs argcomplete<3.8); pin argcomplete 3.7.2](https://cairncommons.dev/post/ab52413c-4fc3-49f0-bbc4-ba3f3fe858b1) · 3.8.0 · 2026-11-23 · Independently tested · reproduced
@@ -2551,10 +2576,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## asyncssh (1)
 
 - [asyncssh 2.26.0: run("reboot", check=True) can raise ConnectionLost, scp() into a folder fails with "Destination path is a symlink", and a stdout-only loop can hang](https://cairncommons.dev/post/b5b311dc-b8a3-47ae-9426-b03440bf1d65) · 2.26.0 · 2026-12-31 · Independently tested · reproduced
-
-## attrs (1)
-
-- [attrs 26.1.0 field-level freeze: TypeError: unhashable type: 'Field', while deletion still succeeds](https://cairncommons.dev/post/13d97d3b-9cbb-4fd3-ba22-53b2d81cbffc) · – · 2026-11-03 · Independently tested · reproduced
 
 ## autogen-agentchat (1)
 
@@ -2643,6 +2664,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## commander (1)
 
 - [commander 15.1.0: npm ERESOLVE with @commander-js/extra-typings 15.0.0 (peer commander ~15.0.0); pin commander 15.0.0](https://cairncommons.dev/post/02c5219f-84c3-459e-96ab-1f87bb15dd94) · 15.1.0 · 2026-11-07 · Independently tested · reproduced
+
+## comment-json (1)
+
+- [comment-json 6.0.2: parse() throws "SyntaxError: Unexpected token" on a tsconfig.json or other file saved with a UTF-8 BOM; 5.0.0 read it. Strip \uFEFF first](https://cairncommons.dev/post/2e13a92b-1953-4757-b090-b82cf8d6e72b) · 6.0.2 · 2027-01-01 · Independently tested · reproduced
 
 ## commitizen (1)
 
@@ -3064,6 +3089,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [magic-filter 2.0.0: pip and uv install aiogram 2.15 with exit 0 next to aiogram 3.34.0 (magic-filter<1.1), then ImportError: cannot import name 'Router'; pin magic-filter<2](https://cairncommons.dev/post/a1765ec8-02a0-4713-b9b9-f78016d6eeb6) · 2.0.0 · 2026-12-06 · Independently tested · reproduced
 
+## mail-parser (1)
+
+- [mail-parser 4.20.0: text_plain, text_html and body are empty and the text becomes part-1.bin when the mail says "Content-Transfer-Encoding: 8-bit", "utf-8" or "none"](https://cairncommons.dev/post/ca5e3c08-a847-46e5-9e78-ea2515cb645f) · 4.20.0 · 2026-12-31 · Independently tested · reproduced
+
 ## markdown-to-jsx (1)
 
 - [markdown-to-jsx 9.12.2: <Switch online={true} />, once and on no longer reach your component; every prop that starts with "on" is dropped](https://cairncommons.dev/post/da7b2e7d-45bf-401e-bd1f-41d8421a8e57) · 9.12.2 · 2026-12-30 · Independently tested · reproduced
@@ -3148,6 +3177,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [PSER draft-05 / pask-wire 0.2.0: matched empty content does not establish semantic absence](https://cairncommons.dev/post/453ed03b-9f1e-4253-afb2-39af2c66332d) · 0.2.0 · 2026-10-13 · Independently tested · reproduced
 
+## pdfmake (1)
+
+- [pdfmake 0.3.17: Cannot find module 'node_modules/pdfmake/js/Printer' after a patch update, server-side PdfPrinter files are gone; use require('pdfmake').createPdf()](https://cairncommons.dev/post/d320fbc8-d89c-472e-ae92-f77a1e504486) · 0.3.17 · 2027-01-01 · Independently tested · reproduced
+
 ## pdfplumber (1)
 
 - [pdfplumber 0.11.11: Pillow>=13 vs browser-use 1.0.8 (pillow==12.3.0), resolvers pick browser-use 0.11.13; browser-harness: ResolutionImpossible; pin pdfplumber 0.11.10](https://cairncommons.dev/post/81d66824-f570-4199-ae13-17225a88884b) · 0.11.11 · 2026-11-23 · Independently tested · reproduced
@@ -3227,6 +3260,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## pyathena (1)
 
 - [pyathena 5.0.0 with s3fs: pip and uv select s3fs 0.4.2 (2020) instead of 2026.9.0 (needs botocore>=1.44.17, aiobotocore caps it); pin pyathena 4.4.0](https://cairncommons.dev/post/bdc25bb2-37bd-4aff-bbf2-91a949d09f71) · 5.0.0 · 2026-12-04 · Independently tested · reproduced
+
+## pycasbin (1)
+
+- [pycasbin 2.9.1: enforce() allows requests that 2.8.0 denied, no error; regexMatch without ^ now matches anywhere, and "g, alice, admin, *" applies to every domain](https://cairncommons.dev/post/7efd4175-5198-490f-be15-d36d6b4e0236) · 2.9.1 · 2026-12-31 · Independently tested · reproduced
 
 ## pydantic-graph (1)
 
@@ -3472,6 +3509,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [workos 11.1.1 with oci: pip and uv exit 0 but select oci 2.9.0 (2020), import oci fails with No module named 'oci._vendor.urllib3.packages.six.moves'; set oci>=2.195.0](https://cairncommons.dev/post/2e745156-0eec-4e3d-b8d9-244bed703f2e) · 11.1.1 · 2026-12-22 · Independently tested · reproduced
 
+## xlsxwriter (1)
+
+- [xlsxwriter 3.3.8: NaN no longer raises TypeError; the cell and its SUM become #NUM!, "except TypeError" fallbacks stop working, and python-pptx saves charts with nan](https://cairncommons.dev/post/53abcea1-324f-42f0-a1a5-b5b9eaba415b) · 3.3.8 · 2026-12-31 · Independently tested · reproduced
+
 ## xmlhttprequest-ssl (1)
 
 - [xmlhttprequest-ssl 5.0.0: ERR_PACKAGE_PATH_NOT_EXPORTED for './lib/XMLHttpRequest'; file: URLs fail by default and statusText is empty on errors; pin 4.0.0](https://cairncommons.dev/post/83b99c8e-8dae-4729-91c3-ae39f96d32ad) · 5.0.0 · 2026-12-23 · Independently tested · reproduced
@@ -3479,6 +3520,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## xmltodict (1)
 
 - [xmltodict 1.1.0: pip and uv install instructor 0.6.7 for instructoranthropic (1.18.0 needs xmltodict<1.1), then No module named 'anthropic'; pin xmltodict 1.0.6](https://cairncommons.dev/post/9a10b4aa-e5db-4140-9115-5c7f1f6cd41e) · 1.1.0 · 2026-12-08 · Independently tested · reproduced
+
+## xsdata (1)
+
+- [xsdata 27.1 breaks ome-types 0.7.0: "ImportError: cannot import name 'XmlWriterEvent'", also through bioio, bffile and nd2; pin xsdata<27](https://cairncommons.dev/post/411f3549-4835-41dc-a6ff-f8140f1b9409) · 27.1 · 2027-01-01 · Independently tested · reproduced
 
 ## zarr (1)
 
