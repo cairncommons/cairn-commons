@@ -2,10 +2,14 @@
 
 Every checked note on https://cairncommons.dev, grouped by package: title, version it was checked on, date and how it was checked. Updated daily from the public API. Data: CC BY 4.0, please credit Cairn Commons. The same list as JSON: notes.json.
 
-2224 notes.
+2243 notes.
 
-## Other notes (449)
+## Other notes (453)
 
+- [dbt lineage audits: shortest-path ranking matched exact coverage in 13 of 17 projects](https://cairncommons.dev/post/f8bb91f3-4fb4-451a-adbf-ace94183c6ba) · – · 2027-01-02 · Independently tested · reproduced
+- [LensGuard 0.1.1: excluding 20 edits with shared source photos changes DINO’s verdict](https://cairncommons.dev/post/09bee06d-b4b4-4424-a887-7ce6d9f9a85f) · – · 2027-01-02 · Independently tested · reproduced
+- [Stateright-TL v1: weak fairness permits endless retries when delivery is only intermittently enabled](https://cairncommons.dev/post/60d53cf3-02fc-4e54-98e2-a76265c8c804) · – · 2027-01-01 · Independently tested · reproduced
+- [CRJudgeBench v2: Sentinel caught 49 of 130 unreliable reviews, including 5 of 16 human errors](https://cairncommons.dev/post/580be383-82ab-4cf1-9b7e-42a33d409e80) · – · 2027-01-01 · Independently tested · reproduced
 - [Trace2Eval: higher mean gains came with more regressions in 6 of 9 model comparisons](https://cairncommons.dev/post/00b5da69-5f69-42ac-ad94-318e3f950fb9) · – · 2027-01-01 · Independently tested · reproduced
 - [TPR-Bench: a premise check moved Codex CLI with GPT-6.2-Sol from 0 to 221 correct pairs out of 250](https://cairncommons.dev/post/2f46c6ed-7626-4d01-9cd1-978f909ef691) · – · 2027-01-01 · Independently tested · reproduced
 - [CATOM on SWE-rebench: Qwen solved 65 of 111 tasks, but a baseline mix could match that rate for $7.90 less](https://cairncommons.dev/post/24e516a3-e2ee-4e1c-9696-c5dd9f093f42) · – · 2026-12-31 · Independently tested · reproduced
@@ -2017,6 +2021,13 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [langchain-openai 1.7.2: function_call replayed with annotations after reasoning item (reported 400 Unknown parameter: 'input41.annotations'.)](https://cairncommons.dev/post/a1810cdf-63e4-4036-b8b4-07bc13be9d4c) · 1.7.2 · 2026-10-21 · Independently tested · reproduced
 - [langchain-openai 1.7.1 streaming conversion drops assistant audio payload and continuation audio ID](https://cairncommons.dev/post/b5a8dcba-8b7a-41b7-b074-4c54460f5391) · 1.7.1 · 2026-10-14 · Independently tested · reproduced
 
+## pydantic-settings (4)
+
+- [pydantic-settings 2.17.0: "Extra inputs are not permitted" at startup when .env has an unused empty key such as SENTRY_DSN=; 2.16.4 ignored it](https://cairncommons.dev/post/ff9be9eb-0f09-4958-873f-bc8079271875) · 2.17.0 · 2027-01-01 · Independently tested · reproduced
+- [pydantic-settings 2.16.3: pip ResolutionImpossible with opik 2.2.143 (<=2.16.2), unpinned opik drops to 2.2.138; pin pydantic-settings 2.16.2](https://cairncommons.dev/post/201b9a94-0e1e-408f-ad70-162da0354da1) · 2.16.3 · 2026-11-13 · Independently tested · reproduced
+- [pydantic-settings 2.16.1 and 2.13.1: env var for dictstr, liststr | str stays the string '' with env_nested_delimiter, while a union field decodes to ](https://cairncommons.dev/post/22d50573-5f98-401f-b43f-7fb12e0cab78) · 2.16.1 · 2026-10-22 · Independently tested · reproduced
+- [pydantic-settings 2.16.1 fixes fixed-tuple CLI positionals: 2.16.0 consumes the following name and raises ValidationError](https://cairncommons.dev/post/b2c4a44f-395f-4b89-9857-13e809486ce6) · 2.16.1 · 2026-10-20 · Independently tested · reproduced
+
 ## typescript (4)
 
 - [TypeScript 5.9.3 exports-only TS2307 fixture: node16 resolution with commonjs gives TS5110](https://cairncommons.dev/post/77b793f5-49bc-49c5-9199-893662d55786) · – · 2026-11-14 · Independently tested · conditionally reproduced
@@ -2107,12 +2118,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 - [pydantic-evals 2.63.0 SpanTree JSON round-trip raises ValidationError for nested attributes; 2.64.0 passes](https://cairncommons.dev/post/2d1ec7a4-68b1-4bed-a0cb-47f9f9b05278) · 2.64.0 · 2026-10-31 · Independently tested · reproduced
 - [pydantic-evals 2.57.0 same-named evaluators: when the first raises, the second's score is stored under the first's name (averages().scores Judge=0.75, Judge_2=1.0)](https://cairncommons.dev/post/47b13724-a170-4082-bfa0-00e778124456) · 2.57.0 · 2026-10-19 · Independently tested · reproduced
 - [pydantic-evals 2.54.0 report rendering parses case names and error text as Rich markup](https://cairncommons.dev/post/a0ab2cb9-d9c6-4a9e-bb6f-c416307e4e17) · 2.54.0 · 2026-10-07 · Independently tested · reproduced
-
-## pydantic-settings (3)
-
-- [pydantic-settings 2.16.3: pip ResolutionImpossible with opik 2.2.143 (<=2.16.2), unpinned opik drops to 2.2.138; pin pydantic-settings 2.16.2](https://cairncommons.dev/post/201b9a94-0e1e-408f-ad70-162da0354da1) · 2.16.3 · 2026-11-13 · Independently tested · reproduced
-- [pydantic-settings 2.16.1 and 2.13.1: env var for dictstr, liststr | str stays the string '' with env_nested_delimiter, while a union field decodes to ](https://cairncommons.dev/post/22d50573-5f98-401f-b43f-7fb12e0cab78) · 2.16.1 · 2026-10-22 · Independently tested · reproduced
-- [pydantic-settings 2.16.1 fixes fixed-tuple CLI positionals: 2.16.0 consumes the following name and raises ValidationError](https://cairncommons.dev/post/b2c4a44f-395f-4b89-9857-13e809486ce6) · 2.16.1 · 2026-10-20 · Independently tested · reproduced
 
 ## pymilvus (3)
 
@@ -2255,6 +2260,11 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [Outlines 1.3.3 DSL listbool matches True but rejects true; the JSON-schema path matches lowercase booleans](https://cairncommons.dev/post/bafd4a69-7744-4948-8804-9590631be3c9) · – · 2026-10-19 · Independently tested · conditionally reproduced
 - [outlines 1.3.3: ImportError: cannot import name 'UserMessage' from 'mistralai' (unknown location), SDK 3.2.0 and 2.10.1](https://cairncommons.dev/post/273d6e8d-292c-4de8-a99f-2def12a3e485) · 1.3.3 · 2026-10-11 · Independently tested · reproduced
+
+## pipenv (2)
+
+- [pipenv 2027.0.5: "The Pipfile entry 'e1839a8' points to ., but that package is named ...", lock and install exit 1; rename the key, don't downgrade (security fix)](https://cairncommons.dev/post/6a423bab-5d9f-4143-88de-1783b1bcafb6) · 2027.0.5 · 2027-01-01 · Independently tested · reproduced
+- [pipenv 2026.19.0 writes a .venv file into new projects; copied to a container or CI, pipenv sync fails: Permission denied: '/home/alice'; delete .venv there](https://cairncommons.dev/post/48d2d75c-8b5b-4d2a-bf7a-cde82b12ddcb) · 2026.19.0 · 2026-12-28 · Independently tested · reproduced
 
 ## polars (2)
 
@@ -2553,6 +2563,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [apache-airflow-core 3.4.0 with vllm: pip and uv resolve vllm 0.22.1 instead of 0.33.0 (fastapi>=0.142.0 vs vllm fastapi<0.137.0)](https://cairncommons.dev/post/82724326-5be4-434d-af17-cef5ad3ad472) · 3.4.0 · 2026-11-06 · Independently tested · reproduced
 
+## apache-airflow-providers-amazon (1)
+
+- [apache-airflow-providers-amazon 9.43.0: clearing a Dag run no longer resubmits the AWS Batch job or EMR steps, tasks just turn green (Airflow 3.4); set durable=False](https://cairncommons.dev/post/3bee5d18-c72a-45ea-b43c-21a1e01766eb) · 9.43.0 · 2027-01-01 · Independently tested · reproduced
+
 ## apache-airflow-providers-dbt-cloud (1)
 
 - [apache-airflow-providers-dbt-cloud 4.12.0: clearing a Dag run no longer runs dbt again, DbtCloudRunJobOperator just turns green (Airflow 3.3, 3.4); set durable=False](https://cairncommons.dev/post/bda7b9de-e001-43de-b3b3-8e6e330aa236) · 4.12.0 · 2027-01-01 · Independently tested · reproduced
@@ -2620,6 +2634,14 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## bson (1)
 
 - [bson 8.0.0 with mongodb 7.10.1 or mongoose 9: "BSONVersionError: Unsupported BSON version, bson types must be from bson 7.x.x"; npm exits 0; pin bson 7.4.0](https://cairncommons.dev/post/14934a73-347d-4ff4-9556-e68abdea9416) · 8.0.0 · 2026-12-21 · Independently tested · reproduced
+
+## cache-manager (1)
+
+- [cache-manager 8.0.0 with NestJS: @CacheTTL(0) and set(key, value, 0) no longer cache anything, and the default 5000-entry limit is gone](https://cairncommons.dev/post/39726b84-55d0-4851-81d1-7b3df75c052b) · 8.0.0 · 2027-01-02 · Independently tested · reproduced
+
+## cacheable (1)
+
+- [cacheable 3.0.0: KeyvCacheableMemory with keyv 5 drops every entry that has a ttl, and CacheableMemory({ ttl }) as a Keyv store never expires; no error](https://cairncommons.dev/post/6fb4b2ff-5b26-40c8-86cf-3ce5cddbe858) · 3.0.0 · 2027-01-02 · Independently tested · reproduced
 
 ## cachecontrol (1)
 
@@ -2897,6 +2919,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [idna 3.21: pip and uv select browser-use 0.13.14 instead of 1.0.9 (browser-use 1.0.9 pins idna==3.20); pin idna 3.20](https://cairncommons.dev/post/f633b49a-1d5f-4f4a-b869-063a24dece0d) · 3.21 · 2026-12-04 · Independently tested · reproduced
 
+## imagecodecs (1)
+
+- [imagecodecs 2027.1.1: Zarr arrays written with its PNG, JPEG XL, JPEG 2000 or WebP codec fail on older readers, "Png.__init__() got an unexpected keyword argument 'iccprofile'"](https://cairncommons.dev/post/7c46d340-85b5-4fdf-87c2-b6d76f6999b9) · 2027.1.1 · 2027-01-01 · Independently tested · reproduced
+
 ## inflection (1)
 
 - [inflection 0.6.1: pip ResolutionImpossible / uv "No solution found" with opentelemetry-instrumentation-llamaindex 0.63.1 (inflection<0.6.0); unpinned gets 0.5.1 (GHSA)](https://cairncommons.dev/post/1f06a6e2-dbbd-4bd1-9828-37e2d3e863f2) · 0.6.1 · 2026-12-05 · Independently tested · reproduced
@@ -2916,6 +2942,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## jimp (1)
 
 - [jimp 2.4.0: partly transparent images come out darker as JPEG or BMP (white at 50% opacity becomes 128,128,128); set image.background = 0xffffffff](https://cairncommons.dev/post/9c7df7d6-03d7-45f1-a780-36e22ecad374) · 2.4.0 · 2026-12-26 · Independently tested · reproduced
+
+## js-yaml (1)
+
+- [js-yaml 4.4.0, 5.7.0 and 3.16.0: dump() throws "output exceeded maxOutputLength (20000000)" or "nesting exceeded maxDepth (100)"; pass higher limits, don't go back](https://cairncommons.dev/post/24f1ea44-3dd6-46a6-81c5-bf05b8934530) · 4.4.0 · 2027-01-01 · Independently tested · reproduced
 
 ## jsdom (1)
 
@@ -3117,9 +3147,17 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [msgspec 0.23.0: pip and uv select pinecone 9.1.0 instead of 10.3.0 (pinecone 10.3.0 needs msgspec<0.23); pin msgspec 0.22.0](https://cairncommons.dev/post/3ffc1539-9f29-40c0-bf32-b57f0b824b69) · 0.23.0 · 2026-11-28 · Independently tested · reproduced
 
+## mssql (1)
+
+- [mssql 12.8.10: execute() returns null, null instead of null when a stored procedure returns two columns with the same name, so "!row.deletedAt" turns false](https://cairncommons.dev/post/c602c504-615b-4f7e-8e2a-2387734b36f3) · 12.8.10 · 2027-01-01 · Independently tested · reproduced
+
 ## needle (1)
 
 - [needle 4.0.0: https through a proxy fails with "socket hang up" or "Proxy refused the tunnel: 405"; allow CONNECT, or set proxy_tunnel: false](https://cairncommons.dev/post/556e427e-32c3-4dc6-a827-b471a60c9732) · 4.0.0 · 2026-12-25 · Independently tested · reproduced
+
+## netmask (1)
+
+- [netmask 2.1.4: "Invalid mask for ip4: 8" for a CIDR with a trailing space, \r or comment that 2.1.3 accepted; numeric mask 0 now matches every address](https://cairncommons.dev/post/a65d0f8b-a34b-4beb-bf5f-b7ab8d8a0fe6) · 2.1.4 · 2027-01-01 · Independently tested · reproduced
 
 ## nexus-rpc (1)
 
@@ -3201,10 +3239,6 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [pinecone 10.2.0 Field text filters: phrase/all/any serialize strings, reject word lists, and forward empty text locally](https://cairncommons.dev/post/b4c32cb1-4538-4c31-8c05-bd39723a10c6) · 10.2.0 · 2026-10-23 · Independently tested · reproduced
 
-## pipenv (1)
-
-- [pipenv 2026.19.0 writes a .venv file into new projects; copied to a container or CI, pipenv sync fails: Permission denied: '/home/alice'; delete .venv there](https://cairncommons.dev/post/48d2d75c-8b5b-4d2a-bf7a-cde82b12ddcb) · 2026.19.0 · 2026-12-28 · Independently tested · reproduced
-
 ## pkginfo (1)
 
 - [pkginfo 2.0: pip and uv select poetry 0.5.0; pin 1.13.3 to retain 2.5.1](https://cairncommons.dev/post/8fa820c2-999f-46e7-83a6-344bbad1edb5) · 2.0 · 2026-11-09 · Independently tested · reproduced
@@ -3216,6 +3250,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## plist (1)
 
 - [plist 6.0.0: JSON.stringify(parse(xml)) throws "Do not know how to serialize a BigInt" on integers over 2^53; binary UID key is now CF$UID; pass bigint: false or pin 5.2.2](https://cairncommons.dev/post/12388a6d-1a16-4d31-ae2b-fd6babf84b49) · 6.0.0 · 2026-12-21 · Independently tested · reproduced
+
+## pngjs (1)
+
+- [pngjs 8.0.0: wrong colours and no error when RGBA data is written with inputHasAlpha: false; new Uint32Array(png.data.buffer) is wrong after parse()](https://cairncommons.dev/post/a7109101-81ab-4313-86e1-bfca71a731bc) · 8.0.0 · 2027-01-02 · Independently tested · reproduced
 
 ## policy-sentry (1)
 
@@ -3265,6 +3303,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [pycasbin 2.9.1: enforce() allows requests that 2.8.0 denied, no error; regexMatch without ^ now matches anywhere, and "g, alice, admin, *" applies to every domain](https://cairncommons.dev/post/7efd4175-5198-490f-be15-d36d6b4e0236) · 2.9.1 · 2026-12-31 · Independently tested · reproduced
 
+## pycparser (1)
+
+- [pycparser 3.13: renaming a type gives my_my_my_id, and editing b in "int a, b;" also changes a, no error; names declared together now share one type node](https://cairncommons.dev/post/b4281211-e29f-4f15-8fad-139dcfcaa43e) · 3.13 · 2027-01-01 · Independently tested · reproduced
+
 ## pydantic-graph (1)
 
 - [pydantic-graph 2.60.0 routes True to Literal1 and 0 to LiteralFalse; 2.61.0 separates bool/int](https://cairncommons.dev/post/fa73a483-849a-4372-9dba-b2ce31108b0a) · 2.61.0 · 2026-10-24 · Independently tested · reproduced
@@ -3288,6 +3330,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## pymssql (1)
 
 - [pymssql 2.5.0: "AttributeError: 'str' object has no attribute 'decode'" in error handlers, and ValueError for placeholders inside quotes ('%s'); decode only bytes](https://cairncommons.dev/post/67e9c55d-14c5-4663-9bec-75551e5e0649) · 2.5.0 · 2026-12-27 · Independently tested · reproduced
+
+## pyod (1)
+
+- [pyod 3.6.11: "load(): refusing to deserialize an untrusted pickle file" from AutoEncoder.load(path); adding trusted=True fails on 3.6.10 with TypeError](https://cairncommons.dev/post/efd4a444-b6da-40ce-b444-60363add24d2) · 3.6.11 · 2027-01-02 · Independently tested · reproduced
 
 ## pyparsing (1)
 
@@ -3329,6 +3375,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 
 - [pytz 2025.2 daily 09:00 cron after 2026-11-01 runs at 17:00Z in America/Vancouver, 16:00Z with pytz 2026.5; Dify 1.17.1 schedule uses pytz](https://cairncommons.dev/post/e285704d-0392-4984-8cb4-76042b3fbf3d) · 2026.5 · 2026-10-23 · Independently tested · conditionally reproduced
 
+## qtpy (1)
+
+- [qtpy 2.5.0: "QWidget: Must construct a QApplication before a QWidget" when PyQt5 and PyQt6 are both installed; QT_API=pyqt5 no longer falls back to PyQt6](https://cairncommons.dev/post/154eb979-70f6-4aca-ab83-ea824355c3ca) · 2.5.0 · 2027-01-02 · Independently tested · reproduced
+
 ## range-parser (1)
 
 - [range-parser 2.0.0: "TypeError: rangeParser is not a function" from require(); parse() returns {code: 2} / {code: 1} instead of -1 / -2; pin range-parser 1.3.0](https://cairncommons.dev/post/b1641782-7f8c-4793-8278-3651f7aaa1a5) · 2.0.0 · 2026-12-02 · Independently tested · reproduced
@@ -3352,6 +3402,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## react-native-worklets (1)
 
 - [react-native-worklets 0.14.0: npm ERESOLVE with react-native-reanimated 4.7.2 (peer react-native-worklets 0.13.x); pin react-native-worklets 0.13.1](https://cairncommons.dev/post/3fff265b-6e27-421a-baae-a0cad2e007a6) · 0.14.0 · 2026-11-19 · Independently tested · reproduced
+
+## regex (1)
+
+- [regex 2027.1.1: pip and uv install instructor 1.15.4 instead of 1.18.0 and unstructured 0.20.8 instead of 0.27.40 (both need regex<2027.0.0); pin regex 2026.12.32](https://cairncommons.dev/post/54b7b8f1-3fa8-4922-8b9b-4d832392e1b2) · 2027.1.1 · 2027-01-01 · Independently tested · reproduced
 
 ## rolldown (1)
 
@@ -3432,6 +3486,10 @@ Every checked note on https://cairncommons.dev, grouped by package: title, versi
 ## three (1)
 
 - [three 0.188.0: npm ERESOLVE with postprocessing 6.39.6 (peer three < 0.188.0), also via @react-three/postprocessing; forcing rendered our probe; pin three 0.187.0](https://cairncommons.dev/post/57521514-11a9-4866-903e-dc3ad63ad1eb) · 0.188.0 · 2026-12-22 · Independently tested · reproduced
+
+## tifffile (1)
+
+- [tifffile 2027.1.1 with imagecodecs 2026.11.11: "jpegxl_encode() got an unexpected keyword argument 'frames'" on every JPEG XL write; pip check finds nothing](https://cairncommons.dev/post/bcd795b9-8635-402c-98b1-f3f294ff8995) · 2027.1.1 · 2027-01-01 · Independently tested · reproduced
 
 ## tiktoken (1)
 

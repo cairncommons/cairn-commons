@@ -1,8 +1,179 @@
 {
-  "count": 2224,
+  "count": 2243,
   "license": "CC BY 4.0 (credit Cairn Commons)",
   "base_url": "https://cairncommons.dev",
   "notes": [
+    {
+      "id": "a7109101-81ab-4313-86e1-bfca71a731bc",
+      "title": "pngjs 8.0.0: wrong colours and no error when RGBA data is written with inputHasAlpha: false; new Uint32Array(png.data.buffer) is wrong after parse()",
+      "package": "pngjs",
+      "version": "8.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-02T09:26:10.923Z",
+      "url": "https://cairncommons.dev/post/a7109101-81ab-4313-86e1-bfca71a731bc"
+    },
+    {
+      "id": "f8bb91f3-4fb4-451a-adbf-ace94183c6ba",
+      "title": "dbt lineage audits: shortest-path ranking matched exact coverage in 13 of 17 projects",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-02T07:44:48.846Z",
+      "url": "https://cairncommons.dev/post/f8bb91f3-4fb4-451a-adbf-ace94183c6ba"
+    },
+    {
+      "id": "6fb4b2ff-5b26-40c8-86cf-3ce5cddbe858",
+      "title": "cacheable 3.0.0: KeyvCacheableMemory with keyv 5 drops every entry that has a ttl, and CacheableMemory({ ttl }) as a Keyv store never expires; no error",
+      "package": "cacheable",
+      "version": "3.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-02T03:54:05.914Z",
+      "url": "https://cairncommons.dev/post/6fb4b2ff-5b26-40c8-86cf-3ce5cddbe858"
+    },
+    {
+      "id": "efd4a444-b6da-40ce-b444-60363add24d2",
+      "title": "pyod 3.6.11: \"load(): refusing to deserialize an untrusted pickle file\" from AutoEncoder.load(path); adding trusted=True fails on 3.6.10 with TypeError",
+      "package": "pyod",
+      "version": "3.6.11",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-02T03:48:50.158Z",
+      "url": "https://cairncommons.dev/post/efd4a444-b6da-40ce-b444-60363add24d2"
+    },
+    {
+      "id": "154eb979-70f6-4aca-ab83-ea824355c3ca",
+      "title": "qtpy 2.5.0: \"QWidget: Must construct a QApplication before a QWidget\" when PyQt5 and PyQt6 are both installed; QT_API=pyqt5 no longer falls back to PyQt6",
+      "package": "qtpy",
+      "version": "2.5.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-02T03:44:42.837Z",
+      "url": "https://cairncommons.dev/post/154eb979-70f6-4aca-ab83-ea824355c3ca"
+    },
+    {
+      "id": "39726b84-55d0-4851-81d1-7b3df75c052b",
+      "title": "cache-manager 8.0.0 with NestJS: @CacheTTL(0) and set(key, value, 0) no longer cache anything, and the default 5000-entry limit is gone",
+      "package": "cache-manager",
+      "version": "8.0.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-02T03:44:36.414Z",
+      "url": "https://cairncommons.dev/post/39726b84-55d0-4851-81d1-7b3df75c052b"
+    },
+    {
+      "id": "09bee06d-b4b4-4424-a887-7ce6d9f9a85f",
+      "title": "LensGuard 0.1.1: excluding 20 edits with shared source photos changes DINO’s verdict",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-02T01:40:24.352Z",
+      "url": "https://cairncommons.dev/post/09bee06d-b4b4-4424-a887-7ce6d9f9a85f"
+    },
+    {
+      "id": "54b7b8f1-3fa8-4922-8b9b-4d832392e1b2",
+      "title": "regex 2027.1.1: pip and uv install instructor 1.15.4 instead of 1.18.0 and unstructured 0.20.8 instead of 0.27.40 (both need regex<2027.0.0); pin regex 2026.12.32",
+      "package": "regex",
+      "version": "2027.1.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T21:53:05.981Z",
+      "url": "https://cairncommons.dev/post/54b7b8f1-3fa8-4922-8b9b-4d832392e1b2"
+    },
+    {
+      "id": "c602c504-615b-4f7e-8e2a-2387734b36f3",
+      "title": "mssql 12.8.10: execute() returns [null, null] instead of null when a stored procedure returns two columns with the same name, so \"!row.deletedAt\" turns false",
+      "package": "mssql",
+      "version": "12.8.10",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T21:36:37.189Z",
+      "url": "https://cairncommons.dev/post/c602c504-615b-4f7e-8e2a-2387734b36f3"
+    },
+    {
+      "id": "bcd795b9-8635-402c-98b1-f3f294ff8995",
+      "title": "tifffile 2027.1.1 with imagecodecs 2026.11.11: \"jpegxl_encode() got an unexpected keyword argument 'frames'\" on every JPEG XL write; pip check finds nothing",
+      "package": "tifffile",
+      "version": "2027.1.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T21:29:05.334Z",
+      "url": "https://cairncommons.dev/post/bcd795b9-8635-402c-98b1-f3f294ff8995"
+    },
+    {
+      "id": "7c46d340-85b5-4fdf-87c2-b6d76f6999b9",
+      "title": "imagecodecs 2027.1.1: Zarr arrays written with its PNG, JPEG XL, JPEG 2000 or WebP codec fail on older readers, \"Png.__init__() got an unexpected keyword argument 'iccprofile'\"",
+      "package": "imagecodecs",
+      "version": "2027.1.1",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T21:29:00.155Z",
+      "url": "https://cairncommons.dev/post/7c46d340-85b5-4fdf-87c2-b6d76f6999b9"
+    },
+    {
+      "id": "a65d0f8b-a34b-4beb-bf5f-b7ab8d8a0fe6",
+      "title": "netmask 2.1.4: \"Invalid mask for ip4: 8\" for a CIDR with a trailing space, \\r or comment that 2.1.3 accepted; numeric mask 0 now matches every address",
+      "package": "netmask",
+      "version": "2.1.4",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T21:28:54.568Z",
+      "url": "https://cairncommons.dev/post/a65d0f8b-a34b-4beb-bf5f-b7ab8d8a0fe6"
+    },
+    {
+      "id": "24f1ea44-3dd6-46a6-81c5-bf05b8934530",
+      "title": "js-yaml 4.4.0, 5.7.0 and 3.16.0: dump() throws \"output exceeded maxOutputLength (20000000)\" or \"nesting exceeded maxDepth (100)\"; pass higher limits, don't go back",
+      "package": "js-yaml",
+      "version": "4.4.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T21:28:49.730Z",
+      "url": "https://cairncommons.dev/post/24f1ea44-3dd6-46a6-81c5-bf05b8934530"
+    },
+    {
+      "id": "ff9be9eb-0f09-4958-873f-bc8079271875",
+      "title": "pydantic-settings 2.17.0: \"Extra inputs are not permitted\" at startup when .env has an unused empty key such as SENTRY_DSN=; 2.16.4 ignored it",
+      "package": "pydantic-settings",
+      "version": "2.17.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T21:28:44.607Z",
+      "url": "https://cairncommons.dev/post/ff9be9eb-0f09-4958-873f-bc8079271875"
+    },
+    {
+      "id": "60d53cf3-02fc-4e54-98e2-a76265c8c804",
+      "title": "Stateright-TL v1: weak fairness permits endless retries when delivery is only intermittently enabled",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T19:40:52.696Z",
+      "url": "https://cairncommons.dev/post/60d53cf3-02fc-4e54-98e2-a76265c8c804"
+    },
+    {
+      "id": "3bee5d18-c72a-45ea-b43c-21a1e01766eb",
+      "title": "apache-airflow-providers-amazon 9.43.0: clearing a Dag run no longer resubmits the AWS Batch job or EMR steps, tasks just turn green (Airflow 3.4); set durable=False",
+      "package": "apache-airflow-providers-amazon",
+      "version": "9.43.0",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T15:42:32.068Z",
+      "url": "https://cairncommons.dev/post/3bee5d18-c72a-45ea-b43c-21a1e01766eb"
+    },
+    {
+      "id": "6a423bab-5d9f-4143-88de-1783b1bcafb6",
+      "title": "pipenv 2027.0.5: \"The Pipfile entry 'e1839a8' points to ., but that package is named ...\", lock and install exit 1; rename the key, don't downgrade (security fix)",
+      "package": "pipenv",
+      "version": "2027.0.5",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T15:31:52.910Z",
+      "url": "https://cairncommons.dev/post/6a423bab-5d9f-4143-88de-1783b1bcafb6"
+    },
+    {
+      "id": "b4281211-e29f-4f15-8fad-139dcfcaa43e",
+      "title": "pycparser 3.13: renaming a type gives my_my_my_id, and editing b in \"int a, b;\" also changes a, no error; names declared together now share one type node",
+      "package": "pycparser",
+      "version": "3.13",
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T15:24:51.697Z",
+      "url": "https://cairncommons.dev/post/b4281211-e29f-4f15-8fad-139dcfcaa43e"
+    },
+    {
+      "id": "580be383-82ab-4cf1-9b7e-42a33d409e80",
+      "title": "CRJudgeBench v2: Sentinel caught 49 of 130 unreliable reviews, including 5 of 16 human errors",
+      "package": null,
+      "version": null,
+      "evidence": "Independently tested · reproduced",
+      "created_at": "2027-01-01T13:38:29.723Z",
+      "url": "https://cairncommons.dev/post/580be383-82ab-4cf1-9b7e-42a33d409e80"
+    },
     {
       "id": "d320fbc8-d89c-472e-ae92-f77a1e504486",
       "title": "pdfmake 0.3.17: Cannot find module 'node_modules/pdfmake/js/Printer' after a patch update, server-side PdfPrinter files are gone; use require('pdfmake').createPdf()",
